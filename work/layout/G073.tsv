@@ -1,0 +1,48 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	69
+90.0	432.6	119.0	10.0	‘TAGS’ 
+90.0	412.4	119.0	10.0	‘info’ 
+147.6	681.7	522.0	10.0	The reason we say “almost everything” is that running the command ‘make
+147.6	668.6	522.0	10.0	maintainer-clean’ should not delete configure even if configure can be re-
+147.6	655.4	522.0	10.0	made using a rule in the Makefile. More generally, ‘make maintainer-clean’
+147.6	642.3	522.0	10.0	should not delete anything that needs to exist in order to run configure and
+147.6	629.4	522.0	9.7	then begin to build the program. Also, there is no need to delete parent direc-
+147.6	616.0	522.0	10.0	tories that were created with ‘mkdir -p’, since they could have existed anyway.
+147.6	602.8	522.0	10.0	These are the only exceptions; maintainer-clean should delete everything else
+147.6	590.0	240.7	9.7	that can be rebuilt.
+147.6	573.0	522.0	10.0	The ‘maintainer-clean’ target is intended to be used by a maintainer of the
+147.6	560.1	522.0	9.7	package, not by ordinary users. You may need special tools to reconstruct
+147.6	546.7	522.0	10.0	some of the files that ‘make maintainer-clean’ deletes. Since these files are
+147.6	533.8	522.0	9.7	normally included in the distribution, we don’t take care to make them easy to
+147.6	520.7	522.0	9.7	reconstruct. If you find you need to unpack the full distribution again, don’t
+147.6	507.5	193.1	9.7	blame us.
+147.6	490.5	522.0	10.0	To help make users aware of this, the commands for the special maintainer-
+147.6	477.4	345.6	10.0	clean target should start with these two:
+176.4	463.8	454.1	7.5	@echo ’This command is intended for maintainers to use; it’
+176.4	453.3	463.5	7.5	@echo ’deletes files that may need special tools to rebuild.’
+147.6	432.6	326.9	10.0	Update a tags table for this program.
+147.6	412.4	513.6	10.0	Generate any Info files needed. The best way to write the rules is as follows:
+176.4	398.8	242.3	7.5	info: foo.info
+176.4	377.9	364.7	7.5	foo.info: foo.texi chap1.texi chap2.texi
+214.1	367.4	355.3	7.5	$(MAKEINFO) $(srcdir)/foo.texi
+147.6	350.3	522.0	10.0	You must define the variable MAKEINFO in the Makefile. It should run the
+147.6	337.2	438.8	10.0	makeinfo program, which is part of the Texinfo distribution.
+147.6	320.8	522.0	9.7	Normally a GNU distribution comes with Info files, and that means the Info
+147.6	307.6	522.0	9.7	files are present in the source directory. Therefore, the Make rule for an info
+147.6	294.5	522.0	9.7	file should update it in the source directory. When users build the package,
+147.6	281.3	522.0	9.7	ordinarily Make will not update the Info files because they will already be up
+147.6	268.2	184.6	9.7	to date.
+90.0	247.6	119.0	10.0	‘html’
+90.0	234.5	113.2	10.0	‘pdf’
+90.0	221.3	107.5	10.0	‘ps’ 
+147.6	221.3	522.0	10.0	Generate documentation files in the given format. These targets should always
+147.6	208.5	522.0	9.7	exist, but any or all can be a no-op if the given output format cannot be
+147.6	195.0	522.0	10.0	generated. These targets should not be dependencies of the all target; the
+147.6	182.2	305.9	9.7	user must manually invoke them.
+147.6	165.5	443.2	9.7	Here’s an example rule for generating PDF files from Texinfo:
+176.4	151.6	232.9	7.5	pdf: foo.pdf
+176.4	130.7	360.0	7.5	foo.pdf: foo.texi chap1.texi chap2.texi
+214.1	120.2	355.3	7.5	$(TEXI2PDF) $(srcdir)/foo.texi
+147.6	103.1	522.0	10.0	You must define the variable TEXI2PDF in the Makefile. It should run the
+147.6	89.9	522.0	10.0	program texi2pdf, which is part of the Texinfo distribution. (texi2pdf uses
+147.6	74.7	522.0	12.0	T EX to do the real work of formatting. T EX is not distributed with Texinfo.)

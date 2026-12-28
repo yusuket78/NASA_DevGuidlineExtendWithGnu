@@ -1,0 +1,44 @@
+90.0	731.8	273.6	9.7	Chapter 5: Making The Best Use of C 
+511.1	731.8	522.0	9.7	34
+118.8	681.7	141.7	9.1	else
+130.3	668.6	136.0	9.1	{
+141.7	655.4	193.3	9.1	while (z)
+153.2	642.3	158.9	9.1	{
+153.2	602.8	158.9	9.1	}
+164.6	629.1	273.4	9.1	haha += foo (z, z);
+164.6	616.0	187.5	9.1	z--;
+141.7	589.7	256.3	9.1	return ++x + bar ();
+130.3	576.5	136.0	9.1	}
+104.9	559.0	522.0	9.7	We find it easier to read a program when it has spaces before the open-parentheses and
+90.0	545.8	318.3	9.7	after the commas. Especially after the commas.
+104.9	528.0	522.0	9.7	When you split an expression into multiple lines, split it before an operator, not after
+90.0	514.8	217.7	9.7	one. Here is the right way:
+118.8	496.7	365.1	9.1	if (foo_this_is_long && bar > win (x, y, z)
+141.7	483.5	273.4	9.1	&& remaining_condition)
+104.9	466.0	522.0	9.7	Try to avoid having two operators of different precedence at the same level of indentation.
+90.0	452.8	232.4	9.7	For example, don’t write this:
+118.8	434.7	284.9	9.1	mode = (inmode[j] == VOIDmode
+164.6	421.5	491.1	9.1	|| GET_MODE_SIZE (outmode[j]) > GET_MODE_SIZE (inmode[j])
+164.6	408.4	313.5	9.1	? outmode[j] : inmode[j]);
+104.9	390.8	453.1	9.7	Instead, use extra parentheses so that the indentation shows the nesting:
+118.8	372.7	290.6	9.1	mode = ((inmode[j] == VOIDmode
+170.3	359.5	514.0	9.1	|| (GET_MODE_SIZE (outmode[j]) > GET_MODE_SIZE (inmode[j])))
+164.6	346.4	313.5	9.1	? outmode[j] : inmode[j]);
+104.9	328.8	522.0	9.7	Insert extra parentheses so that Emacs will indent the code properly. For example, the
+90.0	315.7	342.8	9.7	following indentation looks nice if you do it by hand,
+118.8	297.5	451.0	9.1	v = rup->ru_utime.tv_sec*1000 + rup->ru_utime.tv_usec/1000
+141.7	284.4	468.2	9.1	+ rup->ru_stime.tv_sec*1000 + rup->ru_stime.tv_usec/1000;
+90.0	266.8	522.0	9.7	but Emacs would alter it. Adding a set of parentheses produces something that looks
+90.0	253.7	302.8	9.7	equally nice, and which Emacs will preserve:
+118.8	235.5	456.7	9.1	v = (rup->ru_utime.tv_sec*1000 + rup->ru_utime.tv_usec/1000
+147.4	222.4	479.6	9.1	+ rup->ru_stime.tv_sec*1000 + rup->ru_stime.tv_usec/1000);
+104.9	204.8	282.6	9.7	Format do-while statements like this:
+118.8	186.7	130.3	9.1	do
+130.3	173.5	136.0	9.1	{
+141.7	160.4	210.4	9.1	a = foo (a);
+130.3	147.2	136.0	9.1	}
+118.8	134.1	199.0	9.1	while (a > 0);
+104.9	116.5	522.0	9.7	Please use formfeed characters (control-L) to divide the program into pages at logical
+90.0	103.4	522.0	9.7	places (but not within a function). It does not matter just how long the pages are, since
+90.0	90.2	522.0	9.7	they do not have to fit on a printed page. The formfeeds should appear alone on lines by
+90.0	77.1	144.1	9.7	themselves.

@@ -1,0 +1,45 @@
+Chapter 7: The Release Process 56
+In addition, the ‘configure’ script should take options corresponding to most of the
+standard directory variables (see Section 7.2.5 [Directory Variables], page 61). Here is the
+list:
+--prefix --exec-prefix --bindir --sbindir --libexecdir --sysconfdir
+--sharedstatedir --localstatedir --runstatedir
+--libdir --includedir --oldincludedir
+--datarootdir --datadir --infodir --localedir --mandir --docdir
+--htmldir --pdfdir --psdir
+The configure script should also take an argument which specifies the type of system
+to build the program for. This argument should look like this:
+cpu-company-system
+For example, an Athlon-based GNU/Linux system might be ‘i686-pc-linux-gnu’.
+The configure script needs to be able to decode all plausible alternatives for how
+to describe a machine. Thus, ‘athlon-pc-gnu/linux’ would be a valid alias. There
+is a shell script called config.sub (https://git.savannah.gnu.org/cgit/config.git/
+plain/config.sub) that you can use as a subroutine to validate system types and canoni-
+calize aliases.
+The configure script should also take the option --build=buildtype, which
+should be equivalent to a plain buildtype argument. For example, ‘configure
+--build=i686-pc-linux-gnu’ is equivalent to ‘configure i686-pc-linux-gnu’. When
+the build type is not specified by an option or argument, the configure script should
+normally guess it using the shell script config.guess (https://git.savannah.gnu.org/
+cgit/config.git/plain/config.guess).
+Other options are permitted to specify in more detail the software or hardware present
+on the machine, to include or exclude optional parts of the package, or to adjust the name
+of some tools or arguments to them:
+‘--enable-feature[=parameter]’
+Configure the package to build and install an optional user-level facility called
+feature. This allows users to choose which optional features to include. Giving
+an optional parameter of ‘no’ should omit feature, if it is built by default.
+No ‘--enable’ option should ever cause one feature to replace another. No
+‘--enable’ option should ever substitute one useful behavior for another useful
+behavior. The only proper use for ‘--enable’ is for questions of whether to
+build part of the program or exclude it.
+‘--with-package’
+The package package will be installed, so configure this package to work with
+package.
+Possible values of package include ‘gnu-as’ (or ‘gas’), ‘gnu-ld’, ‘gnu-libc’,
+‘gdb’, ‘x’, and ‘x-toolkit’.
+Do not use a ‘--with’ option to specify the file name to use to find certain files.
+That is outside the scope of what ‘--with’ options are for.
+‘variable=value’
+Set the value of the variable variable to value. This is used to override the
+default values of commands or arguments in the build process. For example, the

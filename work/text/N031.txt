@@ -1,0 +1,37 @@
+NASA-STD-8739.8B
+NPR
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+7150.2
+#
+Section
+3.10.2 148 The project manager shall evaluate software for
+potential reuse by other projects across NASA
+and contribute reuse candidates to the appropriate
+NASA internal sharing and reuse software
+systems. However, if the project manager is not a
+civil servant, then a civil servant will pre-approve
+all such software contributions; all software
+contributions should include, at a minimum, the
+following information:
+a. Software Title.
+b. Software Description.
+c. The Civil Servant Software Technical Point of
+Contact for the software product.
+d. The language or languages used to develop the
+software.
+e. Any third-party code contained therein, and the
+record of the requisite license or permission
+received from the third party permitting the
+Government’s use and any required markings
+(e.g., required copyright, author, applicable
+license notices within the software code, and the
+source of each third-party software component
+(e.g., software URL & license URL)), if
+applicable.
+f. Release notes.
+1. Confirm that any project software contributed as a
+reuse candidate has the identified information in
+items “a” through “e.”
+3.11 Software Cybersecurity
+31 of 65

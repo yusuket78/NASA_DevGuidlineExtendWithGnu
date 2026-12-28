@@ -1,0 +1,38 @@
+Chapter 4: Program Behavior for All Programs 18
+‘diacritics’
+‘-d’ in recode.
+‘dictionary-order’
+‘-d’ in look.
+‘diff’ ‘-d’ in tar.
+‘digits’ ‘-n’ in csplit.
+‘directory’
+Specify the directory to use, in various programs. In ls, it means to show
+directories themselves rather than their contents. In rm and ln, it means to not
+treat links to directories specially.
+‘discard-all’
+‘-x’ in strip.
+‘discard-locals’
+‘-X’ in strip.
+‘dry-run’ ‘-n’ in make.
+‘ed’ ‘-e’ in diff.
+‘elide-empty-files’
+‘-z’ in csplit.
+‘end-delete’
+‘-x’ in wdiff.
+‘end-insert’
+‘-z’ in wdiff.
+‘entire-new-file’
+‘-N’ in diff.
+‘environment-overrides’
+‘-e’ in make.
+‘eof’ ‘-e’ in xargs.
+‘epoch’ Used in GDB.
+‘error-limit’
+Used in makeinfo.
+‘error-output’
+‘-o’ in m4.
+‘escape’ ‘-b’ in ls.
+‘exclude-from’
+‘-X’ in tar.
+‘exec’ Used in GDB.
+‘exit’ ‘-x’ in xargs.

@@ -1,0 +1,73 @@
+90.0	731.8	522.0	9.7	Index 83
+90.0	681.4	511.1	12.7	ADDENDUM: How to use this License for your documents
+90.0	662.9	522.0	9.7	To use this License in a document you have written, include a copy of the License in the
+90.0	649.7	500.8	9.7	document and put the following copyright and license notices just after the title page:
+128.2	636.4	274.1	7.5	Copyright (C) year your name.
+128.2	626.0	453.0	7.5	Permission is granted to copy, distribute and/or modify this document
+128.2	615.5	438.9	7.5	under the terms of the GNU Free Documentation License, Version 1.3
+128.2	605.0	424.8	7.5	or any later version published by the Free Software Foundation;
+128.2	594.6	443.6	7.5	with no Invariant Sections, no Front-Cover Texts, and no Back-Cover
+128.2	584.1	156.5	7.5	Texts. 
+165.9	584.1	462.4	7.5	A copy of the license is included in the section entitled ‘‘GNU
+128.2	573.7	264.7	7.5	Free Documentation License’’.
+104.9	557.4	522.0	9.7	If you have Invariant Sections, Front-Cover Texts and Back-Cover Texts, replace the
+90.0	544.2	237.4	9.7	“with. . .Texts.” line with this:
+137.6	530.9	405.9	7.5	with the Invariant Sections being list their titles, with
+137.6	520.5	434.2	7.5	the Front-Cover Texts being list, and with the Back-Cover Texts
+137.6	510.0	189.4	7.5	being list.
+104.9	493.7	522.0	9.7	If you have Invariant Sections without Cover Texts, or some other combination of the
+90.0	480.6	359.4	9.7	three, merge those two alternatives to suit the situation.
+104.9	464.4	522.0	9.7	If your document contains nontrivial examples of program code, we recommend releasing
+90.0	451.3	522.0	9.7	these examples in parallel under your choice of free software license, such as the GNU
+90.0	438.1	375.9	9.7	General Public License, to permit their use in free software.
+90.0	403.0	137.8	15.3	Index
+89.5	366.2	103.0	12.7	#
+90.0	351.1	284.0	8.2	#endif, commenting. . . . . . . . . . . . . . . . . . . . . . . . . . . 
+287.8	351.1	297.0	8.2	35
+89.5	308.5	97.6	12.7	–
+314.5	366.2	326.0	12.7	B
+315.0	353.3	522.0	8.0	batch of changes, in a change log. . . . . . . . . . . . . . . 49
+315.0	342.8	522.0	8.0	behavior, dependent on program’s name. . . . . . . . 10
+315.0	332.3	522.0	8.0	binary packages. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+315.0	321.5	522.0	8.2	bindir. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
+315.0	311.3	522.0	8.0	braces, in C source. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+315.0	300.8	509.2	8.0	bug reports. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+512.8	300.8	522.0	8.0	14
+315.0	290.0	522.0	8.2	bug-standards@gnu.org email address. . . . . . . . . . 1
+90.0	293.4	284.6	8.2	‘--help’ output. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+90.0	282.3	283.5	8.2	‘--version’ output. . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+90.0	271.2	283.8	8.2	‘-Wall’ compiler option. . . . . . . . . . . . . . . . . . . . . . . . 
+287.8	293.4	297.0	8.2	14
+287.8	282.3	297.0	8.2	12
+287.8	271.2	297.0	8.2	36
+89.5	227.2	101.7	12.7	A
+90.0	212.3	297.0	8.0	accepting contributions. . . . . . . . . . . . . . . . . . . . . . . . . . 2
+90.0	201.2	297.0	8.0	address for bug reports. . . . . . . . . . . . . . . . . . . . . . . . . 14
+90.0	190.1	297.0	8.0	ANSI C standard. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+90.0	179.1	297.0	8.0	arbitrary limits on data. . . . . . . . . . . . . . . . . . . . . . . . . 7
+90.0	168.0	283.5	8.0	ASCII characters. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+287.8	168.0	297.0	8.0	43
+90.0	156.6	284.0	8.2	autoconf. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+287.8	156.6	297.0	8.2	39
+90.0	145.8	297.0	8.0	avoiding proprietary code. . . . . . . . . . . . . . . . . . . . . . . 2
+314.5	258.4	326.2	12.7	C
+315.0	245.4	522.0	8.0	C compatibility. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+315.0	234.9	522.0	8.0	C library functions, and portability. . . . . . . . . . . . . 40
+315.0	224.4	522.0	8.0	canonical name of a program. . . . . . . . . . . . . . . . . . . 12
+315.0	213.9	522.0	8.0	casting pointers to integers. . . . . . . . . . . . . . . . . . . . . 40
+315.0	203.4	522.0	8.0	CGI programs, standard options for. . . . . . . . . . . . 12
+315.0	192.9	509.0	8.0	change logs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+512.8	192.9	522.0	8.0	48
+315.0	182.4	522.0	8.0	change logs, conditional changes. . . . . . . . . . . . . . . . 53
+315.0	171.9	508.7	8.0	change logs, style. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+512.8	171.9	522.0	8.0	50
+315.0	161.4	522.0	8.0	changeset, in a change log. . . . . . . . . . . . . . . . . . . . . . 49
+315.0	150.9	522.0	8.0	character set. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+315.0	140.2	522.0	8.2	clang. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+315.0	129.9	522.0	8.0	command-line arguments, decoding. . . . . . . . . . . . . . 7
+315.0	119.4	522.0	8.0	command-line interface. . . . . . . . . . . . . . . . . . . . . . . . . 12
+315.0	108.9	508.4	8.0	commenting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
+512.8	108.9	522.0	8.0	35
+315.0	98.5	522.0	8.0	compatibility with C and POSIX standards. . . . . . 4
+315.0	88.0	522.0	8.0	compiler warnings. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+315.0	77.5	522.0	8.0	conditional changes, and change logs. . . . . . . . . . . 53

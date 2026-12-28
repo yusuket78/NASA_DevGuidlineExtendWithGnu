@@ -1,0 +1,39 @@
+Table of Contents
+1 About the GNU Coding Standards. . . . . . . . . . . . 1
+2 Keeping Free Software Free. . . . . . . . . . . . . . . . . . . . . 1
+2.1 Referring to Proprietary Programs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2.2 Accepting Contributions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2.3 Trademarks. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+2.4 Terms to Avoid. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+3 General Program Design. . . . . . . . . . . . . . . . . . . . . . . . 3
+3.1 Which Languages to Use. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+3.2 Compatibility with Other Implementations. . . . . . . . . . . . . . . . . . . . . . . 4
+3.3 Using Non-standard Features. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+3.4 Standard C. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+3.5 Conditional Compilation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4 Program Behavior for All Programs. . . . . . . . . . . 6
+4.1 4.2 4.3 4.4 4.5 4.7 4.8 Non-GNU Standards. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+Writing Robust Programs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+Library Behavior. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Formatting Error Messages. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+Standards for Interfaces Generally. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+4.6 Finding the Program’s Executable and Associated Files. . . . . . . . 10
+Standards for Graphical Interfaces. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+Standards for Command Line Interfaces. . . . . . . . . . . . . . . . . . . . . . . 12
+4.8.1 --version. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+4.8.2 --help. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+4.9 4.10 4.11 4.12 4.13 Standards for Dynamic Plug-in Interfaces. . . . . . . . . . . . . . . . . . . . . . 15
+Table of Long Options. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+OID Allocations. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+Memory Usage. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+File Usage. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+5 Making The Best Use of C. . . . . . . . . . . . . . . . . . . . 32
+5.1 5.2 5.3 5.4 5.5 5.6 5.7 5.8 Formatting Your Source Code. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+Commenting Your Work. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+Clean Use of C Constructs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+Naming Variables, Functions, and Files. . . . . . . . . . . . . . . . . . . . . . . . 38
+Portability between System Types. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+Portability between CPUs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39
+Calling System Functions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 40
+Internationalization. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+i

@@ -1,0 +1,44 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	55
+90.0	682.0	522.0	9.7	and your directory layout should also conform to the standards discussed below. Doing so
+90.0	668.9	498.0	9.7	makes it easy to include your package into the larger framework of all GNU software.
+90.0	636.9	350.6	12.7	7.1 How Configuration Should Work
+90.0	618.1	522.0	10.0	Each GNU distribution should come with a shell script named configure. This script is
+90.0	605.2	522.0	9.7	given arguments which describe the kind of machine and system you want to compile the
+90.0	591.8	522.0	10.0	program for. The configure script must record the configuration options so that they
+90.0	578.9	178.2	9.7	affect compilation.
+104.9	560.9	522.0	10.0	The description here is the specification of the interface for the configurescript in GNU
+90.0	548.0	522.0	9.7	packages. Many packages implement it using GNU Autoconf (see Section “Introduction”
+90.0	534.9	522.0	9.7	in Autoconf ) and/or GNU Automake (see Section “Introduction” in Automake), but you
+90.0	521.7	522.0	9.7	do not have to use these tools. You can implement it any way you like; for instance, by
+90.0	508.3	496.1	10.0	making configure be a wrapper around a completely different configuration system.
+104.9	490.5	522.0	10.0	Another way for the configure script to operate is to make a link from a standard
+90.0	477.3	522.0	10.0	name such as config.h to the proper configuration file for the chosen system. If you use
+90.0	464.2	522.0	10.0	this technique, the distribution should not contain a file named config.h. This is so that
+90.0	451.3	425.6	9.7	people won’t be able to build the program without configuring it first.
+104.9	433.3	522.0	10.0	Another thing that configure can do is to edit the Makefile. If you do this, the distribu-
+90.0	420.1	522.0	10.0	tion should not contain a file named Makefile. Instead, it should include a file Makefile.in
+90.0	407.3	522.0	9.7	which contains the input used for editing. Once again, this is so that people won’t be able
+90.0	394.1	323.5	9.7	to build the program without configuring it first.
+104.9	376.0	522.0	10.0	If configure does write the Makefile, then Makefile should have a target named
+90.0	362.9	522.0	10.0	Makefile which causes configure to be rerun, setting up the same configuration that
+90.0	349.7	522.0	10.0	was set up last time. The files that configure reads should be listed as dependencies of
+90.0	336.6	138.8	10.0	Makefile.
+104.9	318.8	522.0	10.0	All the files which are output from the configure script should have comments at the
+90.0	305.7	522.0	10.0	beginning stating that they were generated automatically using configure. This is so that
+90.0	292.8	325.9	9.7	users won’t think of trying to edit them by hand.
+104.9	274.8	522.0	10.0	The configure script should write a file named config.status which describes which
+90.0	261.9	522.0	9.7	configuration options were specified when the program was last configured. This file should
+90.0	248.8	410.0	9.7	be a shell script which, if run, will recreate the same configuration.
+104.9	230.7	522.0	10.0	The configurescript should accept an option of the form ‘--srcdir=dirname’ to specify
+90.0	217.8	522.0	9.7	the directory where sources are found (if it is not the current directory). This makes it
+90.0	204.7	522.0	9.7	possible to build the program in a separate directory, so that the actual source directory is
+90.0	191.5	153.3	9.7	not modified.
+104.9	173.5	522.0	10.0	If the user does not specify ‘--srcdir’, then configure should check both. and.. to
+90.0	160.6	522.0	9.7	see if it can find the sources. If it finds the sources in one of these places, it should use
+90.0	147.5	522.0	9.7	them from there. Otherwise, it should report that it cannot find the sources, and should
+90.0	134.3	208.6	9.7	exit with nonzero status.
+104.9	116.2	522.0	10.0	Usually the easy way to support ‘--srcdir’ is by editing a definition of VPATH into the
+90.0	103.4	522.0	9.7	Makefile. Some rules may need to refer explicitly to the specified source directory. To make
+90.0	89.9	522.0	10.0	this possible, configure can add to the Makefile a variable named srcdir whose value is
+90.0	77.1	242.3	9.7	precisely the specified directory.

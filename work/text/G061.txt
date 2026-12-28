@@ -1,0 +1,42 @@
+Chapter 7: The Release Process 57
+user could issue ‘configure CFLAGS=-g CXXFLAGS=-g’ to build with debugging
+information and without the default optimization.
+Specifying variables as arguments to configure, like this:
+./configure CC=gcc
+is preferable to setting them in environment variables:
+CC=gcc ./configure
+as it helps to recreate the same configuration later with config.status. How-
+ever, both methods should be supported.
+All configure scripts should accept all of the “detail” options and the variable settings,
+whether or not they make any difference to the particular package at hand. In particular,
+they should accept any option that starts with ‘--with-’ or ‘--enable-’. This is so users
+will be able to configure an entire GNU source tree at once with a single set of options.
+You will note that the categories ‘--with-’ and ‘--enable-’ are narrow: they do not
+provide a place for any sort of option you might think of. That is deliberate. We want to
+limit the possible configuration options in GNU software. We do not want GNU programs
+to have idiosyncratic configuration options.
+Packages that perform part of the compilation process may support cross-compilation.
+In such a case, the host and target machines for the program may be different.
+The configure script should normally treat the specified type of system as both the
+host and the target, thus producing a program which works for the same type of machine
+that it runs on.
+To compile a program to run on a host type that differs from the build type, use the
+configure option --host=hosttype, where hosttype uses the same syntax as buildtype. The
+host type normally defaults to the build type.
+To configure a cross-compiler, cross-assembler, or what have you, you should specify
+a target different from the host, using the configure option ‘--target=targettype’. The
+syntax for targettype is the same as for the host type. So the command would look like
+this:
+./configure --host=hosttype --target=targettype
+The target type normally defaults to the host type. Programs for which cross-operation
+is not meaningful need not accept the ‘--target’ option, because configuring an entire
+operating system for cross-operation is not a meaningful operation.
+Some programs have ways of configuring themselves automatically. If your program is
+set up to do this, your configure script can simply ignore most of its arguments.
+7.2 Makefile Conventions
+This section describes conventions for writing the Makefiles for GNU programs. Using Au-
+tomake will help you write a Makefile that follows these conventions. For more information
+on portable Makefiles, see posix and Section “Portable Make” in Autoconf.
+7.2.1 General Conventions for Makefiles
+Every Makefile should contain this line:
+SHELL = /bin/sh

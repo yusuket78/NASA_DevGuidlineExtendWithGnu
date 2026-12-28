@@ -1,0 +1,56 @@
+NPR
+7150.2
+Section
+4.1.3 4.1.4 4.1.5 4.1.6 4.1.7 4.2 4.2.3 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+GOTS, MOTS, OSS, or reused software
+components, as part of the technical specification.
+COTS, GOTS, MOTS, OSS, or reused software
+components.
+051 The project manager shall perform software
+requirements analysis based on flowed-down and
+derived requirements from the top-level systems
+engineering requirements, safety and reliability
+analyses, and the hardware specifications and
+design.
+1. Perform a software assurance analysis on the
+detailed software requirements to analyze the
+software requirement sources and identify any
+incorrect, missing, or incomplete requirements.
+184 The project manager shall include software
+related safety constraints, controls, mitigations,
+and assumptions between the hardware, operator,
+and software in the software requirements
+documentation.
+1. Analyze that the software requirements
+documentation contains the software related safety
+constraints, controls, mitigations, and assumptions
+between the hardware, operator, and the software.
+053 The project manager shall track and manage
+changes to the software requirements.
+1. Confirm the software requirements changes are
+documented, tracked, approved, and maintained
+throughout the project life-cycle.
+054 The project manager shall identify, initiate
+corrective actions, and track until closure
+inconsistencies among requirements, project
+plans, and software products.
+1. Monitor identified differences among
+requirements, project plans, and software products to
+confirm they are addressed.
+055 The project manager shall perform requirements
+validation to ensure that the software will
+perform as intended in the customer environment.
+1. Confirm that the project software testing has
+shown that software functions as expected in the
+customer environment.
+Software Architecture
+057 The project manager shall transform the
+requirements for the software into a recorded
+software architecture.
+1. Assess that the software architecture addresses or
+contains the software structure, qualities, interfaces,
+and external/internal components.
+34 of 65

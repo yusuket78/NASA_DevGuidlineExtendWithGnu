@@ -1,0 +1,38 @@
+Chapter 4: Program Behavior for All Programs 21
+‘ignore-indentation’
+‘-I’ in etags.
+‘ignore-init-file’
+‘-f’ in Oleo.
+‘ignore-interrupts’
+‘-i’ in tee.
+‘ignore-matching-lines’
+‘-I’ in diff.
+‘ignore-space-change’
+‘-b’ in diff.
+‘ignore-zeros’
+‘-i’ in tar.
+‘include’ ‘-i’ in etags; ‘-I’ in m4.
+‘include-dir’
+‘-I’ in make.
+‘incremental’
+‘-G’ in tar.
+‘-i’, ‘-l’, and ‘-m’ in Finger.
+‘info’ ‘init-file’
+In some programs, specify the name of the file to read as the user’s init file.
+‘initial’ ‘-i’ in expand.
+‘initial-tab’
+‘-T’ in diff.
+‘inode’ ‘-i’ in ls.
+‘interactive’
+‘-i’ in cp, ln, mv, rm; ‘-e’ in m4; ‘-p’ in xargs; ‘-w’ in tar.
+‘intermix-type’
+‘-p’ in shar.
+‘iso-8601’
+Used in date
+‘jobs’ ‘-j’ in make.
+‘just-print’
+‘-n’ in make.
+‘keep-going’
+‘-k’ in make.
+‘keep-files’
+‘-k’ in csplit.

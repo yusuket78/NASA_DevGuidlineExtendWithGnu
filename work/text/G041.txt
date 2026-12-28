@@ -1,0 +1,44 @@
+Chapter 5: Making The Best Use of C 37
+write either this:
+int foo, bar;
+or this:
+int foo;
+int bar;
+(If they are global variables, each should have a comment preceding it anyway.)
+When you have an if-else statement nested in another if statement, always put braces
+around the if-else. Thus, never write like this:
+if (foo)
+if (bar)
+win ();
+else
+lose ();
+always like this:
+if (foo)
+{
+if (bar)
+win ();
+else
+lose ();
+}
+If you have an if statement nested inside of an else statement, either write else if on
+one line, like this,
+if (foo)
+...
+else if (bar)
+...
+with its then-part indented like the preceding then-part, or write the nested if within
+braces like this:
+if (foo)
+...
+else
+{
+if (bar)
+...
+}
+Don’t declare both a structure tag and variables or typedefs in the same declaration.
+Instead, declare the structure tag separately and then use it to declare the variables or
+typedefs.
+Try to avoid assignments inside if-conditions (assignments inside while-conditions are
+ok). For example, don’t write this:
+if ((foo = (char *) malloc (sizeof *foo)) == NULL)
+fatal ("virtual memory exhausted");

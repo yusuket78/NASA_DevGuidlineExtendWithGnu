@@ -1,0 +1,43 @@
+Chapter 6: Documenting Programs 46
+concepts. (There are, of course, some exceptions.) Also, Unix man pages use a particular
+format which is different from what we use in GNU manuals.
+Please include an email address in the manual for where to report bugs in the text of the
+manual.
+Please do not use the term “pathname” that is used in Unix documentation; use “file
+name” (two words) instead. We use the term “path” only for search paths, which are lists
+of directory names.
+Please do not use the term “illegal” to refer to erroneous input to a computer program.
+Please use “invalid” for this, and reserve the term “illegal” for activities prohibited by law.
+Please do not write ‘()’ after a function name just to indicate it is a function. foo () is
+not a function, it is a function call with no arguments.
+Whenever possible, please stick to the active voice, avoiding the passive, and use the
+present tense, not the future tense. For instance, write “The function foo returns a list
+containing a and b” rather than “A list containing a and b will be returned.” One advantage
+of the active voice is it requires you to state the subject of the sentence; with the passive
+voice, you might omit the subject, which leads to vagueness.
+It is proper to use the future tense when grammar demands it, as in, “If you type x, the
+computer will self-destruct in 10 seconds.”
+6.2 Doc Strings and Manuals
+Some programming systems, such as Emacs, provide a documentation string for each func-
+tion, command or variable. You may be tempted to write a reference manual by compiling
+the documentation strings and writing a little additional text to go around them—but
+you must not do it. That approach is a fundamental mistake. The text of well-written
+documentation strings will be entirely wrong for a manual.
+A documentation string needs to stand alone—when it appears on the screen, there will
+be no other text to introduce or explain it. Meanwhile, it can be rather informal in style.
+The text describing a function or variable in a manual must not stand alone; it appears
+in the context of a section or subsection. Other text at the beginning of the section should
+explain some of the concepts, and should often make some general points that apply to
+several functions or variables. The previous descriptions of functions and variables in the
+section will also have given information about the topic. A description written to stand
+alone would repeat some of that information; this redundancy looks bad. Meanwhile, the
+informality that is acceptable in a documentation string is totally unacceptable in a manual.
+The only good way to use documentation strings in writing a good manual is to use
+them as a source of information for writing good text.
+6.3 Manual Structure Details
+The title page of the manual should state the version of the programs or packages docu-
+mented in the manual. The Top node of the manual should also contain this information.
+If the manual is changing more frequently than or independent of the program, also state a
+version number for the manual in both of these places.
+Each program documented in the manual should have a node named ‘program
+Invocation’ or ‘Invoking program’. This node (together with its subnodes, if any) should

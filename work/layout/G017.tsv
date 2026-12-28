@@ -1,0 +1,49 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	13
+104.9	682.0	522.0	9.7	If you need to mention the version numbers of libraries which are distributed separately
+90.0	668.9	522.0	9.7	from the package which contains this program, you can do so by printing an additional line
+90.0	655.7	522.0	9.7	of version info for each library you want to mention. Use the same format for these lines as
+90.0	642.6	168.0	9.7	for the first line.
+104.9	627.1	522.0	9.7	Please do not mention all of the libraries that the program uses “just for completeness”—
+90.0	613.9	522.0	9.7	that would produce a lot of unhelpful clutter. Please mention library version numbers only
+90.0	600.8	436.5	9.7	if you find in practice that they are very important to you in debugging.
+104.9	585.3	522.0	9.7	The following line, after the version number line or lines, should be a copyright notice.
+90.0	572.1	447.5	9.7	If more than one copyright notice is called for, put each on a separate line.
+104.9	556.6	522.0	9.7	Next should follow a line stating the license, preferably using one of the abbreviations
+90.0	543.5	522.0	9.7	below, and a brief statement that the program is free software, and that users are free to
+90.0	530.3	522.0	9.7	copy and change it. Also mention that there is no warranty, to the extent permitted by
+90.0	517.2	274.3	9.7	law. See recommended wording below.
+104.9	501.7	522.0	9.7	It is ok to finish the output with a list of the major authors of the program, as a way of
+90.0	488.6	152.8	9.7	giving credit.
+104.9	473.1	357.1	9.7	Here’s an example of output that follows these rules:
+118.8	460.4	180.0	7.5	GNU hello 2.3
+118.8	449.9	349.5	7.5	Copyright (C) 2007 Free Software Foundation, Inc.
+118.8	439.5	486.0	7.5	License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>
+118.8	429.0	429.5	7.5	This is free software: you are free to change and redistribute it.
+118.8	418.6	368.3	7.5	There is NO WARRANTY, to the extent permitted by law.
+104.9	402.9	522.0	9.7	You should adapt this to your program, of course, filling in the proper year, copyright
+90.0	389.8	522.0	9.7	holder, name of program, and the references to distribution terms, and changing the rest of
+90.0	376.6	210.5	9.7	the wording as necessary.
+104.9	361.1	522.0	9.7	This copyright notice only needs to mention the most recent year in which changes were
+90.0	348.0	522.0	9.7	made—there’s no need to list the years for previous versions’ changes. You don’t have to
+90.0	334.8	522.0	9.7	mention the name of the program in these notices, if that is inconvenient, since it appeared
+90.0	321.7	522.0	9.7	in the first line. (The rules are different for copyright notices in source files; see Section
+90.0	308.5	372.9	9.7	“Copyright Notices” in Information for GNU Maintainers.)
+104.9	293.1	522.0	9.7	Translations of the above lines must preserve the validity of the copyright notices (see
+90.0	279.9	522.0	9.7	Section 5.8 [Internationalization], page 41). If the translation’s character set supports it,
+90.0	266.4	409.0	10.0	the ‘(C)’ should be replaced with the copyright symbol, as follows:
+108.0	251.3	115.9	10.3	c ⃝
+104.9	235.8	522.0	9.7	Write the word “Copyright” exactly like that, in English. Do not translate it into another
+90.0	222.6	522.0	9.7	language. International treaties recognize the English word “Copyright”; translations into
+90.0	209.5	310.5	9.7	other languages do not have legal significance.
+104.9	194.0	522.0	9.7	Finally, here is the table of our suggested license abbreviations. Any abbreviation can
+90.0	180.5	522.0	10.0	be followed by ‘vversion[+]’, meaning that particular version, or later versions with the
+90.0	167.4	522.0	10.0	‘+’, as shown above. In the case of a GNU license, always indicate the permitted versions
+90.0	154.5	144.6	9.7	in this way.
+104.9	138.7	522.0	10.0	In the case of exceptions for extra permissions with the GPL, we use ‘/’ for a separator;
+90.0	125.9	521.1	9.7	the version number can follow the license abbreviation as usual, as in the examples below.
+90.0	107.8	112.8	10.0	GPL 
+147.6	107.8	507.3	10.0	GNU General Public License, https://www.gnu.org/licenses/gpl.html.
+90.0	89.9	119.6	10.0	LGPL 
+147.6	89.9	522.0	10.0	GNU Lesser General Public License, https://www.gnu.org/licenses/lgpl.
+147.6	76.8	173.5	10.0	html.

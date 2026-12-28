@@ -1,0 +1,66 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	443.8	101.4	13.3	3.1.5 
+77.4	388.0	101.4	13.3	3.1.6 
+77.4	221.9	101.4	13.3	3.1.7 
+77.4	166.2	101.4	13.3	3.1.8 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+168.4	483.9	359.9	13.3	and individuals are taken, recorded, and
+168.4	470.1	214.6	13.3	managed.
+131.2	443.8	149.2	13.3	034 
+168.4	443.8	396.9	13.3	The project manager shall define and document
+168.4	430.0	357.4	13.3	the acceptance criteria for the software.
+419.5	443.8	668.7	13.3	1. Confirm software acceptance criteria are defined
+419.5	430.0	645.4	13.3	and assess the criteria based on guidance in the
+419.5	416.2	655.7	13.3	NASA Software Engineering Handbook, NASA-
+419.5	402.4	484.4	13.3	HDBK-2203.
+131.2	388.0	149.2	13.3	036 
+168.4	388.0	403.6	13.3	The project manager shall establish and maintain
+168.4	374.2	397.9	13.3	the software processes, software documentation
+168.4	360.4	377.3	13.3	plans, list of developed electronic products,
+168.4	346.6	386.2	13.3	deliverables, and list of tasks for the software
+168.4	332.8	391.4	13.3	development that are required for the project’s
+168.4	319.0	367.2	13.3	software developers, as well as the action
+168.4	305.2	353.9	13.3	required (e.g., approval, review) of the
+168.4	291.4	359.6	13.3	Government upon receipt of each of the
+168.4	277.7	229.2	13.3	deliverables.
+419.5	388.0	676.3	13.3	1. Confirm the following are approved, implemented,
+419.5	374.2	565.1	13.3	and updated per requirements:
+419.5	360.4	671.2	13.3	a. Software processes, including software assurance,
+419.5	346.6	601.3	13.3	software safety, and IV&V processes.
+419.5	332.8	580.3	13.3	b. Software documentation plans,
+419.5	319.0	676.4	13.3	c. List of developed electronic products, deliverables,
+419.5	305.2	436.8	13.3	and
+419.5	291.4	662.6	13.3	d. List of tasks required or needed for the project’s
+419.5	277.7	528.7	13.3	software development.
+419.5	263.9	671.5	13.3	2. Confirm that any required government actions are
+419.5	250.1	625.0	13.3	established and maintained upon receipt of
+419.5	236.3	604.7	13.3	deliverables (e.g., approvals, reviews).
+131.2	221.9	149.2	13.3	037 
+168.4	221.9	396.9	13.3	The project manager shall define and document
+168.4	208.1	406.2	13.3	the milestones at which the software developer(s)
+168.4	194.3	353.5	13.3	progress will be reviewed and audited.
+419.5	221.9	678.0	13.3	1. Confirm that milestones for reviewing and auditing
+419.5	208.1	631.6	13.3	software developer progress are defined and
+419.5	194.3	481.0	13.3	documented.
+419.5	180.5	629.0	13.3	2. Participate in project milestones reviews.
+131.2	166.2	149.2	13.3	039 
+168.4	166.2	392.2	13.3	The project manager shall require the software
+168.4	152.3	383.2	13.3	developer(s) to periodically report status and
+168.4	138.5	391.8	13.3	provide insight into software development and
+168.4	124.7	369.2	13.3	test activities; at a minimum, the software
+168.4	110.9	403.1	13.3	developer(s) will be required to allow the project
+168.4	97.2	389.1	13.3	manager and software assurance personnel to:
+168.4	83.4	316.7	13.3	a. Monitor product integration.
+419.5	166.2	660.7	13.3	1. Confirm that software developer(s) periodically
+419.5	152.3	640.3	13.3	report status and provide insight to the project
+419.5	138.5	463.7	13.3	manager.
+419.5	124.7	568.5	13.3	2. Monitor product integration.
+419.5	110.9	640.4	13.3	3. Analyze the verification activities to ensure
+419.5	97.2	467.7	13.3	adequacy.
+376.0	26.6	416.0	13.3	18 of 65

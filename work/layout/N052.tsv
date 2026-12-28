@@ -1,0 +1,38 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+81.4	706.2	503.0	13.3	4.4.2.10 The IV&V Provider shall track and evaluate changes to software products to
+81.4	692.4	506.7	13.3	evaluate for possible changes in the IV&V Provider’s risk analysis and potential adverse
+81.4	678.6	364.8	13.3	impacts to the software system and the development effort.
+81.4	652.8	529.3	13.3	4.4.2.11 The IV&V Provider shall assess the software development lifecycle for suitability
+81.4	639.0	505.8	13.3	for the problem to be solved and identify and communicate any risks associated with the
+81.4	625.2	507.6	13.3	chosen life cycle to the responsible organizations’ project management, engineering, and
+81.4	611.4	225.0	13.3	software assurance personnel.
+81.4	585.6	536.2	13.3	4.4.2.12 The IV&V Provider shall identify, analyze, track, communicate, and record risks to
+81.4	571.8	486.1	13.3	the software and development project in accordance with NPR 8000.4, Agency Risk
+81.4	558.0	531.4	13.3	Management Procedural Requirements to the responsible organizations’ project management,
+81.4	544.2	307.8	13.3	engineering, and software assurance personnel.
+81.4	518.4	502.5	13.3	4.4.2.13 The IV&V Provider shall verify the project implements the requirements for
+81.4	504.6	519.5	13.3	software listed in NPR 7150.2 and communicate any risks to the responsible organizations’
+81.4	490.8	411.5	13.3	project management, engineering, and software assurance personnel.
+81.4	465.0	529.3	13.3	4.4.2.14 The IV&V Provider shall track, record, and communicate defects/issues and other
+81.4	451.2	514.5	13.3	results found during the execution of IV&V analysis and independent IV&V testing to the
+81.4	437.4	488.1	13.3	responsible organizations’ project management, engineering, and software assurance
+81.4	423.6	130.9	13.3	personnel.
+81.4	397.8	536.5	13.3	4.4.2.15 The IV&V Provider shall ensure that the identified defects and issues are addressed
+81.4	384.0	150.2	13.3	by the project.
+81.4	358.2	538.0	13.3	4.4.2.16 The IV&V Provider shall ensure that software planned for reuse meets the fit, form,
+81.4	344.4	353.1	13.3	and function as a component within the new application.
+81.4	318.6	487.2	13.3	4.4.2.17 The IV&V Provider shall ensure that the system architecture contains the
+81.4	304.8	531.0	13.3	computing-related items (subsystems, components, etc.) to carry out the system's mission and
+81.4	291.0	354.2	13.3	satisfy user needs and operational scenarios or use cases.
+81.4	265.2	520.9	13.3	4.4.2.18 The IV&V Provider shall ensure that a basis for the engineering and planning of
+81.4	251.4	486.3	13.3	computing-related functions is the operations, mission objectives (including mission
+81.4	237.6	215.1	13.3	retirement), and the system.
+81.4	211.8	539.2	13.3	4.4.2.19 The IV&V Provider shall ensure that feasibility and trade studies provide the results
+81.4	197.9	450.3	13.3	to confidently support the critical decisions that drove the need for the study.
+81.4	172.1	496.5	13.3	4.4.2.20 The IV&V Provider shall ensure that known software-based hazard causes,
+81.4	158.3	520.2	13.3	contributors, and controls are identified, documented, and trace to the project requirements.
+81.4	132.5	488.2	13.3	4.4.2.21 The IV&V Provider shall ensure that known security threats and risks are
+81.4	118.7	501.6	13.3	identified, appropriately documented, and updated throughout the mission lifecycle and
+81.4	104.9	497.8	13.3	communicated to the responsible organizations’ project management, engineering, and
+81.4	91.2	225.0	13.3	software assurance personnel.
+281.7	26.6	321.7	13.3	52 of 65

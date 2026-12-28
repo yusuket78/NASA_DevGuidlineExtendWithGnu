@@ -1,0 +1,44 @@
+90.0	731.8	522.0	9.7	Chapter 4: Program Behavior for All Programs 7
+104.9	682.0	522.0	9.7	But we do not follow either of these specifications rigidly, and there are specific points
+90.0	668.9	515.1	9.7	on which we decided not to follow them, so as to make the GNU system better for users.
+104.9	652.9	522.0	9.7	For instance, Standard C says that nearly all extensions to C are prohibited. How silly!
+90.0	639.7	522.0	9.7	GCC implements many extensions, some of which were later adopted as part of the standard.
+90.0	626.6	522.0	9.7	If you want these constructs to give an error message as “required” by the standard, you
+90.0	613.1	522.0	10.0	must specify ‘--pedantic’, which was implemented only so that we can say “GCC is a
+90.0	600.3	519.5	9.7	100% implementation of the standard”, not because there is any reason to actually use it.
+104.9	584.0	522.0	10.0	POSIX specifies that ‘df’ and ‘du’ must output sizes by default in units of 512 bytes.
+90.0	571.1	522.0	9.7	What users want is units of 1k, so that is what we do by default. If you want the ridiculous
+90.0	557.7	522.0	10.0	behavior “required” by POSIX, you must set the environment variable ‘POSIXLY_CORRECT’
+90.0	544.5	386.3	10.0	(which was originally going to be named ‘POSIX_ME_HARDER’).
+104.9	528.9	522.0	9.7	GNU utilities also depart from the letter of the POSIX specification when they support
+90.0	515.7	522.0	9.7	long-named command-line options, and intermixing of options with ordinary arguments.
+90.0	502.6	522.0	9.7	This minor incompatibility with POSIX is never a problem in practice, and it is very
+90.0	489.4	120.7	9.7	useful.
+104.9	473.4	522.0	9.7	In particular, don’t reject a new feature, or remove an old one, merely because a standard
+90.0	460.3	273.6	9.7	says it is “forbidden” or “deprecated”.
+90.0	431.0	302.3	12.7	4.2 Writing Robust Programs
+90.0	412.6	522.0	9.7	Avoid arbitrary limits on the length or number of any data structure, including file names,
+90.0	399.4	522.0	9.7	lines, files, and symbols, by allocating all data structures dynamically. In most Unix utilities,
+90.0	386.3	449.5	9.7	“long lines are silently truncated”. This is not acceptable in a GNU utility.
+104.9	370.3	522.0	9.7	Utilities reading files should not drop NUL characters, or any other nonprinting charac-
+90.0	357.1	522.0	9.7	ters. Programs should work properly with multibyte character encodings, such as UTF-8.
+90.0	344.0	353.8	9.7	You can use libiconv to deal with a range of encodings.
+104.9	328.0	522.0	9.7	Check every system call for an error return, unless you know you wish to ignore errors.
+90.0	314.5	522.0	10.0	Include the system error text (from strerror, or equivalent) in every error message resulting
+90.0	301.7	522.0	9.7	from a failing system call, as well as the name of the file if any and the name of the utility.
+90.0	288.5	364.1	9.7	Just “cannot open foo.c” or “stat failed” is not sufficient.
+104.9	272.2	522.0	10.0	Check every call to malloc or realloc to see if it returned NULL. Check realloc even
+90.0	259.4	522.0	9.7	if you are making the block smaller; in a system that rounds block sizes to a power of 2,
+90.0	245.9	371.6	10.0	realloc may get a different block if you ask for less space.
+104.9	229.9	522.0	10.0	You must expect free to alter the contents of the block that was freed. Anything you
+90.0	216.8	400.6	10.0	want to fetch from the block, you must fetch before calling free.
+104.9	200.8	522.0	10.0	If malloc fails in a noninteractive program, make that a fatal error. In an interactive
+90.0	188.0	522.0	9.7	program (one that reads commands from the user), it is better to abort the command and
+90.0	174.8	522.0	9.7	return to the command reader loop. This allows the user to kill other processes to free up
+90.0	161.7	330.7	9.7	virtual memory, and then try the command again.
+104.9	145.4	522.0	10.0	Use getopt_long to decode arguments, unless the argument syntax makes this unrea-
+90.0	132.5	128.2	9.7	sonable.
+104.9	116.5	522.0	9.7	When static storage is to be written in during program execution, use explicit C code
+90.0	103.4	522.0	9.7	to initialize it. This way, restarting the program (without reloading it), or part of it, will
+90.0	90.2	522.0	9.7	reinitialize those variables. Reserve C initialized declarations for data that will not be
+90.0	77.1	131.5	9.7	changed.

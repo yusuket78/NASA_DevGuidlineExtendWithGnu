@@ -1,0 +1,57 @@
+NPR
+7150.2
+Section
+3.1.5 3.1.6 3.1.7 3.1.8 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+and individuals are taken, recorded, and
+managed.
+034 The project manager shall define and document
+the acceptance criteria for the software.
+1. Confirm software acceptance criteria are defined
+and assess the criteria based on guidance in the
+NASA Software Engineering Handbook, NASA-
+HDBK-2203.
+036 The project manager shall establish and maintain
+the software processes, software documentation
+plans, list of developed electronic products,
+deliverables, and list of tasks for the software
+development that are required for the project’s
+software developers, as well as the action
+required (e.g., approval, review) of the
+Government upon receipt of each of the
+deliverables.
+1. Confirm the following are approved, implemented,
+and updated per requirements:
+a. Software processes, including software assurance,
+software safety, and IV&V processes.
+b. Software documentation plans,
+c. List of developed electronic products, deliverables,
+and
+d. List of tasks required or needed for the project’s
+software development.
+2. Confirm that any required government actions are
+established and maintained upon receipt of
+deliverables (e.g., approvals, reviews).
+037 The project manager shall define and document
+the milestones at which the software developer(s)
+progress will be reviewed and audited.
+1. Confirm that milestones for reviewing and auditing
+software developer progress are defined and
+documented.
+2. Participate in project milestones reviews.
+039 The project manager shall require the software
+developer(s) to periodically report status and
+provide insight into software development and
+test activities; at a minimum, the software
+developer(s) will be required to allow the project
+manager and software assurance personnel to:
+a. Monitor product integration.
+1. Confirm that software developer(s) periodically
+report status and provide insight to the project
+manager.
+2. Monitor product integration.
+3. Analyze the verification activities to ensure
+adequacy.
+18 of 65

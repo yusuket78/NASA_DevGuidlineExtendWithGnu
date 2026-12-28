@@ -1,0 +1,47 @@
+90.0	731.8	273.6	9.7	Chapter 5: Making The Best Use of C 
+511.1	731.8	522.0	9.7	41
+104.9	682.0	522.0	9.7	Hence, there is little reason to support old C or non-POSIX systems, and you may
+90.0	668.9	522.0	9.7	want to take advantage of standard C and POSIX to write clearer, more portable, or faster
+90.0	655.7	522.0	9.7	code. You should use standard interfaces where possible; but if GNU extensions make your
+90.0	642.6	522.0	9.7	program more maintainable, powerful, or otherwise better, don’t hesitate to use them. In
+90.0	629.4	522.0	9.7	any case, don’t make your own declaration of system functions; that’s a recipe for conflict.
+104.9	613.3	522.0	9.7	Despite the standards, nearly every library function has some sort of portability issue
+90.0	600.1	344.1	9.7	on some system or another. Here are some examples:
+90.0	580.6	112.9	10.0	open 
+90.0	561.5	124.4	10.0	printf 
+147.6	580.6	431.8	10.0	Names with trailing /’s are mishandled on many platforms.
+147.6	561.5	522.0	10.0	long doublemay be unimplemented; floating values Infinity and NaN are often
+147.6	548.6	420.7	9.7	mishandled; output for large precisions may be incorrect.
+90.0	529.2	135.8	10.0	readlink 
+147.6	529.2	319.5	10.0	May return int instead of ssize_t.
+90.0	510.0	118.6	10.0	scanf 
+147.6	510.0	344.0	10.0	On Windows, errno is not set on failure.
+104.9	490.9	522.0	10.0	Gnulib (https://www.gnu.org/software/gnulib/) is a big help in this regard. Gnulib
+90.0	478.0	522.0	9.7	provides implementations of standard interfaces on many of the systems that lack them,
+90.0	464.9	522.0	9.7	including portable implementations of enhanced GNU interfaces, thereby making their use
+90.0	451.7	522.0	9.7	portable, and of POSIX interfaces, some of which are missing even on up-to-date GNU
+90.0	438.6	129.9	9.7	systems.
+104.9	422.4	522.0	9.7	Gnulib also provides many useful non-standard interfaces; for example, C implementa-
+90.0	409.2	522.0	9.7	tions of standard data structures (hash tables, binary trees), error-checking wrappers for
+90.0	395.8	478.7	10.0	memory allocation functions (xmalloc, xrealloc), and output of error messages.
+104.9	379.9	522.0	9.7	Gnulib integrates with GNU Autoconf and Automake to remove much of the burden of
+90.0	366.8	522.0	9.7	writing portable code from the programmer: Gnulib makes your configure script automat-
+90.0	353.6	522.0	9.7	ically determine what features are missing and use the Gnulib code to supply the missing
+90.0	340.5	121.0	9.7	pieces.
+104.9	324.3	522.0	9.7	The Gnulib and Autoconf manuals have extensive sections on portability: Section “In-
+90.0	310.9	522.0	10.0	troduction” in Gnulib and see Section “Portable C and C++” in Autoconf . Please consult
+90.0	298.0	225.6	9.7	them for many more details.
+90.0	268.4	257.7	12.7	5.8 Internationalization
+90.0	250.0	522.0	9.7	GNU has a library called GNU gettext that makes it easy to translate the messages in a
+90.0	236.8	522.0	9.7	program into various languages. You should use this library in every program. Use English
+90.0	223.7	522.0	9.7	for the messages as they appear in the program, and let gettext provide the way to translate
+90.0	210.5	217.7	9.7	them into other languages.
+104.9	194.0	522.0	10.0	Using GNU gettext involves putting a call to the gettext macro around each string that
+90.0	181.2	249.8	9.7	might need translation—like this:
+118.8	164.7	410.9	9.1	printf (gettext ("Processing file '%s'..."), file);
+90.0	148.6	522.0	10.0	This permits GNU gettext to replace the string "Processing file '%s'..." with a trans-
+90.0	135.7	153.7	9.7	lated version.
+104.9	119.2	522.0	10.0	Once a program uses gettext, please make a point of writing calls to gettext when you
+90.0	106.4	283.9	9.7	add new strings that call for translation.
+104.9	90.2	522.0	9.7	Using GNU gettext in a package involves specifying a text domain name for the pack-
+90.0	77.1	522.0	9.7	age. The text domain name is used to separate the translations for this package from the

@@ -1,0 +1,37 @@
+Chapter 6: Documenting Programs 51
+(term-undecodable-input): New tests.
+2019-06-15 Paul Eggert <eggert@cs.ucla.edu>
+Port to platforms where tputs is in libtinfow
+* configure.ac (tputs_library): Also try tinfow, ncursesw (Bug#33977).
+2019-02-08 Eli Zaretskii <eliz@gnu.org>
+Improve documentation of ’date-to-time’ and ’parse-time-string’
+* doc/lispref/os.texi (Time Parsing): Document
+’parse-time-string’, and refer to it for the description of
+the argument of ’date-to-time’.
+* lisp/calendar/time-date.el (date-to-time): Refer in the doc
+string to ’parse-time-string’ for more information about the
+format of the DATE argument. (Bug#34303)
+If you mention the names of the modified functions or variables, it’s important to name
+them in full. Don’t abbreviate function or variable names, and don’t combine them. Sub-
+sequent maintainers will often search for a function name to find all the change log entries
+that pertain to it; if you abbreviate the name, they won’t find it when they search.
+For example, some people are tempted to abbreviate groups of function names by writing
+‘* register.el ({insert,jump-to}-register)’; this is not a good idea, since searching
+for jump-to-register or insert-register would not find that entry.
+Separate unrelated change log entries with blank lines. Don’t put blank lines between
+individual changes of an entry. You can omit the file name and the asterisk when successive
+individual changes are in the same file.
+Break long lists of function names by closing continued lines with ‘)’, rather than ‘,’,
+and opening the continuation with ‘(’. This makes highlighting in Emacs work better. Here
+is an example:
+* src/keyboard.c (menu_bar_items, tool_bar_items)
+(Fexecute_extended_command): Deal with ’keymap’ property.
+The easiest way to add an entry to ChangeLog is with the Emacs command M-x
+add-change-log-entry, or its variant C-x 4 a (add-change-log-entry-other-window).
+This automatically collects the name of the changed file and the changed function or
+variable, and formats a change log entry according to the conventions described above,
+leaving it up to you to describe the changes you made to that function or variable.
+When you install someone else’s changes, put the contributor’s name in the change log
+entry rather than in the text of the entry. In other words, write this:
+2002-07-14 John Doe <jdoe@gnu.org>
+* sewing.c: Make it sew.

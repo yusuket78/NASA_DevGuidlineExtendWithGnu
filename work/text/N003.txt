@@ -1,0 +1,12 @@
+NASA-STD-8739.8B
+FOREWORD
+This NASA Technical Standard is published by the National Aeronautics and Space
+Administration (NASA) to provide uniform engineering and technical requirements for
+processes, procedures, practices, and methods that have been endorsed as standard for NASA
+facilities, programs, and projects, including requirements for selection, application, and design
+criteria of an item.
+This standard was developed by the NASA Office of Safety and Mission Assurance (OSMA).
+Requests for information, corrections, or additions to this standard should be submitted to the OSMA
+by email to Agency-SMA-Policy-Feedback@mail.nasa.gov or via the “Email Feedback” link at
+https://standards.nasa.gov.
+3 of 65

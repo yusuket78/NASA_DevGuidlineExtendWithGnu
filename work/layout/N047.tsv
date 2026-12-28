@@ -1,0 +1,43 @@
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+77.4	525.7	100.7	13.3	NPR
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+77.4	511.9	110.4	13.3	7150.2
+141.4	511.9	147.4	13.3	#
+77.4	498.1	113.4	13.3	Section
+419.5	483.9	636.0	13.3	4. Maintain or access the number of software
+419.5	470.1	650.5	13.3	nonconformances at each severity level for each
+419.5	456.3	555.7	13.3	software configuration item.
+77.4	442.0	101.4	13.3	5.5.3 
+131.2	442.0	149.2	13.3	203 
+168.4	442.0	402.0	13.3	The project manager shall implement mandatory
+168.4	428.2	406.5	13.3	assessments of reported non-conformances for all
+168.4	414.4	374.7	13.3	COTS, GOTS, MOTS, OSS, and/or reused
+168.4	400.6	273.6	13.3	software components.
+419.5	442.0	628.5	13.3	1. Confirm the evaluations of reported non-
+419.5	428.2	673.0	13.3	conformances for all COTS, GOTS, MOTS, OSS, or
+419.5	414.4	678.3	13.3	reused software components are occurring throughout
+419.5	400.6	521.6	13.3	the project life-cycle.
+419.5	386.8	655.3	13.3	2. Assess the impact of non-conformances on the
+419.5	373.0	651.0	13.3	project software's safety, quality, and reliability.
+77.4	358.6	101.4	13.3	5.5.4 
+131.2	358.6	149.2	13.3	204 
+168.4	358.6	386.6	13.3	The project manager shall implement process
+168.4	344.8	393.0	13.3	assessments for all high severity software non-
+168.4	331.0	343.4	13.3	conformances (closed loop process).
+419.5	358.6	666.7	13.3	1. Perform or confirm that a root cause analysis has
+419.5	344.8	639.3	13.3	been completed on all identified high severity
+419.5	331.0	669.7	13.3	software nonconformances, the results are recorded,
+419.5	317.2	651.9	13.3	and the results have been assessed for adequacy.
+419.5	303.4	659.3	13.3	2. Confirm that the project analyzed the processes
+419.5	289.7	665.6	13.3	identified in the root cause analysis associated with
+419.5	275.9	638.9	13.3	the high severity software non-conformances.
+419.5	262.1	647.0	13.3	3. Assess opportunities for improvement on the
+419.5	248.3	637.9	13.3	processes identified in the root cause analysis
+419.5	234.5	645.4	13.3	associated with the high severity software non-
+419.5	220.7	489.6	13.3	conformances.
+419.5	206.9	668.0	13.3	4. Perform or confirm tracking of corrective actions
+419.5	193.1	616.1	13.3	to closure on high severity software non-
+419.5	179.3	489.6	13.3	conformances.
+376.0	26.6	416.0	13.3	47 of 65

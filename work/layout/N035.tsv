@@ -1,0 +1,55 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	442.0	101.4	13.3	4.2.4 
+77.4	342.0	92.4	13.3	4.3 
+77.4	326.5	101.4	13.3	4.3.2 
+77.4	160.4	92.4	13.3	4.4 
+77.4	144.9	101.4	13.3	4.4.2 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+419.5	483.9	637.5	13.3	2. Analyze the software architecture to assess
+419.5	470.1	644.2	13.3	whether software safety and mission assurance
+419.5	456.3	523.6	13.3	requirements are met.
+131.2	442.0	149.2	13.3	143 
+168.4	442.0	387.6	13.3	The project manager shall perform a software
+168.4	428.2	407.5	13.3	architecture review on the following categories of
+168.4	414.4	209.6	13.3	projects:
+168.4	400.6	403.9	13.3	a. Category 1 Projects as defined in NPR 7120.5.
+168.4	386.8	401.6	13.3	b. Category 2 Projects as defined in NPR 7120.5
+168.4	373.0	367.7	13.3	that have Class A or Class B payload risk
+168.4	359.2	315.3	13.3	classification per NPR 8705.4.
+419.5	442.0	652.4	13.3	1. Assess the results of or participate in software
+419.5	428.2	653.5	13.3	architecture review activities held by the project.
+168.4	342.0	248.6	13.3	Software Design
+131.2	326.5	149.2	13.3	058 
+168.4	326.5	394.2	13.3	The project manager shall develop, record, and
+168.4	312.7	404.6	13.3	maintain a software design based on the software
+168.4	298.9	406.6	13.3	architectural design that describes the lower-level
+168.4	285.1	389.5	13.3	units so that they can be coded, compiled, and
+168.4	271.3	199.3	13.3	tested.
+419.5	326.5	662.6	13.3	1. Assess the software design against the hardware
+419.5	312.7	655.6	13.3	and software requirements and identify any gaps.
+419.5	298.9	677.5	13.3	2. Assess the software design to verify that the design
+419.5	285.1	661.9	13.3	is consistent with the software architectural design
+419.5	271.3	664.3	13.3	concepts and that the software design describes the
+419.5	257.5	666.6	13.3	lower-level units to be coded, compiled, and tested.
+419.5	243.7	628.7	13.3	3. Assess that the design does not introduce
+419.5	229.9	659.7	13.3	undesirable behaviors or unnecessary capabilities.
+419.5	216.1	676.3	13.3	4. Confirm that the software design implements all of
+419.5	202.3	614.0	13.3	the required safety-critical functions and
+419.5	188.5	485.0	13.3	requirements.
+419.5	174.7	652.0	13.3	5. Perform a software assurance design analysis.
+168.4	160.4	290.6	13.3	Software Implementation
+131.2	144.9	149.2	13.3	060 
+168.4	144.9	365.4	13.3	The project manager shall implement the
+168.4	131.1	338.5	13.3	software design into software code.
+419.5	144.9	657.4	13.3	1. Confirm that the software code implements the
+419.5	131.1	502.7	13.3	software designs.
+419.5	117.3	618.1	13.3	2. Confirm that the code does not contain
+419.5	103.5	615.4	13.3	functionality not defined in the design or
+419.5	89.7	485.0	13.3	requirements.
+376.0	26.6	416.0	13.3	35 of 65

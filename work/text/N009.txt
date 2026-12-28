@@ -1,0 +1,30 @@
+NASA-STD-8739.8B
+3. ACRONYMS AND DEFINITIONS
+3.1 Acronyms and Abbreviations
+CMMI®️ Capability Maturity Model Integration
+COTS Commercial Off-The-Shelf
+GOTS Government Off-The-Shelf
+IEEE Institute of Electrical and Electronics Engineers
+IPEP IV&V Project Execution Plan
+IV&V Independent Verification and Validation
+MOTS Modified Off-The-Shelf
+NASA National Aeronautics and Space Administration
+NIST National Institute of Standards and Technology
+NPD NASA Policy Directive
+NPR NASA Procedural Requirements
+OSMA HQ Office, Safety and Mission Assurance
+OSS Open Source Software
+SASS Software Assurance and Software Safety
+SWE Software Engineering
+TA Technical Authority
+3.2 Definitions
+Accredit. The official acceptance of a software development tool, model, or simulation
+(including associated data) to use for a specific purpose.
+Acquirer. The entity or individual who specifies the requirements and accepts the resulting
+software products. The Acquirer is usually NASA or an organization within the Agency but can
+also refer to the prime contractor-subcontractor relationship.
+Analyze. Review results in-depth, look at relationships of activities, examine methodologies in
+detail, follow methodologies such as Failure Mode and Effects Analysis, Fault Tree Analysis,
+trending, and metrics analysis. Examine processes, plans, products, and task lists for
+completeness, consistency, accuracy, reasonableness, and compliance with requirements. The
+9 of 65

@@ -1,0 +1,34 @@
+244.7	739.9	367.3	15.5	NASA-STD-8739.8B
+72.0	706.2	502.1	13.3	Deliverable. Report or item that has to be completed and delivered under the terms of an
+72.0	692.4	482.3	13.3	agreement or contract. Products may also be deliverables, e.g., software requirements
+72.0	678.6	274.2	13.3	specifications, detailed design documents.
+72.0	652.8	515.5	13.3	Develop. To produce or create a product or document and mature or advance the product or
+72.0	639.0	160.6	13.3	document content.
+72.0	613.2	529.0	13.3	Ensure. When software assurance or software safety personnel perform the specified software
+72.0	599.4	320.5	13.3	assurance and software safety activities themselves.
+72.0	573.6	531.3	13.3	Event. (1) occurrence of a particular set of circumstances (2) external or internal stimulus used
+72.0	559.8	536.6	13.3	for synchronization purposes (3) change detectable by the subject software (4) fact that an action
+72.0	546.0	503.1	13.3	has taken place (5) singular moment in time at which some perceptible phenomenological
+72.0	532.2	393.9	13.3	change (energy, matter, or information) occurs at the port of a unit.
+72.0	506.4	529.2	13.3	Hazard. A state or a set of conditions, internal or external to a system, that has the potential to
+72.0	492.6	129.3	13.3	cause harm.
+72.0	466.8	476.6	13.3	Hazard Analysis. Identifying and evaluating existing and potential hazards and the
+72.0	453.0	335.0	13.3	recommended mitigation for the hazard sources found.
+72.0	427.2	409.1	13.3	Hazard Control. Means of reducing the risk of exposure to a hazard.
+72.0	401.4	532.8	13.3	Hazardous Operation/Work Activity. Hazardous Operation/Work Activity. Any operation or
+72.0	387.6	539.1	13.3	other work activity that, without the implementation of proper mitigations, has a high potential to
+72.0	373.8	506.8	13.3	result in loss of life, serious injury to personnel or public, or damage to property due to the
+72.0	360.0	434.9	13.3	material or equipment involved or the nature of the operation/activity itself.
+72.0	334.2	529.5	13.3	Independent Verification and Validation (IV&V). Verification and validation performed by
+72.0	320.4	537.5	13.3	an organization that is technically, managerially, and financially independent of the development
+72.0	306.6	290.0	13.3	organization. (Source: ISO/IEC/IEEE 24765)
+72.0	280.8	384.5	13.3	Inhibit. Design feature that prevents the operation of a function.
+72.0	255.0	474.9	13.3	Maintain. To continue to have; to keep in existence, to stay up-to-date and correct.
+72.0	229.2	520.1	13.3	Mission Critical. Item or function must retain its operational capability to assure no mission
+72.0	215.4	341.2	13.3	failure (i.e., for mission success). (Source: NPR 8715.3)
+72.0	189.5	508.2	13.3	Monitor. (1) software tool or hardware device that operates concurrently with a system or
+72.0	175.7	488.1	13.3	component and supervises, records, analyzes, or verifies the operation of the system or
+72.0	161.9	517.3	13.3	component; (2) collect project performance data with respect to a plan, produce performance
+72.0	148.1	377.9	13.3	measures, and report and disseminate performance information.
+72.0	122.3	453.5	13.3	Participate. To be a part of the activity, audit, review, meeting, or assessment.
+286.0	26.6	326.0	13.3	11 of 65

@@ -1,0 +1,63 @@
+69.0	708.0	163.4	11.0	Software Cause Areas
+69.0	696.5	118.7	11.0	to Consider
+69.0	534.0	169.0	11.0	Operating systems errors 
+69.0	358.3	150.4	11.0	Programmable logic
+69.0	346.7	121.0	11.0	device errors
+69.0	206.4	143.3	11.0	Flight system time
+69.0	194.9	146.0	11.0	management errors
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+183.3	708.0	294.8	11.0	Potential Software Causes
+183.3	684.0	245.9	11.0	6. Cycle jitter
+183.3	672.5	261.6	11.0	7. Cycle over-run
+183.3	660.9	530.8	11.0	8. Deadlock (trying to write to the same memory at the same time or trying to update
+201.3	649.5	267.4	11.0	while reading it)
+183.3	638.0	399.7	11.0	9. Reset during program upload (PROM corruption)
+183.3	626.5	283.7	11.0	10. Reset with no restart
+183.3	615.0	453.4	11.0	11. Single or double event upset/bit flip or Hardware induced error
+183.3	603.5	363.1	11.0	12. Time to reset greater than time to failure
+183.3	591.9	398.5	11.0	13. Unintended persistent data/configuration on reset
+183.3	580.5	430.2	11.0	14. Watchdog active during reboot causing infinite boot loop
+183.3	569.0	271.0	11.0	15. Watchdog failure
+183.3	557.5	458.3	11.0	16. Failure to detect and transition to redundant or backup computer
+183.3	546.0	423.2	11.0	17. Incorrect or stale data in redundant or backup computer
+183.3	534.0	533.2	11.0	1. Application software incompatibility with upgrades/patches to an operating system
+183.3	521.6	534.7	11.0	2. Cyclomatic Complexity levels, the complexity of software components (preventing
+201.3	509.1	439.6	11.0	thorough testing and increasing likelihood of coding errors)
+183.3	496.8	494.5	11.0	3. Defects in Real-Time Operating System (RTOS) Board Support software
+183.3	485.2	523.8	11.0	4. Defects in the Real-Time Operating System (RTOS) Commercial-Off-The-Shelf
+201.3	473.7	272.0	11.0	(COTS) Software
+183.3	462.2	378.5	11.0	5. Missing or incorrect software error handling
+183.3	450.8	274.3	11.0	6. Partitioning errors
+183.3	439.3	291.2	11.0	7. Shared resource errors
+183.3	427.8	344.7	11.0	8. Single or double event upset/bit flip
+183.3	416.2	332.1	11.0	9. Doesn't do what the user expects
+183.3	404.7	294.9	11.0	10. Excessive functionality
+183.3	393.2	269.3	11.0	11. Missing function
+183.3	381.8	264.9	11.0	12. Wrong function
+183.3	370.3	410.9	11.0	13. Inadequate protection against operating system bugs
+183.3	358.3	534.7	11.0	1. Cyclomatic Complexity levels, the complexity of software components (preventing
+201.3	345.8	439.6	11.0	thorough testing and increasing likelihood of coding errors)
+183.3	333.4	486.9	11.0	2. Errors in programming and simulation tools used for PLC development
+183.3	321.9	410.6	11.0	3. Errors in the Programmable Logic Device interfaces
+183.3	310.4	388.2	11.0	4. Errors in the Software/Firmware Logic Design
+183.3	299.0	491.7	11.0	5. Missing software error handling in the Software/Firmware Logic Design
+183.3	287.5	440.9	11.0	6. Programmable Logic Controller (PLC) logic/sequence error
+183.3	275.9	451.3	11.0	7. Single or double event upset/bit flip or hardware induced error
+183.3	264.4	256.5	11.0	8. Timing errors
+183.3	252.9	332.2	11.0	9. Doesn't do what the user expects
+183.3	241.4	294.9	11.0	10. Excessive functionality
+183.3	230.0	269.3	11.0	11. Missing function
+183.3	218.5	264.9	11.0	12. Wrong function
+183.3	206.4	348.6	11.0	1. Incorrect data latency/sampling rates
+183.3	194.9	414.1	11.0	2. Failure to terminate/complete process in a given time
+183.3	183.4	278.5	11.0	3. Incorrect time sync
+183.3	171.9	533.7	11.0	4. Latent data (Data delayed or not provided in required time) MET timing issues and
+201.3	160.3	247.4	11.0	distribution
+183.3	148.9	508.4	11.0	5. Incorrect function execution, performing a function at the wrong time, out of
+201.3	137.4	409.3	11.0	sequence, or when the program is in the wrong state
+183.3	125.9	267.6	11.0	6. Race Conditions
+183.3	114.4	533.9	11.0	7. The software cannot respond to an off-nominal condition within the time needed to
+201.3	102.9	308.0	11.0	prevent a hazardous event.
+183.3	91.4	316.3	11.0	8. Time function runs fast/slow
+183.3	80.0	456.5	11.0	9. Time skips (e.g., Global Positioning System time correction)
+281.7	26.6	321.7	13.3	60 of 65

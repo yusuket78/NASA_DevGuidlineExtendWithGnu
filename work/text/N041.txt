@@ -1,0 +1,50 @@
+NPR
+7150.2
+Section
+4.6.3 4.6.4 4.6.5 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+2. Confirm that the project implements software
+operations, software maintenance, and software
+retirement plans.
+077 The project manager shall complete and deliver
+the software product to the customer with
+appropriate records, including as-built records, to
+support the operations and maintenance phase of
+the software’s life-cycle.
+1. Confirm that the correct version of the products is
+provided, including as-built documentation and
+project records.
+2. Perform audits for all deliveries on the
+configuration management processes to verify that all
+products are being delivered and are the correct
+versions.
+194 The project manager shall complete, prior to
+delivery, verification that all software
+requirements identified for this delivery have
+been met or dispositioned, that all approved
+changes have been implemented and that all
+defects designated for resolution prior to delivery
+have been resolved.
+1. Confirm that the project has identified the software
+requirements to be met, the approved changes to be
+implemented, and defects to be resolved for each
+delivery.
+2. Confirm that the project has met all software
+requirements identified for delivery.
+3. Confirm that approved changes have been
+implemented and tested.
+4. Confirm that the approved changes to be
+implemented and the defects to be resolved have
+been resolved.
+5. Approve or sign-off on the projects delivered
+products.
+195 The project manager shall maintain the software
+using standards and processes, per the applicable
+software classification throughout the
+maintenance phase.
+1. Perform audits on the standards and processes used
+throughout maintenance based on the software
+classification.
+41 of 65

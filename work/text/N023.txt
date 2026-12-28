@@ -1,0 +1,40 @@
+NPR
+7150.2
+Section
+3.2.2 3.2.3 3.3 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+151 The project manager’s software cost estimate(s)
+shall satisfy the following conditions:
+a. Covers the entire software life-cycle.
+b. Is based on selected project attributes (e.g.,
+programmatic assumptions/constraints,
+assessment of the size, functionality, complexity,
+criticality, reuse code, modified code, and risk of
+the software processes and products).
+c. Is based on the cost implications of the
+technology to be used and the required
+maturation of that technology.
+d. Incorporates risk and uncertainty, including
+end state risk and threat assessments for
+cybersecurity.
+e. Includes the cost of the required software
+assurance support.
+f. Includes other direct costs.
+1. Assess the project's software cost estimate(s) to
+determine if the stated criteria listed in "a" through
+"f" are satisfied.
+174 The project manager shall submit software
+planning parameters, including size and effort
+estimates, milestones, and characteristics, to the
+Center measurement repository at the conclusion
+of major milestones.
+1. Confirm that all the software planning parameters,
+including size and effort estimates, milestones, and
+characteristics, are submitted to a Center repository.
+2. Confirm that all software assurance and software
+safety software estimates and planning parameters
+are submitted to an organizational repository.
+Software Schedules
+23 of 65

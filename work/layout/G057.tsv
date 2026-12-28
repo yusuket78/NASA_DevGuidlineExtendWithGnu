@@ -1,0 +1,44 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 53
+104.9	682.0	522.0	9.7	However, you should keep change logs for non-software files when the project gets copy-
+90.0	668.9	522.0	9.7	right assignments from its contributors, so as to make the records of authorship more
+90.0	655.7	522.0	9.7	accurate. For that reason, we recommend to keep change logs for Texinfo sources of your
+90.0	642.6	176.8	9.7	project’s manuals.
+90.0	620.0	261.7	11.6	6.8.4 Conditional Changes
+90.0	602.7	522.0	9.7	Source files can often contain code that is conditional to build-time or static conditions. For
+90.0	589.3	522.0	10.0	example, C programs can contain compile-time #if conditionals; programs implemented in
+90.0	576.4	522.0	9.7	interpreted languages can contain module imports of function definitions that are only per-
+90.0	563.0	522.0	10.0	formed for certain versions of the interpreter; and Automake Makefile.am files can contain
+90.0	550.1	522.0	9.7	variable definitions or target declarations that are only to be considered if a configure-time
+90.0	537.0	232.2	9.7	Automake conditional is true.
+104.9	521.7	522.0	9.7	Many changes are conditional as well: sometimes you add a new variable, or function,
+90.0	508.6	522.0	9.7	or even a new program or library, which is entirely dependent on a build-time condition. It
+90.0	495.4	471.8	9.7	is useful to indicate in the change log the conditions for which a change applies.
+104.9	480.1	522.0	9.7	Our convention for indicating conditional changes is to use square brackets around the
+90.0	467.0	197.3	9.7	name of the condition.
+104.9	451.7	522.0	9.7	Conditional changes can happen in numerous scenarios and with many variations, so
+90.0	438.5	522.0	9.7	here are some examples to help clarify. This first example describes changes in C, Perl, and
+90.0	425.4	518.9	9.7	Python files which are conditional but do not have an associated function or entity name:
+118.8	409.8	353.6	9.1	* xterm.c [SOLARIS2]: Include <string.h>.
+118.8	396.7	468.2	9.1	* FilePath.pm [$^O eq ’VMS’]: Import the VMS::Feature module.
+118.8	383.5	491.1	9.1	* framework.py [sys.version_info < (2, 6)]: Make "with" statement
+130.3	370.4	370.8	9.1	available by importing it from __future__,
+130.3	357.2	284.9	9.1	to support also python 2.5.
+104.9	342.2	522.0	9.7	Our other examples will for simplicity be limited to C, as the minor changes necessary
+90.0	329.1	359.9	9.7	to adapt them to other languages should be self-evident.
+104.9	313.8	522.0	9.7	Next, here is an entry describing a new definition which is entirely conditional: the
+90.0	300.3	522.0	10.0	C macro FRAME_WINDOW_P is defined (and used) only when the macro HAVE_X_WINDOWS is
+90.0	287.5	127.0	9.7	defined:
+118.8	271.9	456.7	9.1	* frame.h [HAVE_X_WINDOWS] (FRAME_WINDOW_P): Macro defined.
+104.9	256.6	522.0	10.0	Next, an entry for a change within the function init_display, whose definition
+90.0	243.5	522.0	10.0	as a whole is unconditional, but the changes themselves are contained in a ‘#ifdef
+90.0	230.3	238.3	10.0	HAVE_LIBNCURSES’ conditional:
+118.8	215.1	491.1	9.1	* dispnew.c (init_display) [HAVE_LIBNCURSES]: If X, call tgetent.
+104.9	200.1	522.0	9.7	Finally, here is an entry for a change that takes effect only when a certain macro is not
+90.0	186.9	127.0	9.7	defined:
+118.8	171.3	514.0	9.1	* host.c (gethostname) [!HAVE_SOCKETS]: Replace with winsock version.
+90.0	149.0	313.0	11.6	6.8.5 Indicating the Part Changed
+90.0	131.8	522.0	9.7	Indicate the part of a function which changed by using angle brackets enclosing an indication
+90.0	118.7	522.0	9.7	of what the changed part does. Here is an entry for a change in the part of the function
+90.0	105.2	329.6	10.0	sh-while-getopts that deals with sh commands:
+118.8	89.9	496.8	9.1	* progmodes/sh-script.el (sh-while-getopts) <sh>: Handle case that
+118.8	76.8	336.4	9.1	user-specified option string is empty.

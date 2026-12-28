@@ -1,0 +1,55 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	65
+90.0	681.7	130.4	10.0	‘libdir’ 
+90.0	622.9	136.2	10.0	‘lispdir’ 
+147.6	681.7	522.0	10.0	The directory for object files and libraries of object code. Do not install ex-
+147.6	668.6	522.0	10.0	ecutables here, they probably ought to go in $(libexecdir) instead. The
+147.6	655.4	522.0	10.0	value of libdir should normally be /usr/local/lib, but write it as $(exec_
+147.6	642.3	463.0	10.0	prefix)/lib. (If you are using Autoconf, write it as ‘@libdir@’.)
+147.6	622.9	522.0	10.0	The directory for installing any Emacs Lisp files in this package. By default,
+147.6	609.7	522.0	10.0	it should be /usr/local/share/emacs/site-lisp, but it should be written as
+147.6	596.6	322.4	10.0	$(datarootdir)/emacs/site-lisp.
+147.6	580.3	522.0	10.0	If you are using Autoconf, write the default as ‘@lispdir@’. In order to make
+147.6	567.2	501.3	10.0	‘@lispdir@’ work, you need the following lines in your configure.ac file:
+176.4	550.9	405.5	9.1	lispdir=’${datarootdir}/emacs/site-lisp’
+176.4	537.8	273.8	9.1	AC_SUBST(lispdir)
+90.0	518.4	147.6	10.0	‘localedir’
+147.6	505.6	522.0	9.7	The directory for installing locale-specific message catalogs for this package.
+147.6	492.1	522.0	10.0	By default, it should be /usr/local/share/locale, but it should be
+147.6	479.0	522.0	10.0	written as $(datarootdir)/locale. (If you are using Autoconf, write it as
+147.6	465.8	478.3	10.0	‘@localedir@’.) This directory usually has a subdirectory per locale.
+104.9	446.6	382.4	9.7	Unix-style man pages are installed in one of the following:
+90.0	426.8	130.4	10.0	‘mandir’ 
+90.0	381.2	136.2	10.0	‘man1dir’ 
+147.6	426.8	522.0	10.0	The top-level directory for installing the man pages (if any) for this pack-
+147.6	413.7	522.0	10.0	age. It will normally be /usr/local/share/man, but you should write it as
+147.6	400.5	503.1	10.0	$(datarootdir)/man. (If you are using Autoconf, write it as ‘@mandir@’.)
+147.6	381.2	522.0	10.0	The directory for installing section 1 man pages. Write it as $(mandir)/man1.
+90.0	361.8	136.2	10.0	‘man2dir’ 
+147.6	361.8	519.1	10.0	The directory for installing section 2 man pages. Write it as $(mandir)/man2
+90.0	342.8	93.0	9.7	‘
+110.2	342.8	113.2	9.7	’
+93.0	342.5	110.2	9.1	...
+147.6	326.5	522.0	9.7	Don’t make the primary documentation for any GNU software be a man page.
+147.6	313.4	522.0	9.7	Write a manual in Texinfo instead. Man pages are just for the sake of people
+147.6	300.2	487.0	9.7	running GNU software on Unix, which is a secondary application only.
+90.0	280.5	130.4	10.0	‘manext’ 
+147.6	280.5	522.0	10.0	The file name extension for the installed man page. This should contain a
+147.6	267.4	471.7	10.0	period followed by the appropriate digit; it should normally be ‘.1’.
+90.0	248.0	136.2	10.0	‘man1ext’ 
+147.6	248.0	424.2	10.0	The file name extension for installed section 1 man pages.
+90.0	228.7	136.2	10.0	‘man2ext’ 
+147.6	228.7	424.2	10.0	The file name extension for installed section 2 man pages.
+90.0	209.6	93.0	9.7	‘
+93.0	209.3	113.2	10.0	...’ 
+147.6	209.3	522.0	10.0	Use these names instead of ‘manext’ if the package needs to install man pages
+147.6	196.4	338.6	9.7	in more than one section of the manual.
+104.9	177.0	341.5	9.7	And finally, you should set the following variable:
+90.0	157.2	130.4	10.0	‘srcdir’ 
+147.6	157.2	522.0	10.0	The directory for the sources being compiled. The value of this variable is
+147.6	144.0	522.0	10.0	normally inserted by the configure shell script. (If you are using Autoconf,
+147.6	130.9	273.0	10.0	use ‘srcdir = @srcdir@’.)
+104.9	111.7	166.6	9.7	For example:
+118.8	98.1	330.6	7.5	# Common prefix for installation directories.
+118.8	87.7	405.9	7.5	# NOTE: This directory must exist when you start the install.
+118.8	77.2	208.2	7.5	prefix = /usr/local

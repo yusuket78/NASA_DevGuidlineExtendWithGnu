@@ -1,0 +1,57 @@
+NPR
+7150.2
+Section
+4.5.6 4.5.7 4.5.8 4.5.9 4.5.10 4.5.11 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+070 The project manager shall use validated and
+accredited software models, simulations, and
+analysis tools required to perform qualification of
+flight software or flight equipment.
+1. Confirm that the software models, simulations, and
+analysis tools used to achieve the qualification of
+flight software or flight equipment have been
+validated and accredited.
+071 The project manager shall update the software
+test and verification plan(s) and procedure(s) to
+be consistent with software requirements.
+1. Analyze that software test plans and software test
+procedures cover the software requirements and
+provide adequate verification of hazard controls,
+specifically the off-nominal scenarios.
+073 The project manager shall validate the software
+system on the targeted platform or high-fidelity
+simulation.
+1. Confirm that the project validates the software
+components on the targeted platform or a high-
+fidelity simulation.
+189 The project manager shall ensure that the code
+coverage measurements for the software are
+selected, implemented, tracked, recorded, and
+reported.
+1. Confirm that code coverage measurements have
+been selected, performed, tracked, recorded, and
+communicated with each release.
+190 The project manager shall verify code coverage is
+measured by analysis of the results of the
+execution of tests.
+1. Confirm that the project performs code coverage
+analysis using the results of the tests or a code
+coverage tool.
+2. Analyze the code coverage measurements for
+uncovered software code.
+3. Assess any uncovered software code for potential
+risk, issues, or findings.
+191 The project manager shall plan and conduct
+software regression testing to demonstrate that
+defects have not been introduced into previously
+integrated or tested software and have not
+produced a security vulnerability.
+1. Confirm that the project plans regression testing
+and that the regression testing is adequate and
+includes retesting of all safety-critical code
+components.
+2. Confirm that the project performs the planned
+regression testing.
+39 of 65

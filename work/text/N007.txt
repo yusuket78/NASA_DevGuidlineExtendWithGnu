@@ -1,0 +1,30 @@
+NASA-STD-8739.8B
+NPR 7120.5 NASA Space Flight Program and Project Management
+Requirements
+NPR 7120.10 Technical Standards for NASA Programs and Projects
+NPR 7150.2 NASA Software Engineering Requirements
+NPR 8000.4 Agency Risk Management Procedural Requirements
+NPR 8715.3 NASA General Safety Program Requirements
+NASA-HDBK-2203 NASA Software Engineering Handbook
+2.2 Reference Documents
+The reference documents listed in this section are not incorporated by reference within this
+standard but may provide further clarification and guidance.
+Government Documents
+NPD 2810.1 NASA Information Security Policy
+NPD 8720.1 NASA Reliability and Maintainability Program Policy
+NPR 1441.1 NASA Records Management Program Requirements
+NPR 2810.1 Security of Information Technology
+NPR 7123.1 NASA Systems Engineering Processes and Requirements
+NASA-STD-1006 Space System Protection Standard
+NASA-STD-7009 Standard for Models and Simulations
+NASA-HDBK-8709.22 Safety and Mission Assurance Acronyms, Abbreviations,
+and Definitions
+NASA-HDBK-8739.23 NASA Complex Electronics Handbook for Assurance
+Professionals
+NASA-GB-8719.13 NASA Software Safety Guidebook
+NIST SP 800-40 Creating a Patch and Vulnerability Management Program
+NIST SP 800-53 Security Controls and Assessment Procedures for Federal
+Information Systems and Organizations
+NIST SP 800-70 National Checklist Program for Information Technology
+products: Guidelines for Checklist Users and Developers
+7 of 65

@@ -1,0 +1,41 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+63.4	706.2	532.1	13.3	The IV&V requirements are applicable to all IV&V efforts performed on a software development
+63.4	692.4	523.7	13.3	project, as tailored by the IV&V Project Execution Plan. The IV&V requirements also serves as
+63.4	678.6	536.9	13.3	the definition of what NASA considers IV&V. IV&V as a risk mitigation activity, and as such, the
+63.4	664.8	509.0	13.3	application of IV&V analysis and the rigor of that analysis is driven by the IV&V Provider’s
+63.4	651.0	198.0	13.3	assessment of software risk.
+81.4	625.2	526.9	13.3	4.4.2.1 The IV&V Provider shall conduct planning and risk assessments to determine the
+81.4	611.4	499.2	13.3	specific system/software behaviors (including the software components responsible for
+81.4	597.6	294.5	13.3	implementing the behaviors) to be analyzed.
+81.4	571.8	492.5	13.3	Note: IV&V is a focused activity that prioritizes IV&V analysis to address the highest
+81.4	558.0	524.9	13.3	developmental and operational software risks. IV&V priority is based on the combination of
+81.4	544.2	534.8	13.3	the potential for software impacts to safety and mission success and the probability factors for
+81.4	530.4	522.5	13.3	latent defects. IV&V analysis activities provide coverage with a degree of rigor that reflects
+81.4	516.6	526.2	13.3	the priority level. The initial planning and scoping effort based on the risk assessment define
+81.4	502.8	508.2	13.3	the starting point for the IV&V analysis. Throughout each IV&V project, continuous and
+81.4	489.0	534.5	13.3	iterative feedback, through the execution of analysis, identification of issues and risks, and the
+81.4	475.2	527.1	13.3	collection of deeper mission understanding, allows IV&V projects to “Follow The Risk” and
+81.4	461.4	529.5	13.3	adjust plans. The planning and scoping effort also aid in establishing the initial relationships
+81.4	447.6	371.6	13.3	between the IV&V Provider, the Acquirer, and the Provider.
+81.4	421.8	523.2	13.3	4.4.2.2 The IV&V Provider shall develop and negotiate with the project an IV&V IPEP.
+81.4	396.0	523.6	13.3	Note: The IPEP documents the activities, methods, level of rigor, environments, tailoring (if
+81.4	382.2	493.1	13.3	any) of the IV&V requirements, and criteria to be used in performing verification and
+81.4	368.4	535.3	13.3	validation of in-scope system/software behaviors (including responsible software components)
+81.4	354.6	528.7	13.3	determined by the planning and scoping effort. A Provider should use a documented analysis
+81.4	340.8	512.6	13.3	approach to track and manage the IV&V effort aligned with ongoing development project
+81.4	327.0	505.6	13.3	efforts. The IPEP documents which software products are subject to which analyses and
+81.4	313.2	526.6	13.3	analysis requirements are wholly, partially, or not applied following the risk assessment and
+81.4	299.4	528.0	13.3	resource constraints. The IPEP also serves as a communication tool between the project and
+81.4	285.6	534.0	13.3	IV&V to set expectations for the IV&V products produced throughout the life-cycle. The IPEP
+81.4	271.8	308.2	13.3	may require updating throughout the life cycle.
+81.4	246.0	535.6	13.3	4.4.2.3 The NASA SMA Technical Authority (TA) shall review and concur with the IPEP.
+81.4	220.2	528.6	13.3	4.4.2.4 The IV&V Provider shall provide analysis results, risks, and assurance statements
+81.4	206.3	511.9	13.3	and data to the responsible organizations’ project management, engineering, and software
+81.4	192.5	180.6	13.3	assurance personnel.
+81.4	166.7	537.9	13.3	Note: While independent, the IV&V Provider is still a part of a project's overall safety and risk
+81.4	152.9	530.9	13.3	mitigation software assurance strategy. The results of IV&V analysis need to be incorporated
+81.4	139.1	507.8	13.3	into the overall software assurance assessment of the project and provided to the project
+81.4	125.3	506.9	13.3	management. . IV&V Provider should support project milestone reviews and provide the
+81.4	111.5	528.5	13.3	project with an evaluation of the lifecycle review artifacts to assist development management
+81.4	97.7	519.0	13.3	decisions on whether the review criteria have been met and how to proceed going forward.
+281.7	26.6	321.7	13.3	50 of 65

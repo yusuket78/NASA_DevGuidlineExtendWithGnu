@@ -1,0 +1,36 @@
+Chapter 4: Program Behavior for All Programs 17
+‘classify’
+‘-F’ in ls.
+‘colons’ ‘-c’ in recode.
+‘command’ ‘-c’ in su; ‘-x’ in GDB.
+‘compare’ ‘-d’ in tar.
+‘compat’ Used in gawk.
+‘compress’
+‘-Z’ in tar and shar.
+‘concatenate’
+‘-A’ in tar.
+‘confirmation’
+‘-w’ in tar.
+‘context’ Used in diff.
+‘copyleft’
+‘-W copyleft’ in gawk.
+‘copyright’
+‘-C’ in ptx, recode, and wdiff; ‘-W copyright’ in gawk.
+‘core’ Used in GDB.
+‘count’ ‘-q’ in who.
+‘count-links’
+‘-l’ in du.
+Used in tar and cpio.
+‘create’ ‘cut-mark’
+‘-c’ in shar.
+‘cxref’ ‘-x’ in ctags.
+‘date’ ‘-d’ in touch.
+‘debug’ ‘-d’ in make and m4; ‘-t’ in Bison.
+‘define’ ‘-D’ in m4.
+‘defines’ ‘-d’ in Bison and ctags.
+‘delete’ ‘-D’ in tar.
+‘dereference’
+‘-L’ in chgrp, chown, cpio, du, ls, and tar.
+‘dereference-args’
+‘-D’ in du.
+‘device’ Specify an I/O device (special file name).

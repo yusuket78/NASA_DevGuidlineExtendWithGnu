@@ -1,0 +1,39 @@
+Chapter 4: Program Behavior for All Programs 26
+‘preserve-environment’
+‘-p’ in su.
+‘preserve-modification-time’
+‘-m’ in cpio.
+‘preserve-order’
+‘-s’ in tar.
+‘preserve-permissions’
+‘-p’ in tar.
+‘print’ ‘-l’ in diff.
+‘print-chars’
+‘-L’ in cmp.
+‘print-data-base’
+‘-p’ in make.
+‘print-directory’
+‘-w’ in make.
+‘print-file-name’
+‘-o’ in nm.
+‘print-symdefs’
+‘-s’ in nm.
+‘printer’ ‘-p’ in wdiff.
+‘prompt’ ‘-p’ in ed.
+‘proxy’ Specify an HTTP proxy.
+‘query-user’
+‘-X’ in shar.
+‘question’
+‘-q’ in make.
+‘quiet’ Used in many programs to inhibit the usual output. Every program accepting
+‘--quiet’ should accept ‘--silent’ as a synonym.
+‘quiet-unshar’
+‘-Q’ in shar
+‘quote-name’
+‘-Q’ in ls.
+‘rcs’ ‘-n’ in diff.
+‘re-interval’
+Used in gawk.
+‘read-full-blocks’
+‘-B’ in tar.
+‘readnow’ Used in GDB.

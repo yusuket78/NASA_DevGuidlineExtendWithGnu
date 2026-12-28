@@ -1,0 +1,38 @@
+NASA-STD-8739.8B
+NPR
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+7150.2
+#
+Section
+4. Maintain or access the number of software
+nonconformances at each severity level for each
+software configuration item.
+5.5.3 203 The project manager shall implement mandatory
+assessments of reported non-conformances for all
+COTS, GOTS, MOTS, OSS, and/or reused
+software components.
+1. Confirm the evaluations of reported non-
+conformances for all COTS, GOTS, MOTS, OSS, or
+reused software components are occurring throughout
+the project life-cycle.
+2. Assess the impact of non-conformances on the
+project software's safety, quality, and reliability.
+5.5.4 204 The project manager shall implement process
+assessments for all high severity software non-
+conformances (closed loop process).
+1. Perform or confirm that a root cause analysis has
+been completed on all identified high severity
+software nonconformances, the results are recorded,
+and the results have been assessed for adequacy.
+2. Confirm that the project analyzed the processes
+identified in the root cause analysis associated with
+the high severity software non-conformances.
+3. Assess opportunities for improvement on the
+processes identified in the root cause analysis
+associated with the high severity software non-
+conformances.
+4. Perform or confirm tracking of corrective actions
+to closure on high severity software non-
+conformances.
+47 of 65

@@ -1,0 +1,54 @@
+NPR
+7150.2
+Section
+3.3.1 3.3.2 3.3.3 3.4 3.4.1 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+016 The project manager shall document and
+maintain a software schedule that satisfies the
+following conditions:
+a. Coordinates with the overall project schedule.
+b. Documents the interactions of milestones and
+deliverables between software, hardware,
+operations, and the rest of the system.
+c. Reflects the critical dependencies for software
+development activities.
+d. Identifies and accounts for dependencies with
+other projects and cross-program dependencies.
+1. Assess that the software schedule satisfies the
+conditions in the requirement.
+2. Develop a software assurance schedule, including
+software assurance products, audits, reporting, and
+reviews.
+018 The project manager shall regularly hold reviews
+of software schedule activities, status,
+performance metrics, and assessment/analysis
+results with the project stakeholders and track
+issues to resolution.
+1. Confirm the generation and distribution of periodic
+reports on software schedule activities, metrics, and
+status, including reports of software assurance and
+software safety schedule activities, metrics, and
+status.
+2. Confirm closure of any project software schedule
+issues.
+046 The project manager shall require the software
+developer(s) to provide a software schedule for
+the project's review, and schedule updates as
+requested.
+1. Confirm the project's schedules including the
+software assurance’s/software safety’s schedules are
+updated.
+Software Training
+017 The project manager shall plan, track, and ensure
+project specific software training for project
+personnel.
+1. Confirm that any project-specific software training
+has been planned, tracked, and completed for project
+personnel, including software assurance and software
+safety personnel.
+2. Confirm that software assurance and software
+safety personnel have completed the basic software
+assurance and/or software safety training.
+24 of 65

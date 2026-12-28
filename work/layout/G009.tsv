@@ -1,0 +1,40 @@
+90.0	731.8	522.0	9.7	Chapter 3: General Program Design 5
+104.9	682.0	522.0	9.7	With some extensions, it might be easy to provide both alternatives. For example, you
+90.0	668.6	522.0	10.0	can define functions with a “keyword” INLINE and define that as a macro to expand into
+90.0	655.4	345.4	10.0	either inline or nothing, depending on the compiler.
+104.9	636.0	522.0	9.7	In general, perhaps it is best not to use the extensions if you can straightforwardly do
+90.0	622.9	429.9	9.7	without them, but to use the extensions if they are a big improvement.
+104.9	603.2	522.0	9.7	An exception to this rule are the large, established programs (such as Emacs) which run
+90.0	590.1	522.0	9.7	on a great variety of systems. Using GNU extensions in such programs would make many
+90.0	576.9	260.5	9.7	users unhappy, so we don’t do that.
+104.9	557.3	522.0	9.7	Another exception is for programs that are used as part of compilation: anything that
+90.0	544.1	522.0	9.7	must be compiled with other compilers in order to bootstrap the GNU compilation facilities.
+90.0	531.0	522.0	9.7	If these require the GNU compiler, then no one can compile them without having them
+90.0	517.8	437.0	9.7	installed already. That would be extremely troublesome in certain cases.
+90.0	483.0	200.1	12.7	3.4 Standard C
+90.0	464.5	522.0	9.7	ISO C99 is widespread enough now that it is ok to use its features in programs. There is one
+90.0	451.3	522.0	9.7	exception: do not ever use the “trigraph” misfeature introduced by C89 and not removed
+90.0	438.2	137.6	9.7	until C23.
+104.9	418.5	522.0	9.7	Not all features of recent Standard C are fully supported on all platforms. If you aim
+90.0	405.4	522.0	9.7	to support compilation by compilers other than GCC, you should generally not require
+90.0	392.2	522.0	9.7	newer Standard C features in your programs, or else use them conditionally on whether
+90.0	379.1	522.0	9.7	the compiler supports them. The same goes for GNU C extensions such as variable length
+90.0	365.9	122.2	9.7	arrays.
+104.9	346.3	522.0	9.7	If your program is only meant to compile with GCC, then you can use these features if
+90.0	333.1	522.0	9.7	GCC supports them. Don’t use features that GCC does not support, except conditionally
+90.0	320.0	498.6	9.7	as a way to use equivalent features to those that are used when compiling with GCC.
+104.9	300.3	443.7	9.7	Before C89, functions needed to be written in the K&R style, like this:
+118.8	280.3	136.0	9.1	int
+118.8	267.2	176.1	9.1	foo (x, y)
+147.4	254.0	199.0	9.1	int x, y;
+118.8	240.9	136.0	9.1	...
+90.0	221.5	389.9	9.7	with a separate declaration to specify the argument prototype:
+118.8	201.5	227.6	9.1	int foo (int, int);
+104.9	182.2	522.0	9.7	Until the 2020s, that was the way to get the most portability to different compilers. But
+90.0	169.0	156.7	9.7	not any more.
+104.9	149.4	522.0	9.7	Nowadays, it is rare to find a C compiler which fails to support the prototype style of
+90.0	136.2	522.0	9.7	function definition. It is more common to run into a compiler that has dropped support
+90.0	123.1	522.0	9.7	for the old K&R style. Thus, to maximize portability, write function definitions in the
+90.0	109.9	173.7	9.7	Standard C style.
+104.9	90.2	522.0	9.7	You generally need a declaration for the function in addition to its definition, usually in
+90.0	77.1	510.9	9.7	a header file, to get the benefit of prototypes in all the files where the function is called.

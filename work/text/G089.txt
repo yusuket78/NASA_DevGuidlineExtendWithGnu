@@ -1,0 +1,69 @@
+Index 85
+O
+OID allocations for GNU. . . . . . . . . . . . . . . . . . . . . . . 31
+open brace. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+opening quote. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+optional features, configure-time. . . . . . . . . . . . . . . . 56
+options for compatibility. . . . . . . . . . . . . . . . . . . . . . . . 4
+options, standard command-line. . . . . . . . . . . . . . . . 12
+output device and program’s behavior. . . . . . . . . . 10
+S
+Savannah repository for gnustandards. . . . . . . . . . . 1
+sbindir. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
+signal handling. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+single quote. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+SNMP. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+software forensics, and change logs. . . . . . . . . . . . . 48
+spaces before open-paren. . . . . . . . . . . . . . . . . . . . . . . 34
+staged installs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 60
+standard command-line options. . . . . . . . . . . . . . . . 12
+standards for makefiles. . . . . . . . . . . . . . . . . . . . . . . . . 57
+struct types, formatting. . . . . . . . . . . . . . . . . . . . . . . 33
+syntactic conventions. . . . . . . . . . . . . . . . . . . . . . . . . . 36
+P
+packaging. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+PATH INFO, specifying standard options as. . . 12
+plug-ins. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+plugin_is_GPL_compatible. . . . . . . . . . . . . . . . . . . . 15
+portability, and data types. . . . . . . . . . . . . . . . . . . . . 39
+portability, and library functions. . . . . . . . . . . . . . . 40
+portability, between system types. . . . . . . . . . . . . . 38
+POSIX compatibility. . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+POSIX functions, and portability. . . . . . . . . . . . . . 40
+POSIXLY_CORRECT, environment variable. . . . . . . . . 4
+post-installation commands. . . . . . . . . . . . . . . . . . . . 71
+pre-installation commands. . . . . . . . . . . . . . . . . . . . . 71
+prefix. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+program configuration. . . . . . . . . . . . . . . . . . . . . . . . . . 55
+program design. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+program name and its behavior. . . . . . . . . . . . . . . . 10
+program’s canonical name. . . . . . . . . . . . . . . . . . . . . . 12
+programming languages. . . . . . . . . . . . . . . . . . . . . . . . . 3
+proprietary programs. . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+T
+table of long options. . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+temporary files. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+temporary variables. . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+texinfo.tex, in a distribution. . . . . . . . . . . . . . . . . 73
+title, change log entry. . . . . . . . . . . . . . . . . . . . . . . . . . 49
+TMPDIR environment variable. . . . . . . . . . . . . . . . . . . . 8
+trademarks. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+U
+user interface styles. . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+Q
+V
+valgrind. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . VCS. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . version control system, for keeping change logs. 48
+version numbers, for releases. . . . . . . . . . . . . . . . . . . 32
+48
+72
+quote characters. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+W
+R
+README file. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . references to nonfree material. . . . . . . . . . . . . . . . . . releasing. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+74
+54
+right quote. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+where to obtain standards.texi. . . . . . . . . . . . . . . . 1
+X
+X.509. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+xmalloc, in Gnulib. . . . . . . . . . . . . . . . . . . . . . . . . . . . 41

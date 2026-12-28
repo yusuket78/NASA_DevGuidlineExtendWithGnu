@@ -1,0 +1,46 @@
+Chapter 4: Program Behavior for All Programs 8
+Try to avoid low-level interfaces to obscure Unix data structures (such as file directories,
+utmp, or the layout of kernel memory), since these are less likely to work compatibly. If
+you need to find all the files in a directory, use readdir or some other high-level interface.
+These are supported compatibly by GNU.
+The preferred signal handling facilities are the BSD variant of signal, and the POSIX
+sigaction function; the alternative USG signal interface is an inferior design.
+Nowadays, using the POSIX signal functions may be the easiest way to make a program
+portable. If you use signal, then on GNU/Linux systems running GNU libc version 1, you
+should include bsd/signal.h instead of signal.h, so as to get BSD behavior. It is up to
+you whether to support systems where signal has only the USG behavior, or give up on
+them.
+In error checks that detect “impossible” conditions, just abort. There is usually no point
+in printing any message. These checks indicate the existence of bugs. Whoever wants to fix
+the bugs will have to read the source code and run a debugger. So explain the problem with
+comments in the source. The relevant data will be in variables, which are easy to examine
+with the debugger, so there is no point moving them elsewhere.
+Do not use a count of errors as the exit status for a program. That does not work, because
+exit status values are limited to 8 bits (0 through 255). A single run of the program might
+have 256 errors; if you try to return 256 as the exit status, the parent process will see 0 as
+the status, and it will appear that the program succeeded.
+If you make temporary files, check the TMPDIR environment variable; if that variable is
+defined, use the specified directory instead of /tmp.
+In addition, be aware that there is a possible security problem when creating temporary
+files in world-writable directories. In C, you can avoid this problem by creating temporary
+files in this manner:
+fd = open (filename, O_WRONLY | O_CREAT | O_EXCL, 0600);
+or by using the mkstemps function from Gnulib (see Section “mkstemps” in Gnulib).
+In bash, use set -C (long name noclobber) to avoid this problem. In addition, the
+mktemp utility is a more general solution for creating temporary files from shell scripts (see
+Section “mktemp invocation” in GNU Coreutils).
+4.3 Library Behavior
+Try to make library functions reentrant. If they need to do dynamic storage allocation, at
+least try to avoid any nonreentrancy aside from that of malloc itself.
+Here are certain name conventions for libraries, to avoid name conflicts.
+Choose a name prefix for the library, more than two characters long. All external function
+and variable names should start with this prefix. In addition, there should only be one of
+these in any given library member. This usually means putting each one in a separate
+source file.
+An exception can be made when two external symbols are always used together, so that
+no reasonable program could use one without the other; then they can both go in the same
+file.
+External symbols that are not documented entry points for the user should have names
+beginning with ‘_
+’. The ‘
+_’ should be followed by the chosen name prefix for the library, to

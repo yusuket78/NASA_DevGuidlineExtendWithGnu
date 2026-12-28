@@ -1,0 +1,54 @@
+NASA-STD-8739.8B
+Table 2 Additional considerations to consider when identifying software causes in hazard analysis
+Software Cause Areas
+Potential Software Causes
+to Consider
+Data errors 1. Asynchronous communications
+2. Single or double event upset/bit flip or Hardware induced error
+3. Communication to/from an unexpected system on the network
+4. An out-of-range input value, value above or below range
+5. Start-up or hardware initiation data errors
+6. Data from an antenna gets corrupted
+7. Failure of Software Interface to Memory
+8. Failure of flight software to suppress outputs from a failed component
+9. Failure of software to monitor Bus Controller Rates to ensure communication with
+all remote terminals on the bus schedule's avionics buses
+10. Ground or Onboard database error, error in tag name database I/O configuration
+11. Interface error
+12. Latent data (Data delayed or not provided in required time)
+13. Communication bus overload
+14. Missing or failed integrity checks on inputs, failure to check the validity of
+input/output data
+15. Noise, babbling Node - keeps the node so busy it inhibits communication from
+other nodes
+16. Sensors or actuators stuck at some value (all zeros, all ones, some other value)
+17. Wrong software state for the input
+Commanding errors 1. Command buffer error or overflow
+2. Corrupted software load
+3. Error in real-time command build or sequence build
+4. Failure to command during hazardous operations
+5. Failure to perform prerequisite checks before the execution of safety-critical
+software commands.
+6. Ground or Onboard database error for command structure,
+7. Error in Command Data introduced by Command Server error
+8. The operator gives wrong commands,
+9. Wrong command or a miscalculated command sent,
+10. Sequencing error (Failure to issue commands in the correct sequence)
+11. Command send in wrong software state or software in an incorrect or
+unanticipated state
+12. An incorrect timestamp on the command
+13. Missing software error handling on incorrect commands
+14. Status messages on command execution not provided
+15. Memory corruption, critical data variables overwritten in memory
+16. Inconsistent syntax
+17. Inconsistent command options
+18. Similarly named commands
+19. Inconsistent error handling rules
+Flight computer errors 1. Board support package software error
+2. Boot load software error
+3. Boot PROM corruption preventing reset
+4. Buffer overrun – A buffer overflow (or buffer overrun) occurs when the volume of data
+exceeds the storage capacity of the memory buffer. As a result, the program attempting to write
+the data to the buffer overwrites adjacent memory locations.
+5. CPU overload
+59 of 65

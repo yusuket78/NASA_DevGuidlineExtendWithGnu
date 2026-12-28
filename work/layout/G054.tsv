@@ -1,0 +1,43 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 50
+111.6	682.0	522.0	9.7	there is a change in the header part of a function definition, the heading of the diff hunk
+111.6	668.9	522.0	9.7	as shown in the VCS log commands will name the wrong function as being modified
+111.6	655.7	522.0	9.7	(usually, the function defined before the one being modified), so using those diffs to
+111.6	642.6	522.0	9.7	glean the names of the modified functions will produce inaccurate results. You will need
+111.6	629.1	522.0	10.0	to use specialized scripts, such as gnulib’s vcs-to-changelog.py, mentioned below, to
+111.6	616.3	522.0	9.7	solve these difficulties, and make sure it supports the source languages used by your
+111.6	603.1	148.3	9.7	project.
+98.9	586.4	522.0	10.6	• While modern VCS commands, such as Git’s git log -L and git log -G, provide
+111.6	573.5	522.0	9.7	powerful means for finding changes that affected a certain function or macro or data
+111.6	560.1	522.0	10.0	structure (and thus might make ChangeLog files unnecessary if you have the repos-
+111.6	546.9	522.0	10.0	itory available), they can sometimes fail. For example, git log -L doesn’t support
+111.6	534.1	522.0	9.7	syntax of some programming languages out of the box. Mentioning the modified func-
+111.6	520.9	482.6	9.7	tions/macros explicitly allows finding the related changes simply and reliably.
+98.9	504.5	522.0	10.3	• Some VCS commands have difficulties or limitations when tracking changes across file
+111.6	491.4	522.0	9.7	moves or renames. Again, if the entities are mentioned explicitly, those difficulties can
+111.6	478.2	173.5	9.7	be overcome.
+98.9	461.5	522.0	10.6	• Users that review changes using the generated ChangeLogfiles may not have the reposi-
+111.6	448.7	522.0	9.7	tory and the VCS commands available to them. Naming the modified entities alleviates
+111.6	435.5	177.1	9.7	that problem.
+90.0	415.6	522.0	9.7	For these reasons, providing lists of modified files and functions with each change makes the
+90.0	402.4	522.0	9.7	change logs more useful, and we therefore recommend to include them whenever possible
+90.0	389.3	155.5	9.7	and practical.
+104.9	372.6	522.0	9.7	It is also possible to generate the lists naming the modified entities by running a script.
+90.0	359.1	522.0	10.0	One such script is mklog.py (written in Python 3); it is used by the GCC project. Gnulib
+90.0	346.0	522.0	10.0	provides another variant of such a script, called vcs-to-changelog.py, part of the vcs-to-
+90.0	332.8	522.0	10.0	changelogmodule. Note that these scripts currently support fewer programming languages
+90.0	320.0	522.0	9.7	than the manual commands provided by Emacs (see Section 6.8.2 [Style of Change Logs],
+90.0	306.5	522.0	10.0	page 50). Therefore, the above mentioned method of generating the ChangeLog file from
+90.0	293.4	522.0	10.0	the VCS commit history, for instance via the gitlog-to-changelog script, usually gives
+90.0	280.5	512.4	9.7	better results—provided that the contributors stick to providing good commit messages.
+90.0	255.6	263.9	11.6	6.8.2 Style of Change Logs
+90.0	238.4	522.0	9.7	Here are some simple examples of change log entries, starting with the header line that
+90.0	225.3	522.0	9.7	says who made the change and when it was installed, followed by descriptions of specific
+90.0	212.1	522.0	9.7	changes. (These examples are drawn from Emacs.) Keep in mind that the line which shows
+90.0	199.0	522.0	9.7	the date of the change and the author’s name and email address is needed only in a separate
+90.0	185.5	379.5	10.0	ChangeLog file, not when the change logs are kept in a VCS.
+118.8	168.8	393.7	9.1	2019-08-29 Noam Postavsky <npostavs@gmail.com>
+118.8	142.5	422.3	9.1	Handle completely undecoded input in term (Bug#29918)
+118.8	116.2	491.1	9.1	* lisp/term.el (term-emulate-terminal): Avoid errors if the whole
+118.8	103.1	496.8	9.1	decoded string is eight-bit characters. Don’t attempt to save the
+118.8	89.9	342.2	9.1	string for next iteration in that case.
+118.8	76.8	388.0	9.1	* test/lisp/term-tests.el (term-decode-partial)

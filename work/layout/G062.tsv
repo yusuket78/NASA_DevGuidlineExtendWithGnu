@@ -1,0 +1,46 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	58
+90.0	681.7	522.0	10.0	to avoid trouble on systems where the SHELL variable might be inherited from the environ-
+90.0	668.6	326.2	10.0	ment. (This is never a problem with GNU make.)
+104.9	651.6	522.0	10.0	Different make programs have incompatible suffix lists and implicit rules, and this some-
+90.0	638.8	522.0	9.7	times creates confusion or misbehavior. So it is a good idea to set the suffix list explicitly
+90.0	625.6	414.2	9.7	using only the suffixes you need in the particular Makefile, like this:
+118.8	608.3	176.1	9.1	.SUFFIXES:
+118.8	595.2	210.4	9.1	.SUFFIXES: .c .o
+90.0	578.5	522.0	9.7	The first line clears out the suffix list, the second introduces all suffixes which may be
+90.0	565.4	284.2	9.7	subject to implicit rules in this Makefile.
+104.9	548.1	522.0	10.0	Don’t assume that. is in the path for command execution. When you need to run
+90.0	535.0	522.0	10.0	programs that are a part of your package during the make, please make sure that it uses ./
+90.0	521.8	522.0	10.0	if the program is built as part of the make or $(srcdir)/ if the file is an unchanging part
+90.0	509.0	481.7	9.7	of the source code. Without one of these prefixes, the current search path is used.
+104.9	491.7	522.0	10.0	The distinction between ./ (the build directory) and $(srcdir)/ (the source directory)
+90.0	478.5	522.0	10.0	is important because users can build in a separate directory using the ‘--srcdir’ option to
+90.0	465.4	239.5	10.0	configure. A rule of the form:
+118.8	451.6	236.5	7.5	foo.1 : foo.man sedscript
+156.5	441.1	307.1	7.5	sed -f sedscript foo.man > foo.1
+90.0	423.7	522.0	10.0	will fail when the build directory is not the source directory, because foo.manand sedscript
+90.0	410.9	218.1	9.7	are in the source directory.
+104.9	393.6	522.0	10.0	When using GNU make, relying on ‘VPATH’ to find the source file will work in the case
+90.0	380.4	522.0	10.0	where there is a single dependency file, since the make automatic variable ‘$<’ will represent
+90.0	367.3	522.0	10.0	the source file wherever it is. (Many versions of make set ‘$<’ only in implicit rules.) A
+90.0	354.4	181.8	9.7	Makefile target like
+118.8	340.3	180.0	7.5	foo.o : bar.c
+156.5	329.8	387.1	7.5	$(CC) -I. -I$(srcdir) $(CFLAGS) -c bar.c -o foo.o
+90.0	312.8	225.1	9.7	should instead be written as
+118.8	298.6	180.0	7.5	foo.o : bar.c
+156.5	288.1	358.9	7.5	$(CC) -I. -I$(srcdir) $(CFLAGS) -c $< -o $@
+90.0	270.8	522.0	10.0	in order to allow ‘VPATH’ to work correctly. When the target has multiple dependencies,
+90.0	257.6	522.0	10.0	using an explicit ‘$(srcdir)’ is the easiest way to make the rule work well. For example,
+90.0	244.5	306.2	10.0	the target above for foo.1 is best written as:
+118.8	230.6	236.5	7.5	foo.1 : foo.man sedscript
+156.5	220.2	387.1	7.5	sed -f $(srcdir)/sedscript $(srcdir)/foo.man > $@
+104.9	203.1	522.0	9.7	GNU distributions usually contain some files which are not source files—for example, Info
+90.0	189.9	522.0	9.7	files, and the output from Autoconf, Automake, Bison or Flex. Since these files normally
+90.0	176.8	522.0	9.7	appear in the source directory, they should always appear in the source directory, not in
+90.0	163.6	522.0	9.7	the build directory. So Makefile rules to update them should put the updated files in the
+90.0	150.5	168.3	9.7	source directory.
+104.9	133.5	522.0	9.7	However, if a file does not appear in the distribution, then the Makefile should not put
+90.0	120.3	522.0	9.7	it in the source directory, because building a program in ordinary circumstances should not
+90.0	107.2	279.2	9.7	modify the source directory in any way.
+104.9	90.2	522.0	9.7	Try to make the build and installation targets, at least (and all their subtargets) work
+90.0	76.8	233.9	10.0	correctly with a parallel make.

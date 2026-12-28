@@ -1,0 +1,51 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	63
+90.0	681.7	136.2	10.0	‘datadir’ 
+147.6	681.7	522.0	10.0	The directory for installing idiosyncratic read-only architecture-independent
+147.6	668.6	522.0	10.0	data files for this program. This is usually the same place as ‘datarootdir’,
+147.6	655.7	522.0	9.7	but we use the two separate variables so that you can move these program-
+147.6	642.6	486.4	9.7	specific files without altering the location for Info files, man pages, etc.
+147.6	625.5	522.0	10.0	This should normally be /usr/local/share, but write it as $(datarootdir).
+147.6	612.4	397.8	10.0	(If you are using Autoconf, write it as ‘@datadir@’.)
+147.6	595.6	522.0	10.0	The definition of ‘datadir’ is the same for all packages, so you should install
+147.6	582.8	522.0	9.7	your data in a subdirectory thereof. Most packages install their data under
+147.6	569.3	288.1	10.0	$(datadir)/package-name/.
+90.0	549.0	153.3	10.0	‘sysconfdir’
+147.6	536.2	522.0	9.7	The directory for installing read-only data files that pertain to a single machine–
+147.6	523.0	522.0	9.7	that is to say, files for configuring a host. Mailer and network configura-
+147.6	509.6	522.0	10.0	tion files, /etc/passwd, and so forth belong here. All the files in this direc-
+147.6	496.7	522.0	9.7	tory should be ordinary ASCII text files. This directory should normally be
+147.6	483.3	522.0	10.0	/usr/local/etc, but write it as $(prefix)/etc. (If you are using Autoconf,
+147.6	470.1	281.9	10.0	write it as ‘@sysconfdir@’.)
+147.6	453.7	522.0	9.7	This directory is not the right place to install executables built by running
+147.6	440.2	522.0	10.0	‘make’—they probably belong in $(libexecdir) or $(sbindir). Also do not
+147.6	427.4	522.0	9.7	install here files that will be modified in the normal course of their use (programs
+147.6	414.2	522.0	9.7	whose purpose is to change the configuration of the system excluded). Those
+147.6	400.8	335.6	10.0	probably belong in $(localstatedir).
+90.0	380.4	176.2	10.0	‘sharedstatedir’
+147.6	367.6	522.0	9.7	The directory for installing architecture-independent data files which the
+147.6	354.1	522.0	10.0	programs modify while they run. This should normally be /usr/local/com,
+147.6	341.0	308.0	10.0	but write it as $(prefix)/com. 
+320.9	341.0	522.0	10.0	(If you are using Autoconf, write it as
+147.6	327.8	252.6	10.0	‘@sharedstatedir@’.)
+90.0	307.5	170.5	10.0	‘localstatedir’
+147.6	294.7	522.0	9.7	The directory for installing data files which the programs modify while they
+147.6	281.5	386.1	9.7	run, and that pertain to one specific machine. 
+398.9	281.5	522.0	9.7	Users should never need
+147.6	268.4	522.0	9.7	to modify files in this directory to configure the package’s operation; put
+147.6	254.9	522.0	10.0	such configuration information in separate files that go in $(datadir) or
+147.6	241.8	225.1	10.0	$(sysconfdir). 
+237.8	241.8	522.0	10.0	$(localstatedir) should normally be /usr/local/var,
+147.6	228.6	308.0	10.0	but write it as $(prefix)/var. 
+320.9	228.6	522.0	10.0	(If you are using Autoconf, write it as
+147.6	215.5	246.8	10.0	‘@localstatedir@’.)
+90.0	195.1	159.1	10.0	‘runstatedir’
+147.6	182.3	522.0	9.7	The directory for installing data files which the programs modify while they run,
+147.6	169.1	522.0	9.7	that pertain to one specific machine, and which need not persist longer than
+147.6	156.0	522.0	9.7	the execution of the program—which is generally long-lived, for example, until
+147.6	142.8	522.0	9.7	the next reboot. PID files for system daemons are a typical use. In addition,
+147.6	129.7	522.0	9.7	this directory should not be cleaned except perhaps at reboot, while the general
+147.6	116.2	522.0	10.0	/tmp (TMPDIR) may be cleaned arbitrarily. This should normally be /var/run,
+147.6	103.1	522.0	10.0	but write it as $(localstatedir)/run. Having it as a separate variable allows
+147.6	89.9	522.0	10.0	the use of /run if desired, for example. (If you are using Autoconf 2.70 or later,
+147.6	76.8	287.6	10.0	write it as ‘@runstatedir@’.)

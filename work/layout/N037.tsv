@@ -1,0 +1,60 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	4.4.8 
+77.4	438.4	92.4	13.3	4.5 
+77.4	422.8	101.4	13.3	4.5.2 
+77.4	339.5	101.4	13.3	4.5.2 
+77.4	173.4	101.4	13.3	4.5.2 
+131.7	525.7	157.0	13.3	SWE
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	136 
+131.2	422.8	154.5	13.3	065a 
+131.2	339.5	155.2	13.3	065b 
+131.2	173.4	154.5	13.3	065c 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+168.4	483.9	395.5	13.3	The project manager shall validate and accredit
+168.4	470.1	370.8	13.3	the software tool(s) required to develop or
+168.4	456.3	257.5	13.3	maintain software.
+419.5	483.9	670.4	13.3	1. Confirm that the software tool(s) needed to create
+419.5	470.1	659.5	13.3	and maintain software is validated and accredited.
+168.4	438.4	250.6	13.3	Software Testing
+168.4	422.8	407.0	13.3	The project manager shall establish and maintain:
+168.4	409.0	281.9	13.3	a. Software test plan(s).
+168.4	395.2	180.4	13.3	…
+419.5	422.8	636.6	13.3	1. Confirm that software test plans have been
+419.5	409.0	629.7	13.3	established, contain correct content, and are
+419.5	395.2	475.8	13.3	maintained.
+419.5	381.4	665.1	13.3	2. Confirm that the software test plan addresses the
+419.5	367.6	662.4	13.3	verification of safety-critical software, specifically
+419.5	353.8	545.1	13.3	the off-nominal scenarios.
+168.4	339.5	407.0	13.3	The project manager shall establish and maintain:
+168.4	325.7	177.4	13.3	...
+168.4	311.9	309.9	13.3	b. Software test procedure(s).
+168.4	298.1	180.4	13.3	…
+419.5	339.5	637.2	13.3	1. Confirm that the test procedures have been
+419.5	325.7	672.0	13.3	established and are updated when changes to tests or
+419.5	311.9	514.7	13.3	requirements occur.
+419.5	298.1	628.8	13.3	2. Analyze the software test procedures for:
+419.5	284.3	620.2	13.3	a. Coverage of the software requirements.
+419.5	270.5	583.2	13.3	b. Acceptance or pass/fail criteria,
+419.5	256.7	647.0	13.3	c. The inclusion of operational and off-nominal
+419.5	242.9	625.0	13.3	conditions, including boundary conditions,
+419.5	229.1	673.1	13.3	d. Requirements coverage and hazards per SWE-066
+419.5	215.3	554.0	13.3	and SWE-192, respectively.
+419.5	201.5	646.5	13.3	e. Requirements coverage for cybersecurity per
+419.5	187.7	540.3	13.3	SWE-157 and SWE-210.
+168.4	173.4	407.0	13.3	The project manager shall establish and maintain:
+168.4	159.5	177.4	13.3	...
+168.4	145.7	352.6	13.3	c. Software test(s), including any code
+168.4	131.9	392.8	13.3	specifically written to perform test procedures.
+168.4	118.1	180.4	13.3	…
+419.5	173.4	673.8	13.3	1. Confirm that the project creates and maintains any
+419.5	159.5	666.7	13.3	code specifically written to perform test procedures
+419.5	145.7	652.7	13.3	in a software configuration management system.
+419.5	131.9	652.3	13.3	2. Confirm that the project records all issues and
+419.5	118.1	671.4	13.3	discrepancies in code specifically written to perform
+419.5	104.3	494.7	13.3	test procedures.
+376.0	26.6	416.0	13.3	37 of 65

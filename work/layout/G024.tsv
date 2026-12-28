@@ -1,0 +1,43 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	20
+90.0	681.7	164.8	10.0	‘freeze-state’
+147.6	668.6	196.0	10.0	‘-F’ in m4.
+90.0	649.7	141.9	10.0	‘fullname’
+147.6	636.8	215.0	9.7	Used in GDB.
+90.0	617.7	141.9	10.0	‘gap-size’
+147.6	604.5	201.7	10.0	‘-g’ in ptx.
+90.0	585.7	201.7	10.0	‘get’ ‘-x’ in tar.
+90.0	566.8	196.0	10.0	‘graphic’ ‘-i’ in ul.
+90.0	547.9	141.9	10.0	‘graphics’
+147.6	534.8	218.9	10.0	‘-g’ in recode.
+90.0	515.9	224.6	10.0	‘group’ ‘-g’ in install.
+90.0	497.0	119.0	10.0	‘gzip’ 
+147.6	497.0	249.4	10.0	‘-z’ in tar and shar.
+90.0	478.2	141.9	10.0	‘hashsize’
+147.6	465.0	196.0	10.0	‘-H’ in m4.
+90.0	446.1	130.4	10.0	‘header’ 
+147.6	446.1	280.8	10.0	‘-h’ in objdump and recode
+90.0	427.3	201.7	10.0	‘heading’ ‘-H’ in who.
+90.0	408.4	119.0	10.0	‘help’ 
+147.6	408.4	337.3	10.0	Used to ask for brief usage information.
+90.0	389.5	176.2	10.0	‘here-delimiter’
+147.6	376.4	207.4	10.0	‘-d’ in shar.
+90.0	357.5	199.2	10.0	‘hide-control-chars’
+147.6	344.4	196.0	10.0	‘-q’ in ls.
+90.0	325.5	285.4	10.0	‘html’ In makeinfo, output HTML.
+90.0	306.6	201.7	10.0	‘idle’ ‘-u’ in who.
+90.0	287.8	207.4	10.0	‘ifdef’ ‘-D’ in diff.
+90.0	268.9	130.4	10.0	‘ignore’ 
+147.6	268.9	270.9	10.0	‘-I’ in ls; ‘-x’ in recode.
+90.0	250.0	187.7	10.0	‘ignore-all-space’
+147.6	236.9	207.4	10.0	‘-w’ in diff.
+90.0	218.0	176.2	10.0	‘ignore-backups’
+147.6	204.9	196.0	10.0	‘-B’ in ls.
+90.0	186.0	199.2	10.0	‘ignore-blank-lines’
+147.6	172.8	207.4	10.0	‘-B’ in diff.
+90.0	154.0	159.1	10.0	‘ignore-case’
+147.6	140.8	366.4	10.0	‘-f’ in look and ptx; ‘-i’ in diff and wdiff.
+90.0	122.0	170.5	10.0	‘ignore-errors’
+147.6	108.8	207.4	10.0	‘-i’ in make.
+90.0	89.9	159.1	10.0	‘ignore-file’
+147.6	76.8	201.7	10.0	‘-i’ in ptx.

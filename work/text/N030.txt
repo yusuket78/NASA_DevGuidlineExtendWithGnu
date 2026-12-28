@@ -1,0 +1,37 @@
+NPR
+7150.2
+Section
+3.9.3 3.10 3.10.1 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+032 The project manager shall acquire, develop, and
+maintain software from an organization with a
+non-expired CMMI-DEV rating as measured by a
+CMMI Institute Certified Lead Appraiser as
+follows:
+a. For Class A software: CMMI-DEV Maturity,
+Level 3 Rating, or higher for software.
+b. For Class B software (except Class B software
+on NASA Class D payloads, as defined in NPR
+8705.4): CMMI-DEV Maturity Level 2 Rating or
+higher for software.
+1. Confirm that Class A and B software acquired,
+developed, and maintained by NASA is performed by
+an organization with a non-expired CMMI-DEV
+rating, as per the NPR 7150.2 requirement.
+2. Assess potential process-related issues, findings, or
+risks identified from the CMMI assessment findings.
+3. Perform audits on the software development and
+software assurances processes.
+Software Reuse
+147 The project manager shall specify reusability
+requirements that apply to its software
+development activities to enable future reuse of
+the software, including the models, simulations,
+and associated data used as inputs for auto-
+generation of software, for United States
+Government purposes.
+1. Confirm that the project has considered reusability
+for its software development activities.
+30 of 65

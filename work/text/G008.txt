@@ -1,0 +1,41 @@
+Chapter 3: General Program Design 4
+language to extend programs written in C/C++, and also a fine language for a wide range
+of applications. The more GNU components use Guile and Scheme, the more users are able
+to extend and combine them (see Section “The Emacs Thesis” in GNU Guile Reference
+Manual).
+Many programs are designed to be extensible: they include an interpreter for a language
+that is higher level than C. Often much of the program is written in that language, too.
+The Emacs editor pioneered this technique.
+The standard extensibility interpreter for GNU software is Guile (https://www.gnu.
+org/software/guile/), which implements the language Scheme (an especially clean and
+simple dialect of Lisp). Guile also includes bindings for GTK+/GNOME, making it practi-
+cal to write modern GUI functionality within Guile. We don’t reject programs written in
+other “scripting languages” such as Perl and Python, but using Guile is the path that will
+lead to overall consistency of the GNU system.
+3.2 Compatibility with Other Implementations
+With occasional exceptions, utility programs and libraries for GNU should be upward com-
+patible with those in Berkeley Unix, and upward compatible with Standard C if Standard
+C specifies their behavior, and upward compatible with POSIX if POSIX specifies their
+behavior.
+When these standards conflict, it is useful to offer compatibility modes for each of them.
+Standard C and POSIX prohibit many kinds of extensions. Feel free to make the exten-
+sions anyway, and include a ‘--ansi’, ‘--posix’, or ‘--compatible’ option to turn them
+off. However, if the extension has a significant chance of breaking any real programs or
+scripts, then it is not really upward compatible. So you should try to redesign its interface
+to make it upward compatible.
+Many GNU programs suppress extensions that conflict with POSIX if the environment
+variable POSIXLY_CORRECT is defined (even if it is defined with a null value). Please make
+your program recognize this variable if appropriate.
+When a feature is used only by users (not by programs or command files), and it is done
+poorly in Unix, feel free to replace it completely with something totally different and better.
+(For example, vi is replaced with Emacs.) But it is nice to offer a compatible feature as
+well. (There is a free vi clone, so we offer it.)
+Additional useful features are welcome regardless of whether there is any precedent for
+them.
+3.3 Using Non-standard Features
+Many GNU facilities that already exist support a number of convenient extensions over the
+comparable Unix facilities. Whether to use these extensions in implementing your program
+is a difficult question.
+On the one hand, using the extensions can make a cleaner program. On the other hand,
+people will not be able to build the program unless the other GNU tools are available. This
+might cause the program to work on fewer kinds of machines.

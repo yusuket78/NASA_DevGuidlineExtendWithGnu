@@ -1,0 +1,37 @@
+Chapter 4: Program Behavior for All Programs 29
+‘stdin-file-list’
+‘-S’ in shar.
+‘stop’ ‘-S’ in make.
+‘strict’ ‘-s’ in recode.
+‘strip’ ‘-s’ in install.
+‘strip-all’
+‘strip-debug’
+‘-s’ in strip.
+‘-S’ in strip.
+‘submitter’
+‘-s’ in shar.
+‘suffix’ ‘-S’ in cp, ln, mv.
+‘suffix-format’
+‘-b’ in csplit.
+‘sum’ ‘-s’ in gprof.
+‘summarize’
+‘-s’ in du.
+‘symbolic’
+‘-s’ in ln.
+Used in GDB and objdump.
+‘symbols’ ‘synclines’
+‘-s’ in m4.
+‘sysname’ ‘-s’ in uname.
+‘tabs’ ‘-t’ in expand and unexpand.
+‘tabsize’ ‘-T’ in ls.
+‘terminal’
+‘-T’ in tput and ul. ‘-t’ in wdiff.
+‘text’ ‘-a’ in diff.
+‘text-files’
+‘time’ ‘timeout’ ‘to-stdout’
+‘-T’ in shar.
+Used in ls and touch.
+Specify how long to wait before giving up on some operation.
+‘-O’ in tar.
+‘total’ ‘-c’ in du.
+‘touch’ ‘-t’ in make, ranlib, and recode.

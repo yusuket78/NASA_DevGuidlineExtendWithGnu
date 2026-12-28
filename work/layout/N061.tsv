@@ -1,0 +1,62 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+69.0	708.0	163.4	11.0	Software Cause Areas
+183.3	708.0	294.8	11.0	Potential Software Causes
+69.0	696.5	118.7	11.0	to Consider
+183.3	684.0	442.7	11.0	10. Loss or incorrect time sync across flight system components
+183.3	672.5	525.7	11.0	11. Loss or incorrect time Synchronization between ground and spacecraft Interfaces
+183.3	660.9	353.1	11.0	12. Unclear software timing requirements
+183.3	649.5	354.9	11.0	13. Asynchronous systems or components
+69.0	637.5	142.9	11.0	Coding, logic, and
+69.0	626.0	142.8	11.0	algorithm failures,
+69.0	614.5	161.5	11.0	algorithm specification
+69.0	603.0	92.4	11.0	errors
+183.3	637.4	322.3	11.0	1. Auto-Coding errors as a cause
+183.3	625.1	461.3	11.0	2. Bad configuration data/no checks on external input files and data
+183.3	613.5	270.4	11.0	3. Division by zero,
+183.3	602.0	250.8	11.0	4. Wrong sign,
+183.3	590.6	257.3	11.0	5. Syntax errors,
+183.3	579.1	332.7	11.0	6. Error coding software algorithm,
+183.3	567.6	323.9	11.0	7. Error in positioning algorithm,
+183.3	556.1	368.8	11.0	8. Case/type/conversion error/unit mismatch
+183.3	544.5	269.8	11.0	9. Buffer overflows
+183.3	533.0	503.6	11.0	10. High Cyclomatic Complexity levels (above 15), the complexity of software
+201.3	520.6	509.7	11.0	components (preventing thorough testing and increasing likelihood of coding
+201.3	508.3	228.0	11.0	errors)
+183.3	495.8	296.8	11.0	11. Dead code or used code
+183.3	484.3	269.0	11.0	12. Endless do loops
+183.3	472.9	276.6	11.0	13. Erroneous Outputs
+183.3	461.4	532.5	11.0	14. Failure of Flight Computer Software to Transition to or Operate in a Correct Mode
+201.3	449.8	232.1	11.0	or State
+183.3	438.3	519.6	11.0	15. Failure to check safety-critical outputs for reasonableness and hazardous values
+201.3	426.0	277.1	11.0	and correct timing.
+183.3	413.5	509.6	11.0	16. Failure to generate a process error upon detection of arithmetic error (such as
+201.3	402.1	266.0	11.0	divide-by-zero).
+183.3	390.6	504.7	11.0	17. Failure to open a software problem report when an unexpected event occurs
+183.3	378.1	336.1	11.0	18. Inadvertent memory modification
+183.3	366.5	358.2	11.0	19. Incorrect "if-then" and incorrect "else."
+183.3	355.1	370.1	11.0	20. Missing default case in a switch statement
+183.3	343.6	525.9	11.0	21. Incorrect implementation of a software change, software defect, or software non-
+201.3	331.1	253.6	11.0	conformance
+183.3	318.8	456.5	11.0	22. Incorrect passes (too many or too few or not at the correct time)
+183.3	307.3	488.0	11.0	23. Incorrect software operation if no commands are received or if a loss of
+201.3	295.7	442.2	11.0	commanding capability exists (Inability to issue commands)
+183.3	284.3	481.0	11.0	24. Insufficient or poor coding reviews, inadequate software peer reviews
+183.3	272.8	344.0	11.0	25. Insufficient use of coding standards
+183.3	261.3	262.7	11.0	26. Interface errors
+183.3	249.8	411.9	11.0	27. Missing or inadequate static analysis checks on code
+183.3	238.3	438.5	11.0	28. Missing or incorrect parameter range & boundary checking
+183.3	226.7	286.6	11.0	29. Non-functional loops
+183.3	215.3	365.2	11.0	30. Overflow or underflow in the calculation
+183.3	203.8	279.7	11.0	31. Precision mismatch
+183.3	192.3	516.7	11.0	32. Resource contention (e.g., thrashing: two or more processes accessing a shared
+201.3	180.7	238.5	11.0	resource)
+183.3	169.2	315.4	11.0	33. Rounding or truncation fault
+183.3	157.7	480.2	11.0	34. Sequencing error (Failure to issue commands in the correct sequence)
+183.3	146.3	529.9	11.0	35. Software is initialized to an unknown state; failure to properly initialize all system
+201.3	134.8	416.3	11.0	and local variables are upon startup, including clocks.
+183.3	123.3	422.9	11.0	36. Too many or too few parameters for the called function
+183.3	111.7	334.2	11.0	37. Undefined or non-initialized data
+183.3	100.2	329.4	11.0	38. Unfound defects in the software
+183.3	88.7	360.9	11.0	39. Untested COTS, MOTS, or reused code
+183.3	77.3	321.3	11.0	40. Incomplete end-to-end testing
+281.7	26.6	321.7	13.3	61 of 65

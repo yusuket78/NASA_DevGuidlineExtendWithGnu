@@ -1,0 +1,57 @@
+Software Cause Areas
+to Consider
+Fault tolerance and fault
+management errors
+Software processes errors NASA-STD-8739.8B
+Potential Software Causes
+41. Incomplete or missing software stress test
+42. Errors in the data dictionary or data dictionary processes
+43. Confusing feature names
+44. More than one name for the same feature
+45. Repeated code modules
+46. Failure to initialize a loop-control
+47. Failure to initialize (or reinitialize) pointers
+48. Failure to initialize (or reinitialize) registers
+49. Failure to clear a flag
+1. Missing software error handling
+2. Missing or incorrect fault detection logic
+3. Missing or incorrect fault recovery logic
+4. Problems with the execution of emergency safing operations
+5. Failure to halt all hazard functions after an interlock failure
+6. The software cannot respond to an off-nominal condition within the time needed to
+prevent a hazardous event.
+7. Common mode software faults
+o Lack of backup flight software
+o Lack of dissimilar software
+o Lack of dissimilar control algorithms
+8. A hazard causal factor occurrence isn't detected
+o Software fails to sense a change in the condition of the hardware
+o Failure to detect a problem
+o Failure to detect and react to a system failure (Examples of system
+failures: Aural Warning System Failure, Communication System Failure,
+Facility Fire and Gas Detection System Failure, Critical Sensor Failure,
+Facility Control System Failure, Control System Failure, Common
+Control System Failure)
+9. False positives in Fault Detection Algorithms
+10. Failure to perform prerequisite checks before the execution of safety-critical
+software commands.
+o Failure to verify operator input commands
+11. Failure to terminate/complete process in a given time
+12. Memory corruption, critical data variables overwritten in memory
+13. Single or double event upset/bit flip or Hardware induced error
+14. Incorrect interfaces, errors in interfaces
+15. Missing self-test capabilities
+16. Failing to consider stress on the hardware
+17. Incomplete end-to-end testing
+18. Incomplete or missing software stress test
+19. Errors in the data dictionary or data dictionary processes
+20. Failure to provide or ensure secure access for input data, commanding, and
+software modifications.
+1. Failure to implement software development processes or implementing
+inadequate processes
+2. Inadequate software assurance support and reviews
+3. Missing or inadequate software assurance audits
+4. Failure to follow the documented software development processes
+5. Missing, tailored, or incomplete implementation of the safety-critical software
+requirements in NPR 7150.2
+62 of 65

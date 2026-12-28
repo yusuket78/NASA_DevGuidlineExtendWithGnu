@@ -1,0 +1,37 @@
+NASA-STD-8739.8B
+1.2 Applicability
+This standard is approved for use by NASA Headquarters and NASA Centers,
+including Component Facilities and Technical and Service Support Centers. This NASA
+Technical Standard applies to the assurance of software created by or for NASA projects,
+programs, facilities, and activities and defines the requirements for those activities. This standard
+may also apply to the Jet Propulsion Laboratory or other contractors, grant recipients, or parties
+to agreements to the extent specified or referenced in their contracts, grants, or agreements.
+1.3 Documentation and Deliverables
+The Software Assurance and Software Safety Standard is not intended to designate the
+format of program/project/facility documentation and deliverables. The software assurance and
+software safety information and plans are quality records. The format of the documentation is a
+program/project/facility decision. The software assurance and software safety organizations keep
+records, reports, metrics, analyses, and trending results and keep copies of their project plans for
+future reference and improvements. The software assurance and software safety plans (e.g., the
+SA plan) can be standalone documents or incorporated within other documents (e.g., part of a
+software management/development plan or part of a Program or Project Safety and Mission
+Assurance (SMA) plan).
+The software assurance and software safety organization and the project manager are
+responsible for developing the software assurance and software safety plan(s). The software
+assurance organization contributes to developing the Software Management Plan(s) and Software
+Development Plan(s). The SMA organization has signature authority on software plans and
+documentation.
+1.4 Request for Relief
+Tailoring of this standard for application to a specific program or project is documented
+as part of program or project requirements and approved by the responsible Center Technical
+Authority (TA) in accordance with NPR 8715.3, NASA General Safety Program Requirements.
+Section 4.5 of the standard contains the principles related to tailoring the standard requirements.
+2. APPLICABLE AND REFERENCE DOCUMENTS
+2.1 Applicable Documents
+The applicable documents are accessible via the NASA Technical Standards System at
+https://standards.nasa.gov or may be obtained directly from the Standards Developing
+Organizations or other documents distributors https://standards.nasa.gov or may be obtained
+directly from the Standards Developing Organizations or other document distributors.
+Government Documents
+NPR 1400.1 NASA Directives and Charters Procedural Requirements
+6 of 65

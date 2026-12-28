@@ -1,0 +1,38 @@
+Chapter 4: Program Behavior for All Programs 20
+‘freeze-state’
+‘-F’ in m4.
+‘fullname’
+Used in GDB.
+‘gap-size’
+‘-g’ in ptx.
+‘get’ ‘-x’ in tar.
+‘graphic’ ‘-i’ in ul.
+‘graphics’
+‘-g’ in recode.
+‘group’ ‘-g’ in install.
+‘gzip’ ‘-z’ in tar and shar.
+‘hashsize’
+‘-H’ in m4.
+‘header’ ‘-h’ in objdump and recode
+‘heading’ ‘-H’ in who.
+‘help’ Used to ask for brief usage information.
+‘here-delimiter’
+‘-d’ in shar.
+‘hide-control-chars’
+‘-q’ in ls.
+‘html’ In makeinfo, output HTML.
+‘idle’ ‘-u’ in who.
+‘ifdef’ ‘-D’ in diff.
+‘ignore’ ‘-I’ in ls; ‘-x’ in recode.
+‘ignore-all-space’
+‘-w’ in diff.
+‘ignore-backups’
+‘-B’ in ls.
+‘ignore-blank-lines’
+‘-B’ in diff.
+‘ignore-case’
+‘-f’ in look and ptx; ‘-i’ in diff and wdiff.
+‘ignore-errors’
+‘-i’ in make.
+‘ignore-file’
+‘-i’ in ptx.

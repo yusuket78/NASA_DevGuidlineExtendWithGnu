@@ -1,0 +1,42 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	54
+90.0	681.4	196.4	12.7	6.9 Man Pages
+90.0	662.9	522.0	9.7	In the GNU project, man pages are secondary. It is not necessary or expected for every
+90.0	649.7	522.0	9.7	GNU program to have a man page, but some of them do. It’s your choice whether to include
+90.0	636.6	229.5	9.7	a man page in your program.
+104.9	620.1	522.0	9.7	When you make this decision, consider that supporting a man page requires continual
+90.0	607.0	522.0	9.7	effort each time the program is changed. The time you spend on the man page is time taken
+90.0	593.8	227.7	9.7	away from more useful work.
+104.9	577.3	522.0	9.7	For a simple program which changes little, updating the man page may be a small job.
+90.0	564.2	424.7	9.7	Then there is little reason not to include a man page, if you have one.
+104.9	547.7	522.0	9.7	For a large program that changes a great deal, updating a man page may be a substantial
+90.0	534.6	522.0	9.7	burden. If a user offers to donate a man page, you may find this gift costly to accept. It may
+90.0	521.4	522.0	9.7	be better to refuse the man page unless the same person agrees to take full responsibility for
+90.0	508.3	522.0	9.7	maintaining it—so that you can wash your hands of it entirely. If this volunteer later ceases
+90.0	495.1	522.0	9.7	to do the job, then don’t feel obliged to pick it up yourself; it may be better to withdraw
+90.0	482.0	445.8	9.7	the man page from the distribution until someone else agrees to update it.
+104.9	465.5	522.0	9.7	When a program changes only a little, you may feel that the discrepancies are small
+90.0	452.4	522.0	9.7	enough that the man page remains useful without updating. If so, put a prominent note
+90.0	439.2	522.0	9.7	near the beginning of the man page stating that you don’t maintain it and that the Texinfo
+90.0	426.1	522.0	9.7	manual is more authoritative. The note should say how to access the Texinfo documentation.
+104.9	409.6	522.0	9.7	Be sure that man pages include a copyright statement and free license. The simple
+90.0	396.4	522.0	9.7	all-permissive license is appropriate for simple man pages (see Section “License Notices for
+90.0	383.3	335.2	9.7	Other Files” in Information for GNU Maintainers).
+104.9	366.8	522.0	9.7	For long man pages, with enough explanation and documentation that they can be
+90.0	353.7	513.6	9.7	considered true manuals, use the GFDL (see Section 6.4 [License for Manuals], page 47).
+104.9	336.9	522.0	10.0	Finally, the GNU help2man program (https://www.gnu.org/software/help2man/) is
+90.0	323.7	522.0	10.0	one way to automate generation of a man page, in this case from --help output. This is
+90.0	310.9	205.0	9.7	sufficient in many cases.
+90.0	280.8	291.9	12.7	6.10 Reading other Manuals
+90.0	262.4	522.0	9.7	There may be nonfree books or documentation files that describe the program you are
+90.0	249.2	154.2	9.7	documenting.
+104.9	232.8	522.0	9.7	It is ok to use these documents for reference, just as the author of a new algebra textbook
+90.0	219.6	522.0	9.7	can read other books on algebra. A large portion of any non-fiction book consists of facts,
+90.0	206.5	522.0	9.7	in this case facts about how a certain program works, and these facts are necessarily the
+90.0	193.3	522.0	9.7	same for everyone who writes about the subject. But be careful not to copy your outline
+90.0	180.2	522.0	9.7	structure, wording, tables or examples from preexisting nonfree documentation. Copying
+90.0	167.0	520.5	9.7	from free documentation may be ok; please check with the FSF about the individual case.
+90.0	131.2	282.8	15.3	7 The Release Process
+90.0	103.4	522.0	9.7	Making a release is more than just bundling up your source files in a tar file and putting
+90.0	90.2	522.0	9.7	it up for FTP. You should set up your software so that it can be configured to run on a
+90.0	77.1	522.0	9.7	variety of systems. Your Makefile should conform to the GNU standards described below,

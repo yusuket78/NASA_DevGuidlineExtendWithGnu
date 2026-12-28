@@ -1,0 +1,3 @@
+GNU Coding Standards
+Richard Stallman, et al.
+last updated April 27, 2026

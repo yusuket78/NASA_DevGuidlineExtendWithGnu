@@ -1,0 +1,39 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	18
+90.0	681.7	153.3	10.0	‘diacritics’
+147.6	668.6	218.9	10.0	‘-d’ in recode.
+90.0	649.1	187.7	10.0	‘dictionary-order’
+147.6	636.0	207.4	10.0	‘-d’ in look.
+90.0	616.6	201.7	10.0	‘diff’ ‘-d’ in tar.
+90.0	597.2	218.9	10.0	‘digits’ ‘-n’ in csplit.
+90.0	577.8	147.6	10.0	‘directory’
+147.6	564.6	522.0	10.0	Specify the directory to use, in various programs. In ls, it means to show
+147.6	551.5	522.0	10.0	directories themselves rather than their contents. In rm and ln, it means to not
+147.6	538.6	309.1	9.7	treat links to directories specially.
+90.0	518.9	159.1	10.0	‘discard-all’
+147.6	505.7	213.1	10.0	‘-x’ in strip.
+90.0	486.3	176.2	10.0	‘discard-locals’
+147.6	473.2	213.1	10.0	‘-X’ in strip.
+90.0	453.8	207.4	10.0	‘dry-run’ ‘-n’ in make.
+90.0	434.4	207.4	10.0	‘ed’ ‘-e’ in diff.
+90.0	414.9	193.4	10.0	‘elide-empty-files’
+147.6	401.8	218.9	10.0	‘-z’ in csplit.
+90.0	382.4	153.3	10.0	‘end-delete’
+147.6	369.2	213.1	10.0	‘-x’ in wdiff.
+90.0	349.8	153.3	10.0	‘end-insert’
+147.6	336.7	213.1	10.0	‘-z’ in wdiff.
+90.0	317.3	182.0	10.0	‘entire-new-file’
+147.6	304.1	207.4	10.0	‘-N’ in diff.
+90.0	284.7	216.3	10.0	‘environment-overrides’
+147.6	271.5	207.4	10.0	‘-e’ in make.
+90.0	252.1	213.1	10.0	‘eof’ ‘-e’ in xargs.
+90.0	232.7	215.0	10.0	‘epoch’ Used in GDB.
+90.0	213.3	159.1	10.0	‘error-limit’
+147.6	200.1	236.2	10.0	Used in makeinfo.
+90.0	180.7	164.8	10.0	‘error-output’
+147.6	167.6	196.0	10.0	‘-o’ in m4.
+90.0	148.2	196.0	10.0	‘escape’ ‘-b’ in ls.
+90.0	128.8	164.8	10.0	‘exclude-from’
+147.6	115.6	201.7	10.0	‘-X’ in tar.
+90.0	96.2	215.0	10.0	‘exec’ Used in GDB.
+90.0	76.8	213.1	10.0	‘exit’ ‘-x’ in xargs.

@@ -1,0 +1,46 @@
+Chapter 7: The Release Process 72
+Typically, a pre-uninstall command would be used for deleting entries from the Info
+directory.
+If the install or uninstall target has any dependencies which act as subroutines of
+installation, then you should start each dependency’s commands with a category line, and
+start the main target’s commands with a category line also. This way, you can ensure
+that each command is placed in the right category regardless of which of the dependencies
+actually run.
+Pre-installation and post-installation commands should not run any programs except for
+these:
+[ basename bash cat chgrp chmod chown cmp cp dd diff echo
+expand expr false find getopt grep gunzip gzip
+hostname install install-info kill ldconfig ln ls md5sum
+mkdir mkfifo mknod mv printenv pwd rm rmdir sed sort tee
+test touch true uname xargs yes
+The reason for distinguishing the commands in this way is for the sake of making binary
+packages. Typically a binary package contains all the executables and other files that need
+to be installed, and has its own method of installing them—so it does not need to run the
+normal installation commands. But installing the binary package does need to execute the
+pre-installation and post-installation commands.
+Programs to build binary packages work by extracting the pre-installation and post-
+installation commands. Here is one way of extracting the pre-installation commands (the
+-s option to make is needed to silence messages about entering subdirectories):
+make -s -n install -o all \
+PRE_INSTALL=pre-install \
+POST_INSTALL=post-install \
+NORMAL_INSTALL=normal-install \
+| gawk -f pre-install.awk
+where the file pre-install.awk could contain this:
+$0 ~ /^(normal-install|post-install)[ \t]*$/ {on = 0}
+on {print $0}
+$0 ~ /^pre-install[ \t]*$/ {on = 1}
+7.3 Making Releases
+You should identify each release with a pair of version numbers, a major version and a
+minor. We have no objection to using more than two numbers, but it is very unlikely that
+you really need them.
+Package the distribution of Foo version 69.96 up in a gzipped tar file with the name
+foo-69.96.tar.gz. It should unpack into a subdirectory named foo-69.96.
+Building and installing the program should never modify any of the files contained in the
+distribution. This means that all the files that form part of the program in any way must
+be classified into source files and non-source files. Source files are written by humans and
+never changed automatically; non-source files are produced from source files by programs
+under the control of the Makefile.
+The distribution should contain a file named README with a general overview of the
+package:
+• the name of the package;

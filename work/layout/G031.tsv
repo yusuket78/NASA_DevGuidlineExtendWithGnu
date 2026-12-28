@@ -1,0 +1,42 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	27
+90.0	681.7	207.4	10.0	‘recon’ ‘-n’ in make.
+90.0	663.2	170.5	10.0	‘record-number’
+147.6	650.0	201.7	10.0	‘-R’ in tar.
+90.0	631.5	147.6	10.0	‘recursive’
+147.6	618.4	359.5	10.0	Used in chgrp, chown, cp, ls, diff, and rm.
+90.0	599.8	147.6	10.0	‘reference’
+147.6	586.7	213.1	10.0	‘-r’ in touch.
+90.0	568.1	153.3	10.0	‘references’
+147.6	555.0	201.7	10.0	‘-r’ in ptx.
+90.0	536.5	124.7	10.0	‘regex’ 
+147.6	536.5	255.2	10.0	‘-r’ in tac and etags.
+90.0	517.9	213.1	10.0	‘release’ ‘-r’ in uname.
+90.0	499.4	164.8	10.0	‘reload-state’
+147.6	486.2	196.0	10.0	‘-R’ in m4.
+90.0	467.7	153.3	10.0	‘relocation’
+147.6	454.6	224.6	10.0	‘-r’ in objdump.
+90.0	436.0	207.4	10.0	‘rename’ ‘-r’ in cpio.
+90.0	417.5	213.1	10.0	‘replace’ ‘-i’ in xargs.
+90.0	399.0	222.1	10.0	‘report-identical-files’
+147.6	385.8	207.4	10.0	‘-s’ in diff.
+90.0	367.3	193.4	10.0	‘reset-access-time’
+147.6	354.1	207.4	10.0	‘-a’ in cpio.
+90.0	335.6	136.2	10.0	‘reverse’ 
+147.6	335.6	232.3	10.0	‘-r’ in ls and nm.
+90.0	317.1	159.1	10.0	‘reversed-ed’
+147.6	303.9	207.4	10.0	‘-f’ in diff.
+90.0	285.4	182.0	10.0	‘right-side-defs’
+147.6	272.2	201.7	10.0	‘-R’ in ptx.
+90.0	253.7	153.3	10.0	‘same-order’
+147.6	240.6	201.7	10.0	‘-s’ in tar.
+90.0	222.0	187.7	10.0	‘same-permissions’
+147.6	208.9	201.7	10.0	‘-p’ in tar.
+90.0	190.4	207.4	10.0	‘save’ ‘-g’ in stty.
+90.0	171.8	215.0	10.0	‘se’ Used in GDB.
+90.0	153.3	182.0	10.0	‘sentence-regexp’
+147.6	140.1	201.7	10.0	‘-S’ in ptx.
+90.0	121.6	170.5	10.0	‘separate-dirs’
+147.6	108.5	196.0	10.0	‘-S’ in du.
+90.0	89.9	147.6	10.0	‘separator’
+147.6	76.8	201.7	10.0	‘-s’ in tac.

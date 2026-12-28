@@ -1,0 +1,43 @@
+Chapter 7: The Release Process 55
+and your directory layout should also conform to the standards discussed below. Doing so
+makes it easy to include your package into the larger framework of all GNU software.
+7.1 How Configuration Should Work
+Each GNU distribution should come with a shell script named configure. This script is
+given arguments which describe the kind of machine and system you want to compile the
+program for. The configure script must record the configuration options so that they
+affect compilation.
+The description here is the specification of the interface for the configurescript in GNU
+packages. Many packages implement it using GNU Autoconf (see Section “Introduction”
+in Autoconf ) and/or GNU Automake (see Section “Introduction” in Automake), but you
+do not have to use these tools. You can implement it any way you like; for instance, by
+making configure be a wrapper around a completely different configuration system.
+Another way for the configure script to operate is to make a link from a standard
+name such as config.h to the proper configuration file for the chosen system. If you use
+this technique, the distribution should not contain a file named config.h. This is so that
+people won’t be able to build the program without configuring it first.
+Another thing that configure can do is to edit the Makefile. If you do this, the distribu-
+tion should not contain a file named Makefile. Instead, it should include a file Makefile.in
+which contains the input used for editing. Once again, this is so that people won’t be able
+to build the program without configuring it first.
+If configure does write the Makefile, then Makefile should have a target named
+Makefile which causes configure to be rerun, setting up the same configuration that
+was set up last time. The files that configure reads should be listed as dependencies of
+Makefile.
+All the files which are output from the configure script should have comments at the
+beginning stating that they were generated automatically using configure. This is so that
+users won’t think of trying to edit them by hand.
+The configure script should write a file named config.status which describes which
+configuration options were specified when the program was last configured. This file should
+be a shell script which, if run, will recreate the same configuration.
+The configurescript should accept an option of the form ‘--srcdir=dirname’ to specify
+the directory where sources are found (if it is not the current directory). This makes it
+possible to build the program in a separate directory, so that the actual source directory is
+not modified.
+If the user does not specify ‘--srcdir’, then configure should check both. and.. to
+see if it can find the sources. If it finds the sources in one of these places, it should use
+them from there. Otherwise, it should report that it cannot find the sources, and should
+exit with nonzero status.
+Usually the easy way to support ‘--srcdir’ is by editing a definition of VPATH into the
+Makefile. Some rules may need to refer explicitly to the specified source directory. To make
+this possible, configure can add to the Makefile a variable named srcdir whose value is
+precisely the specified directory.

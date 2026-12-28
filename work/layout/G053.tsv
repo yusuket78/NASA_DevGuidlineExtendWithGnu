@@ -1,0 +1,46 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 49
+90.0	681.6	380.6	11.6	6.8.1 Change Log Concepts and Conventions
+90.0	664.4	522.0	9.7	You can think of the change log as a conceptual “undo list” which states how earlier versions
+90.0	651.2	522.0	9.7	were different from the current version. People can see the current version; they don’t need
+90.0	638.1	522.0	9.7	the change log to tell them what is in it. What they want from a change log is a clear
+90.0	624.9	522.0	9.7	explanation of how the earlier version differed. Each entry in a change log describes either
+90.0	611.8	522.0	9.7	an individual change or the smallest batch of changes that belong together, also known as
+90.0	598.6	147.9	9.7	a changeset.
+104.9	582.4	522.0	9.7	It is a good idea to start the change log entry with a header line: a single line that is a
+90.0	569.2	522.0	9.7	complete sentence which summarizes the changeset. If you keep the change log in a VCS,
+90.0	556.1	522.0	9.7	this should be a requirement, as VCS commands that show the change log in abbreviated
+90.0	542.6	522.0	10.0	form, such as git log --oneline, treat the header line specially. (In a ChangeLog file,
+90.0	529.8	522.0	9.7	the header line follows a line that says who was the author of the change and when it was
+90.0	516.6	137.3	9.7	installed.)
+104.9	500.3	522.0	9.7	Follow the change log entry’s header line with a description of the overall change. This
+90.0	487.2	522.0	9.7	should be as long as needed to give a clear description. Pay special attention to aspects of the
+90.0	474.0	522.0	9.7	changeset not easily gleaned from the diffs or from the names of modified files and functions:
+90.0	460.9	522.0	9.7	the overall idea of the change and the need for it, and the relations, if any, between changes
+90.0	447.7	522.0	9.7	made to different files/functions. If the change or its reasons were discussed on some public
+90.0	434.6	522.0	9.7	forum, such as the project’s issue tracker or mailing list, it is a good idea to summarize the
+90.0	421.4	522.0	9.7	main points of that discussion in the change’s description, and include a pointer to that
+90.0	408.3	392.4	9.7	discussion or the issue ID for those who’d like to read it in full.
+104.9	392.0	522.0	9.7	The best place to explain how parts of the new code work with other code is in comments
+90.0	378.9	253.6	9.7	in the code, not in the change log.
+104.9	362.6	522.0	9.7	If you think that a change calls for explanation of why the change was needed—that is,
+90.0	349.5	522.0	9.7	what problem the old code had such that it required this change—you’re probably right.
+90.0	336.3	522.0	9.7	Please put the explanation in comments in the code, where people will see it whenever they
+90.0	323.1	522.0	9.7	see the code. An example of such an explanation is, “This function used to be iterative,
+90.0	310.0	522.0	9.7	but that failed when MUMBLE was a tree.” (Though such a simple reason would not need
+90.0	296.8	211.0	9.7	this kind of explanation.)
+104.9	280.6	522.0	9.7	The best place for other kinds of explanation of the change is in the change log entry. In
+90.0	267.4	522.0	9.7	particular, comments usually will not say why some code was deleted or moved to another
+90.0	254.3	416.2	9.7	place—that belongs to the description of the change which did that.
+104.9	238.0	522.0	9.7	Following the free-text description of the change, it is a good idea to give a list of names of
+90.0	224.9	522.0	9.7	the entities or definitions that you changed, according to the files they are in, and what was
+90.0	211.7	522.0	9.7	changed in each one. See Section 6.8.2 [Style of Change Logs], page 50. If a project uses a
+90.0	198.6	522.0	9.7	modern VCS to keep the change log information, as described in Section 6.8 [Change Logs],
+90.0	185.4	522.0	9.7	page 48, explicitly listing the files and functions that were changed is not strictly necessary,
+90.0	172.3	522.0	9.7	and in some cases (like identical mechanical changes in many places) even tedious. It is up
+90.0	159.1	522.0	9.7	to you to decide whether to allow your project’s developers to omit the list of changed files
+90.0	146.0	522.0	9.7	and functions from the log entries, and whether to allow such omissions under some specific
+90.0	132.8	522.0	9.7	conditions. However, while making this decision, please consider the following benefits of
+90.0	119.7	352.9	9.7	providing the list of changed entities with each change:
+98.9	103.1	522.0	10.6	• Generation of useful ChangeLogfiles from VCS logs becomes more difficult if the change
+111.6	90.2	522.0	9.7	log entries don’t list the modified functions/macros, because VCS commands cannot
+111.6	77.1	522.0	9.7	reliably reproduce their names from the commit information alone. For example, when

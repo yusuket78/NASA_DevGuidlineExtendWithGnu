@@ -1,0 +1,52 @@
+NPR
+7150.2
+Section
+3.6.3 3.6.4 3.6.5 3.7 3.7.1 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+Directorate Associate Administrator to have
+software IV&V.
+131 If software IV&V is required for a project, the
+project manager, in consultation with NASA
+IV&V, shall ensure an IPEP is developed,
+approved, maintained, and executed in
+accordance with IV&V requirements in NASA-
+STD-8739.8.
+1. Confirm that the IV&V Project Execution Plan
+(IPEP) exists.
+178 If software IV&V is performed on a project, the
+project manager shall ensure that IV&V is
+provided access to development artifacts,
+products, source code, and data required to
+perform the IV&V analysis efficiently and
+effectively.
+1. Confirm that IV&V has access to the software
+development artifacts, products, source code, and
+data required to perform the IV&V analysis
+efficiently and effectively.
+179 If software IV&V is performed on a project, the
+project manager shall provide responses to IV&V
+submitted issues and risks, and track these issues
+and risks to closure.
+1. Confirm that the project manager responds to
+IV&V submitted issues, findings, and risks and that
+the project manager tracks IV&V issues, findings,
+and risks to closure.
+Safety-critical Software
+205 The project manager, in conjunction with the
+SMA organization, shall determine if each
+software component is considered to be safety-
+critical per the criteria defined in NASA-STD-
+8739.8.
+1. Confirm that the hazard reports or safety data
+packages contain all known software contributions or
+events where software, either by its action, inaction,
+or incorrect action, leads to a hazard.
+2. Assess that the hazard reports identify the software
+components associated with the system hazards per
+the criteria defined in NASA-STD- 8739.8, Appendix
+A.
+3. Assess that hazard analyses (including hazard
+reports) identify the software components associated
+26 of 65

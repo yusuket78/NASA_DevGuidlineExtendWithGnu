@@ -1,0 +1,36 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+81.4	706.2	507.0	13.3	4.4.2.5 The IV&V Provider shall participate in project reviews of software activities.
+81.4	692.4	527.4	13.3	Participation includes providing status and results of software IV&V activities including, but
+81.4	678.6	535.7	13.3	not limited to, upcoming analysis activities, artifacts needed from the project, the results of the
+81.4	664.8	530.2	13.3	current or completed analysis, defects, and risks to stakeholders, customers, and development
+81.4	651.0	167.3	13.3	project personnel.
+81.4	625.2	536.1	13.3	Note: The most significant positive impact of IV&V analysis is when the analysis results are in
+81.4	611.4	513.8	13.3	phase with the development effort. Communicating defects after development artifacts are
+81.4	597.6	510.3	13.3	baselined increases the cost to make the changes. Additionally, the inclusion of the IV&V
+81.4	583.8	538.7	13.3	Provider in ongoing technical meetings keeps the IV&V Provider informed of possible changes
+81.4	570.0	517.0	13.3	that may affect future IV&V tasking. Supporting the ongoing technical meetings allows the
+81.4	556.2	461.6	13.3	IV&V Provider an opportunity to provide real-time feedback on these changes.
+81.4	530.4	480.5	13.3	4.4.2.6 The IV&V Provider shall provide the responsible organizations’ project
+81.4	516.6	517.3	13.3	management, engineering, and software assurance personnel shall insight into the software
+81.4	502.8	530.7	13.3	IV&V and IV&V test activities. At a minimum, the IV&V Provider will be required to allow
+81.4	489.0	505.9	13.3	the responsible organizations’ project management, engineering, and software assurance
+81.4	475.2	143.6	13.3	personnel to:
+99.4	449.4	299.3	13.3	a. Monitor the IV&V activities and plans.
+99.4	423.6	368.2	13.3	b. Review the verification activities to ensure adequacy.
+99.4	397.8	297.8	13.3	c. Review IV&V studies and source data.
+99.4	372.0	352.1	13.3	d. Audit the software IV&V processes and practices.
+99.4	346.2	464.4	13.3	e. Participate in IV&V software reviews and technical interchange meetings
+81.4	320.4	530.1	13.3	4.4.2.7 The IV&V Provider shall participate in planned software peer reviews or software
+81.4	306.6	534.1	13.3	inspections guided by the planning and scoping risk analysis documented in the IV&V Project
+81.4	292.8	279.3	13.3	Execution Plan and NASA-HDBK-2203.
+81.4	267.0	488.9	13.3	Note: The IV&V Provider should be involved in the review/inspection process for all
+81.4	253.2	350.6	13.3	system/software items within the scope of their analysis.
+81.4	227.4	512.0	13.3	4.4.2.8 The IV&V Provider shall establish, record, maintain, report, and utilize IV&V
+81.4	213.6	284.0	13.3	management and technical measurements.
+81.4	187.7	497.0	13.3	Note: The IV&V Provider gathers and analyzes metrics on a periodic basis to perform
+81.4	173.9	534.3	13.3	continuous improvement of IV&V processes and identify indicators of IV&V and project risks.
+81.4	148.1	516.4	13.3	4.4.2.9 The IV&V Provider shall assess and track software activities' actual results and
+81.4	134.3	513.5	13.3	performance against the software plans and identify and report any risks or findings to the
+81.4	120.5	488.0	13.3	responsible organizations’ project management, engineering, and software assurance
+81.4	106.7	130.9	13.3	personnel.
+281.7	26.6	321.7	13.3	51 of 65

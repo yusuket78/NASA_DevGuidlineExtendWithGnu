@@ -1,0 +1,37 @@
+NASA-STD-8739.8B
+4.4.2.29 The IV&V Provider shall verify and validate the interfaces between the detailed
+design components and the hardware, users, operators, other software, and external systems are
+correct, consistent, complete, accurate, and testable.
+Note: While the architecture defines the interactions between the architectural elements, each
+element is generally composed of lower-level components defined by the detailed design. The
+interfaces between these components are important in ensuring that the architectural element
+meets its assigned responsibilities.
+4.4.2.30 The IV&V Provider shall verify and validate the relationship between the software
+requirements and the associated detailed design components is correct, consistent, and
+complete.
+Note: The detailed design components capture the approach to implementing the software
+requirements, including the requirements associated with fault management, security, and
+safety. Analysis of the relationship between the detailed design and the software requirements
+provides evidence that all requirements are in the detailed design.
+4.4.2.31 The IV&V Provider shall verify and validate that the software code products are
+consistent with architecture, complete with respect to requirements, and testable.
+4.4.2.32 The IV&V Provider shall verify and validate that the software code meets the
+industry best practices and software coding standards.
+4.4.2.33 The IV&V Provider shall verify and validate that the security risks in the software
+code are identified and mitigated.
+Note: This includes software developed by NASA, software developed for NASA, software
+maintained by or for NASA, COTS, GOTS, MOTS, OSS, reused software components, auto-
+generated code, embedded software, the software executed on processors embedded in
+programmable logic devices, legacy, heritage, applications, freeware, shareware, trial or
+demonstration software, and open-source software components.
+4.4.2.34 The IV&V Provider shall verify and validate appropriate use of off-the-shelf
+software, including ensuring that the project has identified all open-source software used, and
+that the security risks are identified and mitigated by the use of the open-source software.
+4.4.2.35 The IV&V Provider shall verify and validate that the project assesses the software
+systems for possible security vulnerabilities and weaknesses.
+4.4.2.36 The IV&V Provider shall verify and validate the project implements the required
+software security risk mitigations to ensure that security objectives for software are satisfied.
+4.4.2.37 The IV&V Provider shall verify and validate the source code through the use of
+analysis tools (including but not limited to static, dynamic, composition, and formal analysis
+tools).
+54 of 65

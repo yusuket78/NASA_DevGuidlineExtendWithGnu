@@ -1,0 +1,42 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	17
+90.0	681.7	141.9	10.0	‘classify’
+147.6	668.6	196.0	10.0	‘-F’ in ls.
+90.0	648.8	218.9	10.0	‘colons’ ‘-c’ in recode.
+90.0	629.1	136.2	10.0	‘command’ 
+147.6	629.1	261.1	10.0	‘-c’ in su; ‘-x’ in GDB.
+90.0	609.4	201.7	10.0	‘compare’ ‘-d’ in tar.
+90.0	589.7	213.3	10.0	‘compat’ Used in gawk.
+90.0	569.9	141.9	10.0	‘compress’
+147.6	556.8	249.4	10.0	‘-Z’ in tar and shar.
+90.0	537.1	159.1	10.0	‘concatenate’
+147.6	523.9	201.7	10.0	‘-A’ in tar.
+90.0	504.2	164.8	10.0	‘confirmation’
+147.6	491.0	201.7	10.0	‘-w’ in tar.
+90.0	471.3	213.3	10.0	‘context’ Used in diff.
+90.0	451.6	141.9	10.0	‘copyleft’
+147.6	438.4	256.9	10.0	‘-W copyleft’ in gawk.
+90.0	418.7	147.6	10.0	‘copyright’
+147.6	405.5	417.9	10.0	‘-C’ in ptx, recode, and wdiff; ‘-W copyright’ in gawk.
+90.0	385.8	215.0	10.0	‘core’ Used in GDB.
+90.0	366.1	201.7	10.0	‘count’ ‘-q’ in who.
+90.0	346.4	159.1	10.0	‘count-links’
+147.6	333.2	196.0	10.0	‘-l’ in du.
+147.6	313.5	255.3	10.0	Used in tar and cpio.
+90.0	313.5	130.4	10.0	‘create’ 
+90.0	293.8	141.9	10.0	‘cut-mark’
+147.6	280.6	207.4	10.0	‘-c’ in shar.
+90.0	260.9	213.1	10.0	‘cxref’ ‘-x’ in ctags.
+90.0	241.2	213.1	10.0	‘date’ ‘-d’ in touch.
+90.0	221.4	124.7	10.0	‘debug’ 
+147.6	221.4	310.8	10.0	‘-d’ in make and m4; ‘-t’ in Bison.
+90.0	201.7	196.0	10.0	‘define’ ‘-D’ in m4.
+90.0	182.0	136.2	10.0	‘defines’ 
+147.6	182.0	264.6	10.0	‘-d’ in Bison and ctags.
+90.0	162.3	201.7	10.0	‘delete’ ‘-D’ in tar.
+90.0	142.5	159.1	10.0	‘dereference’
+147.6	129.4	359.3	10.0	‘-L’ in chgrp, chown, cpio, du, ls, and tar.
+90.0	109.7	187.7	10.0	‘dereference-args’
+147.6	96.5	196.0	10.0	‘-D’ in du.
+90.0	76.8	130.4	10.0	‘device’ 
+147.6	76.8	345.2	10.0	Specify an I/O device (special file name).

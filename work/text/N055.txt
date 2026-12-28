@@ -1,0 +1,40 @@
+NASA-STD-8739.8B
+Note: The use of analysis tools may include the verification and validation of the analysis tools
+used by the development project in the process of developing the software. The results may be
+from static code analysis, software composition analysis, dynamic code analysis, cyclomatic
+complexity, or other code quality analysis tools.
+4.4.2.38 The IV&V Provider shall verify and validate the relationship between the software
+design elements and the associated software units is correct, consistent, and complete.
+4.4.2.39 The IV&V Provider shall verify and validate that the relationship between software
+code components and corresponding requirements is correct, complete, and consistent.
+Note: For all of the implementation requirements, it is with code that the development of
+software reaches its lowest level of abstraction and that the software capabilities are
+implemented. Evaluating the relationship between the source code and the design components
+and requirements provides evidence that only the specified requirements and components are
+in the system. Evaluating the relationship between the source code and the design components
+and requirements helps minimize one aspect of the emergence of unexpected behaviors: the
+inclusion of behaviors not specified in the requirements. The overall analysis of the code is
+essential in assuring that the code does implement the required software behaviors. From a
+safety perspective, it is important to evaluate the code and assure that known software safety
+and security issues such as buffer overflows and type mismatches, among many others, are not
+used in safety-critical aspects of the software.
+4.4.2.40 The IV&V Provider shall verify and validate that test plans, test procedures, test
+cases, test environment (including simulations), and test design at all levels of testing (unit,
+integration, system, acceptance, etc.) are correct, complete, and consistent for verification and
+validation of the source code and system functions allocated to the software.
+4.4.2.41 The IV&V Provider shall verify and validate that the relationships between the test
+plans, test procedures, test cases, test design, and source code and system functions allocated to
+the software are correct, complete, and consistent.
+4.4.2.42 The IV&V Provider shall verify that the test plans, test cases, test design, and test
+procedures contain objective acceptance criteria that support the verification of the associated
+requirements for both nominal and off-nominal conditions.
+4.4.2.43 The IV&V Provider shall verify that the software test results meet the associated
+acceptance criteria to ensure that the software correctly implements the associated
+requirements.
+Note: The IV&V Provider assesses the testing artifacts within the system’s meaning
+concerning the desired capabilities and expected operational system environment. The
+assessment includes an examination of testing at system boundary conditions to include
+unexpected conditions. The testing analysis assures that the project tests all requirements and
+that the system does what the requirements state it should do. The testing analysis also
+includes analysis of the traceability information between the tests and the requirements.
+55 of 65

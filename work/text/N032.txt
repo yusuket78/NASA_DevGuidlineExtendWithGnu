@@ -1,0 +1,57 @@
+NPR
+7150.2
+Section
+3.11.2 3.11.3 3.11.4 3.11.5 3.11.6 3.11.7 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+156 The project manager shall perform a software
+cybersecurity assessment on the software
+components per the Agency security policies and
+the project requirements, including risks posed by
+the use of COTS, GOTS, MOTS, OSS, or reused
+software components.
+1. Confirm the project has performed a software
+cybersecurity assessment on the software components
+per the Agency security policies and the project
+requirements, including risks posed by the use of
+COTS, GOTS, MOTS, OSS, or reused software
+components.
+154 The project manager shall identify cybersecurity
+risks, along with their mitigations, in flight and
+ground software systems, and plan the
+mitigations for these systems.
+1. Confirm that cybersecurity risks, along with their
+mitigations, are identified and managed.
+157 The project manager shall implement protections
+for software systems with communications
+capabilities against unauthorized access per the
+requirements contained in the NASA-STD-1006,
+Space System Protection Standard.
+1. For software products with communications
+capabilities, confirm that the software requirements
+and software design documentation and software
+implementation address unauthorized access per the
+requirements contained in the Space System
+Protection Standard, NASA-STD-1006.
+159 The project manager shall test the software and
+record test results for the required software
+cybersecurity mitigation implementations
+identified from the security vulnerabilities and
+security weaknesses analysis.
+1. Confirm that testing is complete for the
+cybersecurity mitigation.
+2. Assess the quality of the cybersecurity mitigation
+implementation testing and the test results.
+207 The project manager shall identify, record, and
+implement secure coding practices.
+1. Assess that the software coding guidelines (e.g.,
+coding standards) includes secure coding practices.
+185 The project manager shall verify that the software
+code meets the project’s secure coding standard
+by using the results from static analysis tool(s).
+1. Analyze the engineering data or perform
+independent static code analysis to verify that the
+code meets the project’s secure coding standard
+requirements.
+32 of 65

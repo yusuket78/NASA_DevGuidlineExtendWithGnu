@@ -1,0 +1,43 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	10
+90.0	681.4	362.0	12.7	4.5 Standards for Interfaces Generally
+90.0	662.9	522.0	9.7	Please don’t make the behavior of a utility depend on the name used to invoke it. It is
+90.0	649.7	522.0	9.7	useful sometimes to make a link to a utility with a different name, and that should not
+90.0	636.3	522.0	10.0	change what it does. Thus, if you make foo a link to ls, the program should behave the
+90.0	623.4	379.0	9.7	same regardless of which of those names is used to invoke it.
+104.9	604.4	522.0	9.7	Instead, use a run time option or a compilation switch or both to select among the
+90.0	591.3	522.0	9.7	alternate behaviors. You can also build two versions of the program, with different default
+90.0	578.1	351.2	9.7	behaviors, and install them under two different names.
+104.9	559.1	522.0	9.7	Likewise, please don’t make the behavior of a command-line program depend on the type
+90.0	546.0	522.0	9.7	of output device it gets as standard output or standard input. Device independence is an
+90.0	532.8	522.0	9.7	important principle of the system’s design; do not compromise it merely to save someone
+90.0	519.7	522.0	9.7	from typing an option now and then. (Variation in error message syntax when using a
+90.0	506.5	443.7	9.7	terminal is ok, because that is a side issue that people do not depend on.)
+104.9	487.5	522.0	9.7	If you think one behavior is most useful when the output is to a terminal, and another
+90.0	474.3	522.0	9.7	is most useful when the output is a file or a pipe, then it is usually best to make the default
+90.0	461.2	522.0	9.7	behavior the one that is useful with output to a terminal, and have an option for the other
+90.0	448.0	511.6	9.7	behavior. You can also build two different versions of the program with different names.
+104.9	429.0	522.0	9.7	There is an exception for programs whose output in certain cases is binary data. Sending
+90.0	415.9	522.0	9.7	such output to a terminal is useless and can cause trouble. If such a program normally sends
+90.0	402.7	522.0	9.7	its output to stdout, it should detect, in these cases, when the output is a terminal and give
+90.0	389.3	522.0	10.0	an error message instead. The -f option should override this exception, thus permitting
+90.0	376.4	247.6	9.7	the output to go to the terminal.
+104.9	357.4	522.0	9.7	Compatibility requires certain programs to depend on the type of output device. It
+90.0	344.0	522.0	10.0	would be disastrous if ls or sh did not do so in the way all users expect. In some of these
+90.0	331.1	522.0	9.7	cases, we supplement the program with a preferred alternate version that does not depend
+90.0	317.7	522.0	10.0	on the output device type. For example, we provide a dir program much like ls except
+90.0	304.8	384.5	9.7	that its default output format is always multi-column format.
+90.0	270.9	511.9	12.7	4.6 Finding the Program’s Executable and Associated Files
+90.0	252.5	522.0	9.7	A program may need to find the executable file it was started with, so as to relaunch the
+90.0	239.3	522.0	9.7	same program. It may need to find associated files, either source files or files constructed
+90.0	226.2	265.9	9.7	by building, that it uses at run time.
+104.9	206.9	362.5	10.0	The way to find them starts with looking at argv[0].
+104.9	188.2	522.0	9.7	If that string contains a slash, it is by convention the file name of the executable and
+90.0	175.0	522.0	9.7	its directory part is the directory that contained the executable. This is the case when the
+90.0	161.5	522.0	10.0	program was not found through PATH, which normally means it was built but not installed,
+90.0	148.4	522.0	10.0	and run from the build directory. The program can use the argv[0] file name to relaunch
+90.0	135.6	522.0	9.7	itself, and can look in its directory part for associated files. If that file name is not absolute,
+90.0	122.4	438.2	9.7	then it is relative to the working directory in which the program started.
+104.9	103.1	522.0	10.0	If argv[0] does not contain a slash, it is a command name whose executable was found
+90.0	89.9	522.0	10.0	via PATH. The program should search for that name in the directories in PATH, interpreting
+90.0	76.8	429.2	10.0	. as the working directory that was current when the program started.

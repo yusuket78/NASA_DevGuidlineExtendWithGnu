@@ -1,0 +1,50 @@
+NPR
+7150.2
+Section
+3.5 3.5.1 3.5.2 3.6 3.6.1 3.6.2 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+Software Classification Assessments
+020 The project manager shall classify each system
+and subsystem containing software in accordance
+with the highest applicable software classification
+definitions for Classes A, B, C, D, E, and F
+software in Appendix D.
+1. Perform a software classification or concur with
+the engineering software classification of software
+per the descriptions in NPR 7150.2.
+176 The project manager shall maintain records of
+each software classification determination, each
+software Requirements Mapping Matrix, and the
+results of each software independent
+classification assessment for the life of the
+project.
+1. Confirm that records of the software Requirements
+Mapping Matrix and each software classification are
+maintained and updated for the life of the project.
+Software Assurance and Software Independent
+Verification & Validation
+022 The project manager shall plan and implement
+software assurance, software safety and IV&V (if
+required) per NASA-STD-8739.8, Software
+Assurance and Software Safety Standard.
+1. Perform software assurance, software safety and
+IV&V (if required) according to the software
+assurance and software safety standard requirements
+in NASA-STD-8739.8, Software Assurance and
+Software Safety Standard and the Project’s software
+assurance plan.
+141 For projects reaching Key Decision Point A, the
+program manager shall ensure that software
+IV&V is performed on the following categories
+of projects:
+a. Category 1 projects as defined in NPR 7120.5.
+b. Category 2 projects as defined in NPR 7120.5
+that have Class A or Class B payload risk
+classification per NPR 8705.4, Risk
+Classification for NASA Payloads.
+c. Projects selected explicitly by the Mission
+1. Confirm that IV&V requirements (section 4.4) are
+complete on projects required to have IV&V.
+25 of 65

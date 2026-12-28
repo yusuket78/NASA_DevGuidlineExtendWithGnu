@@ -1,0 +1,41 @@
+NASA-STD-8739.8B
+The IV&V requirements are applicable to all IV&V efforts performed on a software development
+project, as tailored by the IV&V Project Execution Plan. The IV&V requirements also serves as
+the definition of what NASA considers IV&V. IV&V as a risk mitigation activity, and as such, the
+application of IV&V analysis and the rigor of that analysis is driven by the IV&V Provider’s
+assessment of software risk.
+4.4.2.1 The IV&V Provider shall conduct planning and risk assessments to determine the
+specific system/software behaviors (including the software components responsible for
+implementing the behaviors) to be analyzed.
+Note: IV&V is a focused activity that prioritizes IV&V analysis to address the highest
+developmental and operational software risks. IV&V priority is based on the combination of
+the potential for software impacts to safety and mission success and the probability factors for
+latent defects. IV&V analysis activities provide coverage with a degree of rigor that reflects
+the priority level. The initial planning and scoping effort based on the risk assessment define
+the starting point for the IV&V analysis. Throughout each IV&V project, continuous and
+iterative feedback, through the execution of analysis, identification of issues and risks, and the
+collection of deeper mission understanding, allows IV&V projects to “Follow The Risk” and
+adjust plans. The planning and scoping effort also aid in establishing the initial relationships
+between the IV&V Provider, the Acquirer, and the Provider.
+4.4.2.2 The IV&V Provider shall develop and negotiate with the project an IV&V IPEP.
+Note: The IPEP documents the activities, methods, level of rigor, environments, tailoring (if
+any) of the IV&V requirements, and criteria to be used in performing verification and
+validation of in-scope system/software behaviors (including responsible software components)
+determined by the planning and scoping effort. A Provider should use a documented analysis
+approach to track and manage the IV&V effort aligned with ongoing development project
+efforts. The IPEP documents which software products are subject to which analyses and
+analysis requirements are wholly, partially, or not applied following the risk assessment and
+resource constraints. The IPEP also serves as a communication tool between the project and
+IV&V to set expectations for the IV&V products produced throughout the life-cycle. The IPEP
+may require updating throughout the life cycle.
+4.4.2.3 The NASA SMA Technical Authority (TA) shall review and concur with the IPEP.
+4.4.2.4 The IV&V Provider shall provide analysis results, risks, and assurance statements
+and data to the responsible organizations’ project management, engineering, and software
+assurance personnel.
+Note: While independent, the IV&V Provider is still a part of a project's overall safety and risk
+mitigation software assurance strategy. The results of IV&V analysis need to be incorporated
+into the overall software assurance assessment of the project and provided to the project
+management. . IV&V Provider should support project milestone reviews and provide the
+project with an evaluation of the lifecycle review artifacts to assist development management
+decisions on whether the review criteria have been met and how to proceed going forward.
+50 of 65

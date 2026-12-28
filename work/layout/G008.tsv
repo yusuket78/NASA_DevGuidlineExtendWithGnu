@@ -1,0 +1,41 @@
+90.0	731.8	522.0	9.7	Chapter 3: General Program Design 4
+90.0	681.7	522.0	10.0	language to extend programs written in C/C++, and also a fine language for a wide range
+90.0	668.9	522.0	9.7	of applications. The more GNU components use Guile and Scheme, the more users are able
+90.0	655.7	522.0	9.7	to extend and combine them (see Section “The Emacs Thesis” in GNU Guile Reference
+90.0	642.6	133.5	9.7	Manual).
+104.9	624.2	522.0	9.7	Many programs are designed to be extensible: they include an interpreter for a language
+90.0	611.0	522.0	9.7	that is higher level than C. Often much of the program is written in that language, too.
+90.0	597.9	297.6	9.7	The Emacs editor pioneered this technique.
+104.9	579.2	522.0	10.0	The standard extensibility interpreter for GNU software is Guile (https://www.gnu.
+90.0	566.0	522.0	10.0	org/software/guile/), which implements the language Scheme (an especially clean and
+90.0	552.9	522.0	10.0	simple dialect of Lisp). Guile also includes bindings for GTK+/GNOME, making it practi-
+90.0	540.0	522.0	9.7	cal to write modern GUI functionality within Guile. We don’t reject programs written in
+90.0	526.9	522.0	9.7	other “scripting languages” such as Perl and Python, but using Guile is the path that will
+90.0	513.7	314.0	9.7	lead to overall consistency of the GNU system.
+90.0	480.8	422.9	12.7	3.2 Compatibility with Other Implementations
+90.0	462.4	522.0	9.7	With occasional exceptions, utility programs and libraries for GNU should be upward com-
+90.0	449.2	522.0	9.7	patible with those in Berkeley Unix, and upward compatible with Standard C if Standard
+90.0	436.0	522.0	9.7	C specifies their behavior, and upward compatible with POSIX if POSIX specifies their
+90.0	422.9	134.0	9.7	behavior.
+104.9	404.5	522.0	9.7	When these standards conflict, it is useful to offer compatibility modes for each of them.
+104.9	386.1	522.0	9.7	Standard C and POSIX prohibit many kinds of extensions. Feel free to make the exten-
+90.0	372.7	522.0	10.0	sions anyway, and include a ‘--ansi’, ‘--posix’, or ‘--compatible’ option to turn them
+90.0	359.8	522.0	9.7	off. However, if the extension has a significant chance of breaking any real programs or
+90.0	346.7	522.0	9.7	scripts, then it is not really upward compatible. So you should try to redesign its interface
+90.0	333.5	236.7	9.7	to make it upward compatible.
+104.9	315.1	522.0	9.7	Many GNU programs suppress extensions that conflict with POSIX if the environment
+90.0	301.7	522.0	10.0	variable POSIXLY_CORRECT is defined (even if it is defined with a null value). Please make
+90.0	288.8	336.3	9.7	your program recognize this variable if appropriate.
+104.9	270.5	522.0	9.7	When a feature is used only by users (not by programs or command files), and it is done
+90.0	257.3	522.0	9.7	poorly in Unix, feel free to replace it completely with something totally different and better.
+90.0	243.8	522.0	10.0	(For example, vi is replaced with Emacs.) But it is nice to offer a compatible feature as
+90.0	230.7	307.7	10.0	well. (There is a free vi clone, so we offer it.)
+104.9	212.6	522.0	9.7	Additional useful features are welcome regardless of whether there is any precedent for
+90.0	199.5	117.3	9.7	them.
+90.0	166.5	326.2	12.7	3.3 Using Non-standard Features
+90.0	148.1	522.0	9.7	Many GNU facilities that already exist support a number of convenient extensions over the
+90.0	134.9	522.0	9.7	comparable Unix facilities. Whether to use these extensions in implementing your program
+90.0	121.8	192.8	9.7	is a difficult question.
+104.9	103.4	522.0	9.7	On the one hand, using the extensions can make a cleaner program. On the other hand,
+90.0	90.2	522.0	9.7	people will not be able to build the program unless the other GNU tools are available. This
+90.0	77.1	384.2	9.7	might cause the program to work on fewer kinds of machines.

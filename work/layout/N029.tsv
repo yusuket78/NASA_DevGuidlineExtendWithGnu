@@ -1,0 +1,47 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	3.8.1 
+77.4	206.1	101.4	13.3	3.8.2 
+77.4	134.1	92.4	13.3	3.9 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	146 
+168.4	483.9	403.1	13.3	The project manager shall define the approach to
+168.4	470.1	396.2	13.3	the automatic generation of the software source
+168.4	456.3	245.6	13.3	code, including:
+168.4	442.5	400.2	13.3	a. Validation and verification of auto-generation
+168.4	428.7	194.8	13.3	tools.
+168.4	414.8	370.3	13.3	b. Configuration management of the auto-
+168.4	401.0	343.8	13.3	generation tools and associated data.
+168.4	387.2	384.2	13.3	c. Description of the limits and the allowable
+168.4	373.4	401.5	13.3	scope for the use of the auto-generated software.
+168.4	359.6	396.9	13.3	d. Verification and validation of auto-generated
+168.4	345.8	392.2	13.3	source code using the same software standards
+168.4	332.0	353.2	13.3	and processes as hand-generated code.
+168.4	318.2	389.9	13.3	e. Monitoring the actual use of auto-generated
+168.4	304.4	368.5	13.3	source code compared to the planned use.
+168.4	290.6	386.5	13.3	f. Policies and procedures for making manual
+168.4	276.8	356.5	13.3	changes to auto-generated source code.
+168.4	263.0	400.3	13.3	g. Configuration management of the input to the
+168.4	249.2	378.0	13.3	auto-generation tool, the output of the auto-
+168.4	235.4	392.0	13.3	generation tool, and modifications made to the
+168.4	221.6	337.4	13.3	output of the auto-generation tools.
+419.5	483.9	662.8	13.3	1. Assess that the approach for the auto-generation
+419.5	470.1	658.6	13.3	software source code is defined, and the approach
+419.5	456.3	647.4	13.3	satisfies at least the conditions “a” through “g.”
+131.2	206.1	149.2	13.3	206 
+168.4	206.1	392.2	13.3	The project manager shall require the software
+168.4	192.3	381.3	13.3	developers and custom software suppliers to
+168.4	178.5	378.9	13.3	provide NASA with electronic access to the
+168.4	164.7	400.8	13.3	models, simulations, and associated data used as
+168.4	150.9	353.3	13.3	inputs for auto-generation of software.
+419.5	206.1	678.0	13.3	1. Confirm that NASA, engineering, project, software
+419.5	192.3	662.7	13.3	assurance, and IV&V have electronic access to the
+419.5	178.5	651.9	13.3	models, simulations, and associated data used as
+419.5	164.7	604.3	13.3	inputs for auto-generation of software.
+168.4	134.1	395.4	13.3	Software Development Processes and Practices
+376.0	26.6	416.0	13.3	29 of 65

@@ -1,0 +1,21 @@
+NASA-STD-8739.8B
+NPR
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+7150.2
+#
+Section
+addressed and coordinated with Center
+Intellectual Property Counsel.
+d. Future support for the software product is
+planned and adequate for project needs.
+e. The software component is verified and
+validated to the same level required to accept a
+similar developed software component for its
+intended use.
+f. The project has a plan to perform periodic
+assessments of vendor reported defects to ensure
+the defects do not impact the selected software
+components.
+3.2 Software Cost Estimation
+21 of 65

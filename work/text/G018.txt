@@ -1,0 +1,37 @@
+Chapter 4: Program Behavior for All Programs 14
+GPL/Ada GNU GPL with the exception for Ada.
+Apache The Apache Software Foundation license, https://directory.fsf.org/wiki/
+License:Apache2.0.
+Artistic The Artistic license used for Perl, https://directory.fsf.org/wiki/
+License:ArtisticLicense2.0.
+Expat The Expat license, https://directory.fsf.org/wiki/License:Expat.
+MPL The Mozilla Public License, https://directory.fsf.org/wiki/
+License:MPLv2.0.
+OBSD The original (4-clause) BSD license, incompatible with the GNU GPL,
+https://directory.fsf.org/wiki/License:BSD_4Clause.
+PHP The license used for PHP, https://directory.fsf.org/wiki/
+License:PHPv3.01.
+public domain
+The non-license that is being in the public domain,
+https://www.gnu.org/licenses/license-list.html#PublicDomain.
+Python The license for Python, https://directory.fsf.org/wiki/
+License:Python2.0.1.
+RBSD The revised (3-clause) BSD, compatible with the GNU GPL,
+https://directory.fsf.org/wiki/License:BSD_3Clause.
+X11 The simple non-copyleft license used for most versions of the X Window System,
+https://directory.fsf.org/wiki/License:X11.
+Zlib The license for Zlib, https://directory.fsf.org/wiki/License:Zlib.
+More information about these licenses and many more are on the GNU licensing web
+pages, https://www.gnu.org/licenses/license-list.html.
+4.8.2 --help
+The standard --help option should output brief documentation for how to invoke the
+program, on standard output, then exit successfully. Other options and arguments should
+be ignored once this is seen, and the program should not perform its normal function.
+Near the end of the ‘--help’ option’s output, please place lines giv-
+ing the email address for bug reports, the package’s home page (normally
+‘https://www.gnu.org/software/pkg’), and the general page for help using GNU
+programs. The format should be like this:
+Report bugs to: mailing-address
+pkg home page: <https://www.gnu.org/software/pkg/>
+General help using GNU software: <https://www.gnu.org/gethelp/>
+It is ok to mention other appropriate mailing lists and web pages.

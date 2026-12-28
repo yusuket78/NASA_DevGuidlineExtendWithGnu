@@ -1,0 +1,96 @@
+Index 84
+conditionals, comments for. . . . . . . . . . . . . . . . . . . . . configure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . control-L. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . conventions for makefiles. . . . . . . . . . . . . . . . . . . . . . . CORBA. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 35
+55
+34
+57
+11
+credits for manuals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+H
+header line, change log entry. . . . . . . . . . . . . . . . . . . 49
+D
+D-bus. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+data structures, in Gnulib. . . . . . . . . . . . . . . . . . . 41
+data types, and portability. . . . . . . . . . . . . . . . . . . . . 39
+description, change log entry. . . . . . . . . . . . . . . . . . . 49
+DESTDIR. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 60
+directories, creating installation. . . . . . . . . . . . . . . . 61
+documentation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+doschk. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+double quote. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+downloading this manual. . . . . . . . . . . . . . . . . . . . . . . . 1
+dynamic plug-ins. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+I
+implicit int. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+impossible conditions. . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+installation directories, creating. . . . . . . . . . . . . . . . installations, staged. . . . . . . . . . . . . . . . . . . . . . . . . . . . interface styles. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . internationalization. . . . . . . . . . . . . . . . . . . . . . . . . . . . 61
+60
+11
+41
+K
+keyboard interface. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+E
+encodings. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+enum types, formatting. . . . . . . . . . . . . . . . . . . . . . . . . 33
+error messages. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+error messages, formatting. . . . . . . . . . . . . . . . . . . . . . 9
+error messages, in Gnulib. . . . . . . . . . . . . . . . . . . . 41
+exec_prefix. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
+expressions, splitting. . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+L
+LDAP. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31
+left quote. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+legal aspects. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+legal papers. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+length of source lines. . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+libexecdir. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 62
+libiconv. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+libraries. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+library functions, and portability. . . . . . . . . . . . . . . 40
+library interface. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+license for manuals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+line length. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+lint. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+locale-specific quote characters. . . . . . . . . . . . . . . . . 43
+long option names. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+long-named options. . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+F
+FDL, GNU Free Documentation License. . . . . . . . 76
+file usage. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+file-name limitations. . . . . . . . . . . . . . . . . . . . . . . . . . . 38
+formatting error messages. . . . . . . . . . . . . . . . . . . . . . . 9
+formatting source code. . . . . . . . . . . . . . . . . . . . . . . . . 33
+formfeed. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 34
+function argument, declaring. . . . . . . . . . . . . . . . . . . 36
+function definitions, formatting. . . . . . . . . . . . . . . . . 33
+function prototypes. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+M
+makefile, conventions for. . . . . . . . . . . . . . . . . . . . . . . 57
+malloc return value. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+man pages. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+manual structure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+memory allocation failure. . . . . . . . . . . . . . . . . . . . . . . 7
+memory leak. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+memory usage. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+message text, and internationalization. . . . . . . . . . 42
+mmap. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+multiple variables in a line. . . . . . . . . . . . . . . . . . . . . 36
+G
+getopt. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+gettext. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+GNOME. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+GNOME and Guile. . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+Gnulib. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 41
+gnustandards project repository. . . . . . . . . . . . . . . . . 1
+gnustandards-commit@gnu.org mailing list. . . . . . 1
+GNUstep. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+graphical user interface. . . . . . . . . . . . . . . . . . . . . . . . 11
+grave accent. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+GTK+ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+Guile. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+N
+names of variables, functions, and files. . . . . . . . . . 38
+NEWS file. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+non-ASCII characters. . . . . . . . . . . . . . . . . . . . . . . . . . 43
+non-POSIX systems, and portability. . . . . . . . . . . 39
+non-standard extensions. . . . . . . . . . . . . . . . . . . . . . . . . 4
+NUL characters. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7

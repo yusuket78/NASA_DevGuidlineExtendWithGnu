@@ -1,0 +1,60 @@
+NPR
+7150.2
+Section
+3.7.2 3.7.3 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+with the system hazards per the criteria defined in
+NASA-STD- 8739.8, Appendix A.
+4. Confirm that the traceability between software
+requirements and hazards with software contributions
+exists.
+5. Develop and maintain a software safety analysis
+throughout the software development life-cycle.
+023 If a project has safety-critical software, the
+project manager shall implement the safety-
+critical software requirements contained in
+NASA-STD-8739.8.
+1. Confirm that the identified safety-critical software
+components and data have implemented the safety-
+critical software assurance requirements listed in this
+standard.
+134 If a project has safety-critical software or
+mission-critical software, the project manager
+shall implement the following items in the
+software:
+a. The software is initialized, at first start and
+restarts, to a known safe state.
+b. The software safely transitions between all
+predefined known states.
+c. Termination performed by software of
+functions is performed to a known safe state.
+d. Operator overrides of software functions
+require at least two independent actions by an
+operator.
+e. Software rejects commands received out of
+sequence when execution of those commands out
+of sequence can cause a hazard.
+f. The software detects inadvertent memory
+modification and recovers to a known safe state.
+g. The software performs integrity checks on
+1. Analyze the software requirements and the
+software design and work with the project to
+implement NPR 7150.2 requirement items "a"
+through "l."
+2. Assess that the source code satisfies the conditions
+in the NPR 7150.2 requirement "a" through "l" for
+safety-critical and mission-critical software at each
+code inspection, test review, safety review, and
+project review milestone.
+3. Confirm that the values of the safety-critical
+loaded data, uplinked data, rules, and scripts that
+affect hazardous system behavior have been tested.
+4. Analyze the software design to ensure:
+a. Use of partitioning or isolation methods in the
+design and code,
+b. That the design logically isolates the safety-critical
+design elements and data from those that are non-
+safety-critical.
+27 of 65

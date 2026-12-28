@@ -1,0 +1,45 @@
+90.0	731.8	273.6	9.7	Chapter 5: Making The Best Use of C 
+511.1	731.8	522.0	9.7	36
+118.8	681.7	176.1	9.1	#ifdef foo
+130.3	668.6	147.4	9.1	...
+118.8	655.4	210.4	9.1	#endif /* foo */
+90.0	638.7	389.8	10.0	but, by contrast, write the comments this way for a ‘#ifndef’:
+118.8	621.9	181.8	9.1	#ifndef foo
+130.3	608.8	147.4	9.1	...
+118.8	595.6	204.7	9.1	#else /* foo */
+130.3	582.5	147.4	9.1	...
+118.8	569.3	210.4	9.1	#endif /* foo */
+118.8	556.1	181.8	9.1	#ifndef foo
+130.3	543.0	147.4	9.1	...
+118.8	529.8	233.3	9.1	#endif /* not foo */
+90.0	499.7	308.0	12.7	5.3 Clean Use of C Constructs
+90.0	481.2	522.0	9.7	Please explicitly declare the types of all objects. For example, you should explicitly declare
+90.0	467.8	522.0	10.0	all arguments to functions, and you should declare functions to return int rather than
+90.0	454.6	173.2	10.0	omitting the int.
+104.9	437.9	522.0	10.0	Some programmers like to use the GCC ‘-Wall’ option, and change the code whenever
+90.0	425.0	522.0	9.7	it issues a warning. If you want to do this, then do. Other programmers prefer not to use
+90.0	411.5	522.0	10.0	‘-Wall’, because it gives warnings for valid and legitimate code which they do not want to
+90.0	398.7	522.0	9.7	change. If you want to do this, then do. The compiler should be your servant, not your
+90.0	385.6	125.2	9.7	master.
+104.9	368.5	522.0	10.0	Don’t make the program ugly just to placate static analysis tools such as lint, clang,
+90.0	355.3	522.0	10.0	and GCC with extra warnings options such as -Wconversion and -Wundef. These tools can
+90.0	342.5	522.0	9.7	help find bugs and unclear code, but they can also generate so many false alarms that it
+90.0	329.3	522.0	9.7	hurts readability to silence them with unnecessary casts, wrappers, and other complications.
+90.0	315.9	522.0	10.0	For example, please don’t insert casts to void or calls to do-nothing functions merely to
+90.0	303.0	188.5	9.7	pacify a lint checker.
+104.9	286.3	522.0	9.7	Declarations of external functions and functions to appear later in the source file should
+90.0	273.1	522.0	9.7	all go in one place near the beginning of the file (somewhere before the first function
+90.0	259.7	522.0	10.0	definition in the file), or else should go in a header file. Don’t put extern declarations
+90.0	246.8	167.4	9.7	inside functions.
+104.9	229.8	522.0	10.0	It used to be common practice to use the same local variables (with names like tem) over
+90.0	216.9	522.0	9.7	and over for different values within one function. Instead of doing this, it is better to declare
+90.0	203.8	522.0	9.7	a separate local variable for each distinct purpose, and give it a name which is meaningful.
+90.0	190.6	522.0	9.7	This not only makes programs easier to understand, it also facilitates optimization by good
+90.0	177.5	522.0	9.7	compilers. You can also move the declaration of each local variable into the smallest scope
+90.0	164.3	394.7	9.7	that includes all its uses. This makes the program even cleaner.
+104.9	147.3	522.0	10.0	Don’t use local variables or parameters that shadow global identifiers. GCC’s ‘-Wshadow’
+90.0	134.4	239.8	9.7	option can detect this problem.
+104.9	117.7	522.0	9.7	Don’t declare multiple variables in one declaration that spans lines. Start a new decla-
+90.0	104.5	363.4	9.7	ration on each line, instead. For example, instead of this:
+118.8	87.5	181.8	9.1	int foo,
+158.9	74.3	181.8	9.1	bar;

@@ -1,0 +1,36 @@
+ii
+5.9 5.10 5.11 Character Set. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Quote Characters. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Mmap. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43
+43
+43
+6 Documenting Programs. . . . . . . . . . . . . . . . . . . . . . . . 44
+6.1 GNU Manuals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+6.2 Doc Strings and Manuals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+6.3 Manual Structure Details. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+6.4 License for Manuals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+6.5 Manual Credits. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+6.6 Printed Manuals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+6.7 The NEWS File. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+6.8 Change Logs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 48
+6.8.1 Change Log Concepts and Conventions. . . . . . . . . . . . . . . . . . . . 49
+6.8.2 Style of Change Logs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 50
+6.8.3 Simple Changes. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 52
+6.8.4 Conditional Changes. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+6.8.5 Indicating the Part Changed. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+6.9 6.10 Man Pages. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+Reading other Manuals. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+7 The Release Process. . . . . . . . . . . . . . . . . . . . . . . . . . . . 54
+7.1 How Configuration Should Work. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 55
+7.2 Makefile Conventions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+7.2.1 General Conventions for Makefiles. . . . . . . . . . . . . . . . . . . . . . . . . 57
+7.2.2 Utilities in Makefiles. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 59
+7.2.3 Variables for Specifying Commands. . . . . . . . . . . . . . . . . . . . . . . . 59
+7.2.4 DESTDIR: Support for Staged Installs. . . . . . . . . . . . . . . . . . . . . . . 60
+7.2.5 Variables for Installation Directories. . . . . . . . . . . . . . . . . . . . . . . 61
+7.2.6 Standard Targets for Users. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 66
+7.2.7 Install Command Categories. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 71
+7.3 Making Releases. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 72
+8 References to Nonfree Software and
+Documentation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 74
+Appendix A GNU Free Documentation
+License. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 76
+Index. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 83

@@ -1,0 +1,34 @@
+NASA-STD-8739.8B
+Deliverable. Report or item that has to be completed and delivered under the terms of an
+agreement or contract. Products may also be deliverables, e.g., software requirements
+specifications, detailed design documents.
+Develop. To produce or create a product or document and mature or advance the product or
+document content.
+Ensure. When software assurance or software safety personnel perform the specified software
+assurance and software safety activities themselves.
+Event. (1) occurrence of a particular set of circumstances (2) external or internal stimulus used
+for synchronization purposes (3) change detectable by the subject software (4) fact that an action
+has taken place (5) singular moment in time at which some perceptible phenomenological
+change (energy, matter, or information) occurs at the port of a unit.
+Hazard. A state or a set of conditions, internal or external to a system, that has the potential to
+cause harm.
+Hazard Analysis. Identifying and evaluating existing and potential hazards and the
+recommended mitigation for the hazard sources found.
+Hazard Control. Means of reducing the risk of exposure to a hazard.
+Hazardous Operation/Work Activity. Hazardous Operation/Work Activity. Any operation or
+other work activity that, without the implementation of proper mitigations, has a high potential to
+result in loss of life, serious injury to personnel or public, or damage to property due to the
+material or equipment involved or the nature of the operation/activity itself.
+Independent Verification and Validation (IV&V). Verification and validation performed by
+an organization that is technically, managerially, and financially independent of the development
+organization. (Source: ISO/IEC/IEEE 24765)
+Inhibit. Design feature that prevents the operation of a function.
+Maintain. To continue to have; to keep in existence, to stay up-to-date and correct.
+Mission Critical. Item or function must retain its operational capability to assure no mission
+failure (i.e., for mission success). (Source: NPR 8715.3)
+Monitor. (1) software tool or hardware device that operates concurrently with a system or
+component and supervises, records, analyzes, or verifies the operation of the system or
+component; (2) collect project performance data with respect to a plan, produce performance
+measures, and report and disseminate performance information.
+Participate. To be a part of the activity, audit, review, meeting, or assessment.
+11 of 65

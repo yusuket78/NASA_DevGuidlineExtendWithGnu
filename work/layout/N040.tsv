@@ -1,0 +1,59 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	414.4	107.4	13.3	4.5.12 
+77.4	369.7	107.4	13.3	4.5.13 
+77.4	231.2	107.4	13.3	4.5.14 
+77.4	158.8	92.4	13.3	4.6 
+77.4	128.2	101.4	13.3	4.6.2 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+419.5	483.9	661.7	13.3	3. Identify any risks and issues associated with the
+419.5	470.1	623.3	13.3	regression test set selection and execution.
+419.5	456.3	656.0	13.3	4. Confirm that the regression test procedures are
+419.5	442.5	631.4	13.3	updated to incorporate tests that validate the
+419.5	428.7	572.1	13.3	correction of critical anomalies.
+131.2	414.4	149.2	13.3	192 
+168.4	414.4	402.6	13.3	The project manager shall verify through test the
+168.4	400.6	394.8	13.3	software requirements that trace to a hazardous
+168.4	386.8	347.9	13.3	event, cause, or mitigation technique.
+419.5	414.4	648.0	13.3	1. Confirm that the project verifies the software
+419.5	400.6	639.7	13.3	requirements through testing, which trace to a
+419.5	386.8	655.4	13.3	hazardous event, cause, or mitigation techniques.
+131.2	369.7	149.2	13.3	193 
+168.4	369.7	389.9	13.3	The project manager shall develop acceptance
+168.4	355.9	400.9	13.3	tests for loaded or uplinked data, rules, and code
+168.4	342.1	366.4	13.3	that affects software and software system
+168.4	328.3	213.3	13.3	behavior.
+419.5	369.7	672.7	13.3	1. Confirm that the project develops acceptance tests
+419.5	355.9	648.6	13.3	for loaded or uplinked data, rules, and code that
+419.5	342.1	640.0	13.3	affect software and software system behavior.
+419.5	328.3	659.0	13.3	2. Confirm that the loaded or uplinked data, rules,
+419.5	314.5	657.3	13.3	scripts, or code that affects software and software
+419.5	300.7	637.9	13.3	system behavior are baselined in the software
+419.5	286.9	523.3	13.3	configuration system.
+419.5	273.1	675.8	13.3	3. Confirm that loaded or uplinked data, rules, scripts
+419.5	259.3	672.4	13.3	are verified as correct during operations, particularly
+419.5	245.5	558.4	13.3	for safety-critical operations.
+131.2	231.2	149.2	13.3	211 
+168.4	231.2	401.9	13.3	The project manager shall test embedded COTS,
+168.4	217.4	361.6	13.3	GOTS, MOTS, OSS, or reused software
+168.4	203.6	407.5	13.3	components to the same level required to accept a
+168.4	189.8	387.2	13.3	custom developed software component for its
+168.4	176.0	231.6	13.3	intended use.
+419.5	231.2	667.2	13.3	1. Confirm that the project is testing COTS, GOTS,
+419.5	217.4	666.4	13.3	MOTS, OSS, or reused software components to the
+419.5	203.6	677.6	13.3	same level as developed software for its intended use.
+168.4	158.8	358.5	13.3	Software Operations, Maintenance, and
+168.4	145.0	221.6	13.3	Retirement
+131.2	128.2	149.2	13.3	075 
+168.4	128.2	391.6	13.3	The project manager shall plan and implement
+168.4	114.4	404.9	13.3	software operations, maintenance, and retirement
+168.4	100.6	214.7	13.3	activities.
+419.5	128.2	676.9	13.3	1. Assess the maintenance, operations, and retirement
+419.5	114.4	647.3	13.3	plans for completeness of the required software
+419.5	100.6	639.6	13.3	engineering and software assurance activities.
+376.0	26.6	416.0	13.3	40 of 65

@@ -1,0 +1,54 @@
+NPR
+7150.2
+Section
+5.4.5 5.4.6 5.5 5.5.1 5.5.2 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+the NASA Chief Engineer, the Center Technical
+Authorities, Headquarters SMA, and other
+organizations as appropriate.
+- NASA Chief Engineer
+- Center Technical Authorities
+- Headquarters SMA
+199 The project manager shall monitor measures to
+ensure the software will meet or
+exceed performance and functionality
+requirements, including satisfying constraints.
+1. Confirm that the project monitors and updates
+planned measurements to ensure the software meets
+or exceeds performance and functionality
+requirements, including satisfying constraints.
+2. Monitor and track any performance or
+functionality requirements that are not being met or
+are at risk of not being met.
+200 The project manager shall collect, track, and
+report software requirements volatility metrics.
+1. Confirm that the project collects, tracks, and
+reports on the software volatility metrics.
+2. Analyze software volatility measures to evaluate
+requirements stability as an early indicator of project
+problems.
+Software Non-conformance or Defect
+Management
+201 The project manager shall track and maintain
+software non-conformances (including tools and
+appropriate ground software).
+1. Confirm that all software non-conformances are
+recorded and tracked to resolution.
+2. Confirm that accepted non-conformances include
+the rationale for the non-conformance.
+202 The project manager shall define and implement
+clear software severity levels for all software
+non-conformances (including tools, COTS,
+GOTS, MOTS, OSS, reused software
+components, and applicable ground systems).
+1. Confirm that all software non-conformances
+severity levels are defined.
+2. Assess the application and accuracy of the defined
+severity levels to software non-conformances.
+3. Confirm that the project assigns severity levels to
+non-conformances associated with tools, COTS,
+GOTS, MOTS, OSS, reused software components,
+and applicable ground systems.
+46 of 65

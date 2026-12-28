@@ -1,0 +1,42 @@
+90.0	731.8	522.0	9.7	Chapter 4: Program Behavior for All Programs 9
+90.0	682.0	522.0	9.7	prevent collisions with other libraries. These can go in the same files with user entry points
+90.0	668.9	140.0	9.7	if you like.
+90.0	640.2	143.9	9.7	convention.
+104.9	653.3	522.0	9.7	Static functions and variables can be used as you like and need not fit any naming
+90.0	611.8	311.8	12.7	4.4 Formatting Error Messages
+90.0	593.4	338.8	9.7	Error messages from compilers should look like this:
+118.8	577.5	267.7	9.1	sourcefile:lineno: message
+90.0	562.3	421.8	9.7	If you want to mention the column number, use one of these formats:
+118.8	546.5	307.8	9.1	sourcefile:lineno:column: message
+118.8	533.3	307.8	9.1	sourcefile:lineno.column: message
+90.0	504.9	522.0	9.7	Line numbers should start from 1 at the beginning of the file, and column numbers should
+90.0	491.8	522.0	9.7	start from 1 at the beginning of the line. (Both of these conventions are chosen for compat-
+90.0	478.6	522.0	9.7	ibility.) Calculate column numbers assuming that space and all ASCII printing characters
+90.0	465.5	522.0	9.7	have equal width, and assuming tab stops every 8 columns. For non-ASCII characters,
+90.0	452.3	522.0	9.7	Unicode character widths should be used when in a UTF-8 locale; GNU libc and GNU
+90.0	438.9	292.7	10.0	gnulib provide suitable wcwidth functions.
+104.9	423.7	522.0	9.7	The error message can also give both the starting and ending positions of the erroneous
+90.0	410.5	522.0	9.7	text. There are several formats so that you can avoid redundant information such as a
+90.0	397.4	344.8	9.7	duplicate line number. Here are the possible formats:
+118.8	381.5	388.0	9.1	sourcefile:line1.column1-line2.column2: message
+118.8	368.4	353.6	9.1	sourcefile:line1.column1-column2: message
+118.8	355.2	296.3	9.1	sourcefile:line1-line2: message
+90.0	340.0	409.1	9.7	When an error is spread over several files, you can use this format:
+118.8	324.2	393.7	9.1	file1:line1.column1-file2:line2.column2: message
+104.9	308.9	453.0	9.7	Error messages from other noninteractive programs should look like this:
+118.8	293.1	313.5	9.1	program:sourcefile:lineno: message
+90.0	277.9	339.4	9.7	when there is an appropriate source file, or like this:
+118.8	262.0	210.4	9.1	program: message
+90.0	246.8	264.2	9.7	when there is no relevant source file.
+104.9	231.3	393.3	9.7	If you want to mention the column number, use this format:
+118.8	215.4	353.6	9.1	program:sourcefile:lineno:column: message
+104.9	200.2	522.0	9.7	In an interactive program (one that is reading commands from a terminal), it is better
+90.0	187.1	522.0	9.7	not to include the program name in an error message. The place to indicate which program
+90.0	173.9	522.0	9.7	is running is in the prompt or with the screen layout. (When the same program runs with
+90.0	160.8	522.0	9.7	input from a source other than a terminal, it is not interactive and would do best to print
+90.0	147.6	310.7	9.7	error messages using the noninteractive style.)
+104.9	132.1	522.0	9.7	The string message should not begin with a capital letter when it follows a program name
+90.0	118.9	522.0	9.7	and/or file name, because that isn’t the beginning of a sentence. (The sentence conceptually
+90.0	105.8	443.3	9.7	starts at the beginning of the line.) Also, it should not end with a period.
+104.9	90.2	522.0	9.7	Error messages from interactive programs, and other messages such as usage messages,
+90.0	77.1	441.9	9.7	should start with a capital letter. But they should not end with a period.

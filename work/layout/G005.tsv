@@ -1,0 +1,38 @@
+90.0	731.8	522.0	9.7	Chapter 2: Keeping Free Software Free 1
+90.0	680.8	407.2	15.3	1 About the GNU Coding Standards
+90.0	643.2	522.0	9.7	The GNU Coding Standards were written by Richard Stallman and other GNU Project
+90.0	630.1	522.0	9.7	volunteers. Their purpose is to make the GNU system clean, consistent, and easy to install.
+90.0	616.9	522.0	9.7	This document can also be read as a guide to writing portable, robust and reliable programs.
+90.0	603.8	522.0	9.7	It focuses on programs written in C, but many of the rules and principles are useful even if
+90.0	590.6	522.0	9.7	you write in another programming language. The rules often state reasons for writing in a
+90.0	577.5	147.0	9.7	certain way.
+104.9	557.8	522.0	9.7	If you did not obtain this file directly from the GNU project and recently, please check
+90.0	544.6	522.0	9.7	for a newer version. You can get the GNU Coding Standards from the GNU web server in
+90.0	531.5	522.0	9.7	many different formats, including the Texinfo source, PDF, HTML, plain text, and more,
+90.0	518.0	311.1	10.0	at: https://www.gnu.org/prep/standards/.
+104.9	498.6	522.0	9.7	If you are maintaining an official GNU package, in addition to this document, please
+90.0	485.5	522.0	9.7	read and follow the GNU maintainer information (see Section “Contents” in Information
+90.0	472.3	256.6	9.7	for Maintainers of GNU Software).
+104.9	452.6	522.0	9.7	If you want to receive diffs for every change to these GNU documents, join the mailing
+90.0	439.2	522.0	10.0	list gnustandards-commit@gnu.org, via the web interface at https://lists.gnu.org/
+90.0	426.0	460.6	10.0	mailman/listinfo/gnustandards-commit. Archives are also available there.
+104.9	406.3	522.0	10.0	Please send corrections or suggestions for this document to bug-standards@gnu.org. If
+90.0	393.5	522.0	9.7	you make a suggestion, please include a suggested new wording for it, to help us consider the
+90.0	380.3	522.0	9.7	suggestion efficiently. We prefer a context diff to the Texinfo source, but if that’s difficult
+90.0	367.2	522.0	9.7	for you, you can make a context diff for some other version of this document, or propose it
+90.0	354.0	522.0	9.7	in any way that makes it clear. The source repository for this document can be found at
+90.0	340.6	356.5	10.0	https://savannah.gnu.org/projects/gnustandards.
+104.9	321.2	522.0	9.7	These standards cover the minimum of what is important when writing a GNU package.
+90.0	308.0	522.0	9.7	Likely, the need for additional standards will come up. Sometimes, you might suggest that
+90.0	294.9	522.0	9.7	such standards be added to this document. If you think your standards would be generally
+90.0	281.7	237.2	9.7	useful, please do suggest them.
+104.9	262.0	522.0	9.7	You should also set standards for your package on many questions not addressed or not
+90.0	248.9	522.0	9.7	firmly specified here. The most important point is to be self-consistent—try to stick to
+90.0	235.7	522.0	9.7	the conventions you pick, and try to document them as much as possible. That way, your
+90.0	222.6	309.0	9.7	program will be more maintainable by others.
+104.9	202.9	522.0	9.7	The GNU Hello program serves as an example of how to follow the GNU coding stan-
+90.0	189.4	486.7	10.0	dards for a trivial program. https://www.gnu.org/software/hello/hello.html.
+104.9	170.0	469.3	9.7	This release of the GNU Coding Standards was last updated April 27, 2026.
+90.0	127.8	343.4	15.3	2 Keeping Free Software Free
+90.0	90.2	522.0	9.7	This chapter discusses how you can make sure that GNU software avoids legal difficulties,
+90.0	77.1	206.0	9.7	and other related issues.

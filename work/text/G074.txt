@@ -1,0 +1,44 @@
+Chapter 7: The Release Process 70
+‘dist’ ‘check’ Alternatively, write only the dependencies, and allow GNU make to provide the
+command.
+Here’s another example, this one for generating HTML from Texinfo:
+html: foo.html
+foo.html: foo.texi chap1.texi chap2.texi
+$(TEXI2HTML) $(srcdir)/foo.texi
+Again, you would define the variable TEXI2HTML in the Makefile; for example,
+it might run makeinfo --no-split --html (makeinfo is part of the Texinfo
+distribution).
+Create a distribution tar file for this program. The tar file should be set up so
+that the file names in the tar file start with a subdirectory name which is the
+name of the package it is a distribution for. This name can include the version
+number.
+For example, the distribution tar file of GCC version 1.40 unpacks into a sub-
+directory named gcc-1.40.
+The easiest way to do this is to create a subdirectory appropriately named, use
+ln or cp to install the proper files in it, and then tar that subdirectory.
+Compress the tar file with gzip. For example, the actual distribution file for
+GCC version 1.40 is called gcc-1.40.tar.gz. It is ok to support other free
+compression formats as well.
+The dist target should explicitly depend on all non-source files that are in
+the distribution, to make sure they are up to date in the distribution. See
+Section 7.3 [Making Releases], page 72.
+Perform self-tests (if any). The user must build the program before running
+the tests, but need not install the program; you should write the self-tests so
+that they work when the program is built but not installed.
+The following targets are suggested as conventional names, for programs in which they
+are useful.
+installcheck
+Perform installation tests (if any). The user must build and install the program
+before running the tests. You should not assume that $(bindir) is in the
+search path.
+installdirs
+It’s useful to add a target named ‘installdirs’ to create the directories
+where files are installed, and their parent directories. There is a script called
+mkinstalldirs which is convenient for this; you can find it in the Gnulib
+package. You can use a rule like this:
+# Make sure all installation directories (e.g. $(bindir))
+# actually exist by making them if necessary.
+installdirs: mkinstalldirs
+$(srcdir)/mkinstalldirs $(bindir) $(datadir) \
+$(libdir) $(infodir) \
+$(mandir)

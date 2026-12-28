@@ -1,0 +1,62 @@
+Software Cause Areas
+to Consider
+Operating systems errors Programmable logic
+device errors
+Flight system time
+management errors
+NASA-STD-8739.8B
+Potential Software Causes
+6. Cycle jitter
+7. Cycle over-run
+8. Deadlock (trying to write to the same memory at the same time or trying to update
+while reading it)
+9. Reset during program upload (PROM corruption)
+10. Reset with no restart
+11. Single or double event upset/bit flip or Hardware induced error
+12. Time to reset greater than time to failure
+13. Unintended persistent data/configuration on reset
+14. Watchdog active during reboot causing infinite boot loop
+15. Watchdog failure
+16. Failure to detect and transition to redundant or backup computer
+17. Incorrect or stale data in redundant or backup computer
+1. Application software incompatibility with upgrades/patches to an operating system
+2. Cyclomatic Complexity levels, the complexity of software components (preventing
+thorough testing and increasing likelihood of coding errors)
+3. Defects in Real-Time Operating System (RTOS) Board Support software
+4. Defects in the Real-Time Operating System (RTOS) Commercial-Off-The-Shelf
+(COTS) Software
+5. Missing or incorrect software error handling
+6. Partitioning errors
+7. Shared resource errors
+8. Single or double event upset/bit flip
+9. Doesn't do what the user expects
+10. Excessive functionality
+11. Missing function
+12. Wrong function
+13. Inadequate protection against operating system bugs
+1. Cyclomatic Complexity levels, the complexity of software components (preventing
+thorough testing and increasing likelihood of coding errors)
+2. Errors in programming and simulation tools used for PLC development
+3. Errors in the Programmable Logic Device interfaces
+4. Errors in the Software/Firmware Logic Design
+5. Missing software error handling in the Software/Firmware Logic Design
+6. Programmable Logic Controller (PLC) logic/sequence error
+7. Single or double event upset/bit flip or hardware induced error
+8. Timing errors
+9. Doesn't do what the user expects
+10. Excessive functionality
+11. Missing function
+12. Wrong function
+1. Incorrect data latency/sampling rates
+2. Failure to terminate/complete process in a given time
+3. Incorrect time sync
+4. Latent data (Data delayed or not provided in required time) MET timing issues and
+distribution
+5. Incorrect function execution, performing a function at the wrong time, out of
+sequence, or when the program is in the wrong state
+6. Race Conditions
+7. The software cannot respond to an off-nominal condition within the time needed to
+prevent a hazardous event.
+8. Time function runs fast/slow
+9. Time skips (e.g., Global Positioning System time correction)
+60 of 65

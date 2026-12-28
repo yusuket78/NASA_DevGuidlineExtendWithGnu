@@ -1,0 +1,45 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	16
+90.0	681.7	207.4	10.0	‘assign’ ‘-v’ in gawk.
+90.0	662.8	153.3	10.0	‘assume-new’
+147.6	649.7	207.4	10.0	‘-W’ in make.
+90.0	630.8	153.3	10.0	‘assume-old’
+147.6	617.7	207.4	10.0	‘-o’ in make.
+90.0	598.8	153.3	10.0	‘auto-check’
+147.6	585.7	218.9	10.0	‘-a’ in recode.
+90.0	566.8	153.3	10.0	‘auto-pager’
+90.0	534.8	176.2	10.0	‘auto-reference’
+90.0	502.7	159.1	10.0	‘avoid-wraps’
+147.6	553.6	213.1	10.0	‘-a’ in wdiff.
+147.6	521.6	201.7	10.0	‘-A’ in ptx.
+147.6	489.6	213.1	10.0	‘-n’ in wdiff.
+90.0	470.7	153.3	10.0	‘background’
+90.0	438.7	182.0	10.0	‘backward-search’
+147.6	457.9	359.6	9.7	For server programs, run in the background.
+147.6	425.6	213.1	10.0	‘-B’ in ctags.
+90.0	406.7	141.9	10.0	‘basename’
+147.6	393.5	207.4	10.0	‘-f’ in shar.
+90.0	374.7	215.0	10.0	‘batch’ Used in GDB.
+90.0	355.8	215.0	10.0	‘baud’ Used in GDB.
+90.0	336.9	201.7	10.0	‘before’ ‘-b’ in tac.
+90.0	318.1	130.4	10.0	‘binary’ 
+147.6	318.1	255.2	10.0	‘-b’ in cpio and diff.
+90.0	299.2	170.5	10.0	‘bits-per-code’
+147.6	286.0	207.4	10.0	‘-b’ in shar.
+90.0	267.2	153.3	10.0	‘block-size’
+90.0	235.2	130.4	10.0	‘blocks’ 
+147.6	254.0	255.3	10.0	Used in cpio and tar.
+147.6	235.2	255.2	10.0	‘-b’ in head and tail.
+90.0	216.3	153.3	10.0	‘break-file’
+90.0	184.3	124.7	10.0	‘brief’ 
+147.6	203.1	201.7	10.0	‘-b’ in ptx.
+147.6	184.3	386.8	10.0	Used in various programs to make output shorter.
+90.0	165.4	124.7	10.0	‘bytes’ 
+147.6	165.4	293.5	10.0	‘-c’ in head, split, and tail.
+90.0	146.5	213.1	10.0	‘c++’ ‘-C’ in etags.
+90.0	127.7	141.9	10.0	‘catenate’
+90.0	95.6	107.5	10.0	‘cd’ 
+147.6	114.5	201.7	10.0	‘-A’ in tar.
+147.6	95.6	419.0	10.0	Used in various programs to specify the directory to use.
+90.0	76.8	136.2	10.0	‘changes’ 
+147.6	76.8	266.6	10.0	‘-c’ in chgrp and chown.

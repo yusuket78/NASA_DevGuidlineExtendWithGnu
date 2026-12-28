@@ -1,0 +1,38 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+81.4	706.2	477.2	13.3	4.4.2.22 The IV&V Provider shall verify and validate that the in-scope software
+81.4	692.4	502.7	13.3	requirements and system requirements are, at a minimum, correct, consistent, complete,
+81.4	678.6	283.2	13.3	accurate, readable, traceable, and testable.
+81.4	652.8	527.4	13.3	Note: Software usually provides the interface between the user and the system hardware and
+81.4	639.0	521.2	13.3	the interface between system hardware components and other systems. These interfaces are
+81.4	625.2	355.2	13.3	critical to the successful operation and use of the system.
+81.4	599.4	512.2	13.3	4.4.2.23 The IV&V Provider shall verify and validate that the mitigations for identified
+81.4	585.6	305.6	13.3	security risks are in the software requirements.
+81.4	559.8	499.9	13.3	Note: Security is an essential aspect of any system development effort. In most systems,
+81.4	546.0	520.3	13.3	software provides the primary user interface. The user interface is an element of the system
+81.4	532.2	518.3	13.3	that can provide undesired access. A system concept design should address known security
+81.4	518.4	293.6	13.3	risks through various features in the system.
+81.4	492.6	535.3	13.3	4.4.2.24 The IV&V Provider shall ensure that software requirements meet the dependability
+81.4	478.8	285.6	13.3	and fault tolerance required by the system.
+81.4	453.0	530.7	13.3	4.4.2.25 The IV&V Provider shall ensure that software requirements provide the capability
+81.4	439.2	428.4	13.3	of controlling identified hazards and do not create hazardous conditions.
+81.4	413.4	532.2	13.3	4.4.2.26 The IV&V Provider shall verify and validate the relationship between the in-scope
+81.4	399.6	520.3	13.3	system/software requirements and the associated architectural elements is traceable correct,
+81.4	385.8	202.6	13.3	consistent, and complete.
+81.4	360.0	523.7	13.3	Note: Architectural elements are responsible for implementing specific behaviors within the
+81.4	346.2	528.6	13.3	software and the overall system. The interactions between these architectural elements result
+81.4	332.4	478.2	13.3	in the realization of the desired behaviors as well as possible undesired behaviors.
+81.4	306.6	524.1	13.3	4.4.2.27 The IV&V Provider shall verify and validate that the software architecture meets
+81.4	292.8	438.3	13.3	the user’s safety and mission-critical needs as defined in the requirements.
+81.4	267.0	517.0	13.3	Note: The architecture provides the foundation for the development of the software. It also
+81.4	253.2	514.6	13.3	significantly impacts how the software deals with faults and failures and how the software
+81.4	239.4	520.0	13.3	interfaces with the user and system components. Analysis of the architecture provides early
+81.4	225.6	487.0	13.3	insight into how the software is structured and how that structure can implement the
+81.4	211.8	147.6	13.3	requirements.
+81.4	185.9	526.4	13.3	4.4.2.28 The IV&V Provider shall verify and validate that the detailed design products are
+81.4	172.1	340.5	13.3	traceable, consistent, complete, accurate, and testable.
+81.4	146.3	517.3	13.3	Note: Detailed design is the implementation of the algorithms that control and monitor the
+81.4	132.5	516.3	13.3	different parts of the system and allow for interaction between the system and the user and
+81.4	118.7	538.8	13.3	other systems. The detailed design defines how the architectural components behave to support
+81.4	104.9	533.2	13.3	the interactions defined in the architecture. Analysis of the detailed design includes looking at
+81.4	91.2	360.1	13.3	the low-level software components in the software system.
+281.7	26.6	321.7	13.3	53 of 65

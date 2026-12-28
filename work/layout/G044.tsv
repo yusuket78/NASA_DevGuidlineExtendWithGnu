@@ -1,0 +1,44 @@
+90.0	731.8	273.6	9.7	Chapter 5: Making The Best Use of C 
+511.1	731.8	522.0	9.7	40
+90.0	681.7	522.0	10.0	these differences. However, don’t make any effort to cater to the possibility that an int
+90.0	668.9	418.0	9.7	will be less than 32 bits. We don’t support 16-bit machines in GNU.
+104.9	650.8	522.0	10.0	You need not cater to the possibility that long will be smaller than pointers and size_t.
+90.0	637.9	522.0	9.7	We know of one such platform: 64-bit programs on Microsoft Windows. If you care about
+90.0	624.8	522.0	9.7	making your package run on Windows using Mingw64, you would need to deal with 8-byte
+90.0	611.3	354.9	10.0	pointers and 4-byte long, which would break this code:
+118.8	593.6	428.1	9.1	printf ("size = %lu\n", (unsigned long) sizeof array);
+118.8	580.4	428.1	9.1	printf ("diff = %ld\n", (long) (pointer2 - pointer1));
+104.9	563.0	522.0	9.7	Whether to support Mingw64, and Windows in general, in your package is your choice.
+90.0	549.8	522.0	9.7	The GNU Project doesn’t say you have any responsibility to do so. Our goal is to replace
+90.0	536.6	522.0	9.7	proprietary systems, including Windows, not to enhance them. If people pressure you to
+90.0	523.5	522.0	9.7	make your program run on Windows, and you are not interested, you can respond with,
+90.0	510.3	359.7	9.7	“Switch to GNU/Linux — your freedom depends on it.”
+104.9	492.3	522.0	10.0	Predefined file-size types like off_tare an exception: they are longer than longon many
+90.0	479.1	522.0	10.0	platforms, so code like the above won’t work with them. One way to print an off_t value
+90.0	466.3	328.5	9.7	portably is to print its digits yourself, one by one.
+104.9	448.2	522.0	10.0	Don’t assume that the address of an int object is also the address of its least-significant
+90.0	435.4	490.7	9.7	byte. This is false on big-endian machines. Thus, don’t make the following mistake:
+118.8	417.3	153.2	9.1	int c;
+118.8	404.1	136.0	9.1	...
+118.8	391.0	296.3	9.1	while ((c = getchar ()) != EOF)
+130.3	377.8	307.8	9.1	write (file_descriptor, &c, 1);
+90.0	360.1	522.0	10.0	Instead, use unsigned char as follows. (The unsigned is for portability to unusual systems
+90.0	346.9	410.2	10.0	where char is signed and where there is integer overflow checking.)
+118.8	329.1	153.2	9.1	int c;
+118.8	316.0	296.3	9.1	while ((c = getchar ()) != EOF)
+130.3	302.8	136.0	9.1	{
+141.7	289.7	256.3	9.1	unsigned char u = c;
+141.7	276.5	319.3	9.1	write (file_descriptor, &u, 1);
+130.3	263.4	136.0	9.1	}
+104.9	245.9	522.0	9.7	Avoid casting pointers to integers if you can. Such casts greatly reduce portability, and
+90.0	232.8	522.0	9.7	in most programs they are easy to avoid. In the cases where casting pointers to integers is
+90.0	219.6	522.0	9.7	essential—such as, a Lisp interpreter which stores type information as well as an address in
+90.0	206.5	522.0	9.7	one word—you’ll have to make explicit provisions to handle different word sizes. You will
+90.0	193.3	522.0	9.7	also need to make provision for systems in which the normal range of addresses you can get
+90.0	179.9	276.5	10.0	from malloc starts far away from zero.
+90.0	148.2	298.5	12.7	5.7 Calling System Functions
+90.0	129.7	522.0	9.7	Historically, C implementations differed substantially, and many systems lacked a full imple-
+90.0	116.5	522.0	9.7	mentation of ANSI/ISO C89. Nowadays, however, all practical systems have a C89-or-later
+90.0	103.4	522.0	9.7	compiler and GNU C supports almost all of C23 (with options to select older versions of
+90.0	90.2	522.0	9.7	the standard). Similarly, most systems implement POSIX.1-2008 libraries and tools, and
+90.0	77.1	215.9	9.7	many have POSIX.1-2017.

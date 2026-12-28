@@ -1,0 +1,44 @@
+Chapter 7: The Release Process 62
+exec_prefix
+A prefix used in constructing the default values of some of the variables listed
+below. The default value of exec_prefix should be $(prefix). (If you are
+using Autoconf, write it as ‘@exec_prefix@’.)
+Generally, $(exec_prefix) is used for directories that contain machine-specific
+files (such as executables and subroutine libraries), while $(prefix) is used
+directly for other directories.
+Running ‘make install’ with a different value of exec_prefix from the one
+used to build the program should not recompile the program.
+Executable programs are installed in one of the following directories.
+bindir The directory for installing executable programs that users can run. This should
+normally be /usr/local/bin, but write it as $(exec_prefix)/bin. (If you are
+using Autoconf, write it as ‘@bindir@’.)
+sbindir The directory for installing executable programs that can be run from the shell,
+but are only generally useful to system administrators. This should normally
+be /usr/local/sbin, but write it as $(exec_prefix)/sbin. (If you are using
+Autoconf, write it as ‘@sbindir@’.)
+libexecdir
+The directory for installing executable programs to be run by other programs
+rather than by users. This directory should normally be /usr/local/libexec,
+but write it as $(exec_prefix)/libexec. (If you are using Autoconf, write it
+as ‘@libexecdir@’.)
+The definition of ‘libexecdir’ is the same for all packages, so you should
+install your data in a subdirectory thereof. Most packages install their data un-
+der $(libexecdir)/package-name/, possibly within additional subdirectories
+thereof, such as $(libexecdir)/package-name/machine/version.
+Data files used by the program during its execution are divided into categories in two
+ways.
+• Some files are normally modified by programs; others are never normally modified
+(though users may edit some of these).
+• Some files are architecture-independent and can be shared by all machines at a site;
+some are architecture-dependent and can be shared only by machines of the same kind
+and operating system; others may never be shared between two machines.
+This makes for six different possibilities. However, we want to discourage the use of
+architecture-dependent files, aside from object files and libraries. It is much cleaner to
+make other data files architecture-independent, and it is generally not hard.
+Here are the variables Makefiles should use to specify directories to put these various
+kinds of files in:
+‘datarootdir’
+The root of the directory tree for read-only architecture-independent data files.
+This should normally be /usr/local/share, but write it as $(prefix)/share.
+(If you are using Autoconf, write it as ‘@datarootdir@’.) ‘datadir’’s default
+value is based on this variable; so are ‘infodir’, ‘mandir’, and others.

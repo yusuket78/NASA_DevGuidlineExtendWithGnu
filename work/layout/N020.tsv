@@ -1,0 +1,57 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	107.4	13.3	3.1.12 
+77.4	408.4	107.4	13.3	3.1.13 
+77.4	325.0	107.4	13.3	3.1.14 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	121 
+168.4	483.9	374.8	13.3	Where approved, the project manager shall
+168.4	470.1	400.1	13.3	document and reflect the tailored requirement in
+168.4	456.3	353.4	13.3	the plans or procedures controlling the
+168.4	442.5	402.5	13.3	development, acquisition, and deployment of the
+168.4	428.7	254.2	13.3	affected software.
+419.5	483.9	648.0	13.3	1. Confirm that any requirement tailoring in the
+419.5	470.1	647.7	13.3	Requirements Mapping Matrix has the required
+419.5	456.3	469.0	13.3	approvals.
+419.5	442.5	665.3	13.3	2. Develop a tailoring matrix of software assurance
+419.5	428.7	581.3	13.3	and software safety requirements.
+131.2	408.4	149.2	13.3	125 
+168.4	408.4	402.5	13.3	Each project manager with software components
+168.4	394.6	402.2	13.3	shall maintain a requirements mapping matrix or
+168.4	380.8	399.5	13.3	multiple requirements mapping matrices against
+168.4	367.0	369.7	13.3	requirements in this NPR, including those
+168.4	353.2	386.2	13.3	delegated to other parties or accomplished by
+168.4	339.4	378.1	13.3	contract vehicles or Space Act Agreements.
+419.5	408.4	670.9	13.3	1. Confirm that the project maintains a requirements
+419.5	394.6	657.3	13.3	mapping matrix (matrices) for all requirements in
+419.5	380.8	481.9	13.3	NPR 7150.2.
+419.5	367.0	637.4	13.3	2. Maintain the requirements mapping matrix
+419.5	353.2	665.4	13.3	(matrices) for requirements in NASA-STD-8739.8.
+131.2	325.0	149.2	13.3	027
+168.4	313.0	395.0	13.3	The project manager shall satisfy the following
+168.4	299.2	390.5	13.3	conditions when a Commercial-Off-The-Shelf
+168.4	285.3	389.9	13.3	(COTS), Government Off-The-Shelf (GOTS),
+168.4	271.5	397.2	13.3	Modified Off-The-Shelf (MOTS), Open Source
+168.4	257.7	406.5	13.3	Software (OSS), or reused software component is
+168.4	243.9	250.9	13.3	acquired or used:
+168.4	230.1	388.5	13.3	a. The requirements to be met by the software
+168.4	216.3	291.3	13.3	component are identified.
+168.4	202.7	342.6	13.3	b. The software component includes
+168.4	188.9	382.0	13.3	documentation to fulfill its intended purpose
+168.4	175.1	289.0	13.3	(e.g., usage instructions).
+168.4	161.3	386.5	13.3	c. Proprietary rights, usage rights, ownership,
+168.4	147.4	386.9	13.3	warranty, licensing rights, transfer rights, and
+168.4	133.6	372.6	13.3	conditions of use (e.g., required copyright,
+168.4	119.8	399.2	13.3	author, and applicable license notices within the
+168.4	106.0	408.1	13.3	software code, or a requirement to redistribute the
+168.4	92.2	388.2	13.3	licensed software only under the same license
+168.4	78.4	376.2	13.3	(e.g., GNU GPL, ver.3, license)) have been
+419.5	325.0	663.5	13.3	1. Confirm that the conditions listed in "a" through
+419.5	311.2	676.6	13.3	"f" are complete for any COTS, GOTS, MOTS, OSS,
+419.5	297.4	625.2	13.3	or reused software that is acquired or used.
+376.0	26.6	416.0	13.3	20 of 65

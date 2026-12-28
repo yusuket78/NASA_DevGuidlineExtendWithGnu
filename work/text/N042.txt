@@ -1,0 +1,44 @@
+NASA-STD-8739.8B
+NPR
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+7150.2
+#
+Section
+4.6.6 196 The project manager shall identify the records
+and software tools to be archived, the location of
+the archive, and procedures for access to the
+products for software retirement or disposal.
+1. Confirm that the project has identified the records
+and software tools for archival.
+2. Confirm the project has an archival location and
+the procedures for archiving and accessing software
+retirement or disposal products.
+3. Confirm that the project archives all software and
+records as planned.
+5 Supporting Software Life-Cycle Requirements
+5.1 Software Configuration Management
+5.1.2 079 The project manager shall develop a software
+configuration management plan that describes the
+functions, responsibilities, and authority for the
+implementation of software configuration
+management for the project.
+1. Assess that a software configuration management
+plan has been developed and complies with the
+requirements in NPR 7150.2 and Center/project
+guidance.
+5.1.3 080 The project manager shall track and evaluate
+changes to software products.
+1. Analyze proposed software and hardware changes
+to software products for impacts, particularly safety
+and security.
+2. Confirm:
+a. that the project tracks the changes,
+b. that the changes are approved and documented
+before implementation,
+c. that the implementation of changes is complete,
+and
+d. that the project tests the changes.
+3. Confirm software changes follow the software
+change control process.
+42 of 65

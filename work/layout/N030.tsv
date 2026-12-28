@@ -1,0 +1,43 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	3.9.3 
+77.4	327.6	98.4	13.3	3.10 
+77.4	312.1	107.4	13.3	3.10.1 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	032 
+168.4	483.9	398.9	13.3	The project manager shall acquire, develop, and
+168.4	470.1	390.8	13.3	maintain software from an organization with a
+168.4	456.3	407.7	13.3	non-expired CMMI-DEV rating as measured by a
+168.4	442.5	379.8	13.3	CMMI Institute Certified Lead Appraiser as
+168.4	428.7	207.7	13.3	follows:
+168.4	414.8	397.6	13.3	a. For Class A software: CMMI-DEV Maturity,
+168.4	401.0	353.5	13.3	Level 3 Rating, or higher for software.
+168.4	387.2	403.9	13.3	b. For Class B software (except Class B software
+168.4	373.4	395.9	13.3	on NASA Class D payloads, as defined in NPR
+168.4	359.6	406.0	13.3	8705.4): CMMI-DEV Maturity Level 2 Rating or
+168.4	345.8	263.2	13.3	higher for software.
+419.5	483.9	656.5	13.3	1. Confirm that Class A and B software acquired,
+419.5	470.1	678.1	13.3	developed, and maintained by NASA is performed by
+419.5	456.3	652.3	13.3	an organization with a non-expired CMMI-DEV
+419.5	442.5	625.6	13.3	rating, as per the NPR 7150.2 requirement.
+419.5	428.7	677.7	13.3	2. Assess potential process-related issues, findings, or
+419.5	414.8	673.2	13.3	risks identified from the CMMI assessment findings.
+419.5	401.0	664.8	13.3	3. Perform audits on the software development and
+419.5	387.2	567.1	13.3	software assurances processes.
+168.4	327.6	243.9	13.3	Software Reuse
+131.2	312.1	149.2	13.3	147 
+168.4	312.1	384.7	13.3	The project manager shall specify reusability
+168.4	298.3	352.6	13.3	requirements that apply to its software
+168.4	284.5	396.1	13.3	development activities to enable future reuse of
+168.4	270.7	398.4	13.3	the software, including the models, simulations,
+168.4	256.9	375.9	13.3	and associated data used as inputs for auto-
+168.4	243.1	363.5	13.3	generation of software, for United States
+168.4	229.3	277.0	13.3	Government purposes.
+419.5	312.1	674.7	13.3	1. Confirm that the project has considered reusability
+419.5	298.3	606.4	13.3	for its software development activities.
+376.0	26.6	416.0	13.3	30 of 65

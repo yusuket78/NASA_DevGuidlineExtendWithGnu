@@ -1,0 +1,57 @@
+69.0	708.0	163.4	11.0	Software Cause Areas
+69.0	696.5	118.7	11.0	to Consider
+69.0	365.7	167.6	11.0	Security and virus errors 
+69.0	178.5	154.7	11.0	Unknown/Unknowns
+69.0	166.9	92.4	11.0	errors
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+183.3	708.0	294.8	11.0	Potential Software Causes
+183.3	684.0	443.2	11.0	10. Failure of human interface software to check operator inputs
+183.3	671.5	384.9	11.0	11. Failure to pass along information or messages
+183.3	659.1	436.6	11.0	12. Display refresh rate leads to an incorrect operator response
+183.3	646.8	533.2	11.0	13. Lack of ordering scheme for hazardous event queues (such as alerts) in the human-
+201.3	635.3	531.6	11.0	computer interface (i.e., priority versus time of arrival, for example, when an abort
+201.3	623.7	328.6	11.0	must go to the top of the queue)
+183.3	612.2	482.4	11.0	14. Incorrect labeling of operator controls in the human interface software
+183.3	599.9	524.6	11.0	15. Failure to check for constraints in algorithms/specifications and valid boundaries
+183.3	588.3	443.2	11.0	16. Failure of human interface software to check operator inputs
+183.3	575.9	384.9	11.0	17. Failure to pass along information or messages
+183.3	563.5	240.4	11.0	18. Stale data
+183.3	551.1	436.5	11.0	19. Display refresh rate leads to an incorrect operator response
+183.3	538.6	533.2	11.0	20. Lack of ordering scheme for hazardous event queues (such as alerts) in the human-
+201.3	527.2	531.6	11.0	computer interface (i.e., priority versus time of arrival, for example, when an abort
+201.3	515.7	328.7	11.0	must go to the top of the queue)
+183.3	504.2	300.7	11.0	21. No onscreen instructions
+183.3	492.7	296.5	11.0	22. Undocumented features
+183.3	481.2	345.4	11.0	23. States that appear impossible to exit
+183.3	469.6	241.0	11.0	24. No cursor
+183.3	458.2	330.0	11.0	25. Failure to acknowledge an input
+183.3	446.7	378.3	11.0	26. Failure to advise when a change takes effect
+183.3	435.2	382.8	11.0	27. Wrong, misleading, or confusing information
+183.3	423.7	342.1	11.0	28. Poor aesthetics in the screen layout
+183.3	412.2	277.9	11.0	29. Menu layout errors
+183.3	400.8	299.3	11.0	30. Dialog box layout errors
+183.3	389.2	288.8	11.0	31. Obscured instructions
+183.3	377.7	264.1	11.0	32. Misuse of color
+183.3	365.7	321.7	11.0	1. Denial/Interruption of Service
+183.3	354.2	297.7	11.0	2. Spoofed/Jammed inputs
+183.3	342.7	412.2	11.0	3. Missing capabilities to defect insider threat activities
+183.3	331.1	392.3	11.0	4. Inadvertent or intentional memory modification
+183.3	319.7	366.6	11.0	5. Inadvertent or unplanned mode transition
+183.3	308.2	404.8	11.0	6. Missing software error handling or defect handling
+183.3	296.7	511.5	11.0	7. Unsolicited command (Command issued inadvertently, cybersecurity issue or
+201.3	285.2	259.9	11.0	without cause)
+183.3	273.7	526.7	11.0	8. Stack-based buffer overflows are common and leverage stack memory that only exists during
+201.3	262.1	267.7	11.0	the execution time.
+183.3	250.7	532.8	11.0	9. Heap-based attacks are harder to carry out and involve flooding the memory space allocated for
+201.3	239.2	421.6	11.0	a program beyond memory used for current runtime operations
+183.3	227.7	384.5	11.0	10. Cybersecurity vulnerability or computer virus
+219.3	215.2	355.5	11.0	o Virus infection in console PC
+183.3	202.8	383.0	11.0	11. Inadvertent access to ground system software
+183.3	190.5	440.4	11.0	12. Destruct commands incorrectly allowed in a hands-off zone
+183.3	178.5	314.5	11.0	1. Undetected software defects
+183.3	166.9	472.2	11.0	2. Unknown limitations for COTS (operational, environmental, stress)
+183.3	154.5	297.2	11.0	3. COTS extra capabilities
+183.3	142.1	494.0	11.0	4. Incomplete or inadequate software safety analysis for COTS components
+183.3	130.6	431.0	11.0	5. Compiler behavior errors or undefined compiler behavior
+183.3	118.2	489.0	11.0	6. Software defects and investigations that are unresolved before the flight
+281.7	26.6	321.7	13.3	65 of 65

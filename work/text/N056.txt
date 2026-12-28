@@ -1,0 +1,39 @@
+NASA-STD-8739.8B
+4.4.2.44 The IV&V Provider shall verify that the project tests the required software security
+risk mitigations to ensure that the security objectives for the software are satisfied.
+4.4.2.45 The IV&V Provider shall verify that code coverage is measured by analysis of the
+results of the execution of tests.
+4.4.2.46 The IV&V Provider shall verify through independent testing each of the software
+requirements that trace to a hazardous event, cause, or mitigation technique.
+4.4.2.47 The IV&V Provider shall verify the project’s acceptance tests for loaded or
+uplinked data, rules, and code that affects software and software system behavior.
+4.4.2.48 The IV&V Provider shall participate in all NASA quality audits, assessment and
+reviews associated with the project.
+4.4.2.49 The IV&V Provider shall assess the software maintenance and operational risks
+concerning software elements to support the planning of IV&V activities during the
+maintenance phase.
+Note 1: The approach to software development on some projects results in different parts of
+the software going into operation at different times in the overall project life-cycle. For
+example, a lander mission to Mars may complete the software needed for the cruise phase to
+Mars while continuing to work on the entry, descent, landing, and surface operations software.
+Some software may also have an extended lifetime such that operational updates are anytime
+during the operational use of the software.
+Note 2: In some cases, software anomalies cause changes to the software. IV&V is important
+because software changes can often have ripple effects throughout the system and cause
+emergent behaviors. The IV&V analysis provides insight into these possible effects and
+provides an overall assessment of the impact of the change.
+4.5 Principles Related to Tailoring the Standard Requirements
+The SMA TA for the project shall review and concur with any tailored Software
+Assurance and Software Safety Standard requirements.
+Software requirements tailoring is the process used to seek relief from standard
+requirements consistent with program or project objectives, acceptable risk, and constraints. To
+accommodate the wide variety of software systems and subsystems, applying these requirements
+to specific software assurance, software safety, and IV&V efforts may be tailored where justified
+and approved. NASA established the TA governance model to approve and mitigate any changes
+to applying the Software Assurance and Software Safety Standard requirements. Tailoring from
+requirements in the Software Assurance and Software Safety Standard is governed by the
+following requirements. Tailoring at the Center level is decided by the SMA TA and the NPR
+7150.2 requirements mapping matrix applicability. Tailor the software assurance, software safety,
+and IV&V requirements using the following levels:
+a. The first level of tailoring is the Software Classification Decision, see NPR 7150.2.
+56 of 65

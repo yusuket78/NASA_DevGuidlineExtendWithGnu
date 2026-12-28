@@ -1,0 +1,66 @@
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+77.4	525.7	100.7	13.3	NPR
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+77.4	511.9	110.4	13.3	7150.2
+141.4	511.9	147.4	13.3	#
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	107.4	13.3	3.11.8 
+131.2	483.9	149.2	13.3	210 
+168.4	483.9	378.0	13.3	The project manager shall identify software
+168.4	470.1	389.1	13.3	requirements for the collection, reporting, and
+168.4	456.3	368.5	13.3	storage of data relating to the detection of
+168.4	442.5	260.9	13.3	adversarial actions.
+419.5	483.9	663.4	13.3	1. Confirm that the software requirements exist for
+419.5	470.1	669.0	13.3	collecting, reporting, and storing data relating to the
+419.5	456.3	572.0	13.3	detection of adversarial actions.
+77.4	424.0	98.4	13.3	3.12 
+168.4	424.0	344.9	13.3	Software Bi-Directional Traceability
+77.4	408.5	107.4	13.3	3.12.1 
+131.2	408.5	149.2	13.3	052 
+168.4	408.5	394.9	13.3	The project manager shall perform, record, and
+168.4	394.7	395.5	13.3	maintain bi-directional traceability between the
+168.4	380.9	308.3	13.3	following software elements:
+419.5	408.5	662.2	13.3	1. Confirm that bi-directional traceability has been
+419.5	394.7	600.1	13.3	completed, recorded, and maintained.
+419.5	380.9	654.9	13.3	2. Confirm that the software traceability includes
+419.5	367.1	652.3	13.3	traceability to any hazard that includes software.
+170.8	343.0	277.0	11.0	Bi-directional Traceability
+322.1	355.0	343.8	11.0	Class
+322.2	343.5	343.6	11.0	A, B,
+321.1	332.0	344.7	11.0	and C
+353.6	355.0	375.2	11.0	Class
+360.8	343.5	368.0	11.0	D
+380.6	355.0	402.2	11.0	Class
+388.0	341.3	394.7	13.3	F
+170.8	316.6	301.0	11.0	Higher-level requirements to the
+170.8	305.1	259.9	11.0	software requirements
+329.3	316.6	395.0	11.0	X X
+170.8	290.7	286.5	11.0	Software requirements to the
+170.8	279.2	231.6	11.0	system hazards
+329.3	290.7	368.0	11.0	X X
+170.8	263.7	286.5	11.0	Software requirements to the
+170.8	252.2	284.6	11.0	software design components
+329.3	263.7	336.5	11.0	X
+170.8	234.3	311.2	11.0	Software design components to the
+170.8	222.9	226.6	11.0	software code
+329.3	234.3	336.5	11.0	X
+170.8	205.0	286.5	11.0	Software requirements to the
+170.8	193.5	264.5	11.0	software verification(s)
+329.3	205.0	395.0	11.0	X X X
+170.8	179.8	286.5	11.0	Software requirements to the
+170.8	168.3	282.1	16.5	software non-conformances 
+329.3	168.3	395.0	16.5	X X X
+77.4	151.9	405.9	13.3	4 Software Engineering (Life-Cycle) Requirements
+77.4	129.8	92.4	13.3	4.1 
+168.4	129.8	281.3	13.3	Software Requirements
+77.4	114.3	101.4	13.3	4.1.2 
+131.2	114.3	149.2	13.3	050 
+168.4	114.3	382.5	13.3	The project manager shall establish, capture,
+168.4	100.5	356.2	13.3	record, approve, and maintain software
+168.4	86.7	401.5	13.3	requirements, including requirements for COTS,
+419.5	114.3	635.7	13.3	1. Confirm that all software requirements are
+419.5	100.5	670.4	13.3	established, captured, and documented as part of the
+419.5	86.7	661.0	13.3	technical specification, including requirements for
+376.0	26.6	416.0	13.3	33 of 65

@@ -1,0 +1,39 @@
+Chapter 4: Program Behavior for All Programs ‘max-procs’
+‘-P’ in xargs.
+‘mesg’ ‘-T’ in who.
+‘message’ ‘-T’ in who.
+‘minimal’ ‘-d’ in diff.
+‘mixed-uuencode’
+‘-M’ in shar.
+‘mode’ ‘-m’ in install, mkdir, and mkfifo.
+‘modification-time’
+‘-m’ in tar.
+‘multi-volume’
+‘-M’ in tar.
+‘name-prefix’
+‘-a’ in Bison.
+‘nesting-limit’
+‘-L’ in m4.
+‘net-headers’
+‘-a’ in shar.
+‘new-file’
+‘-W’ in make.
+‘no-builtin-rules’
+‘-r’ in make.
+‘no-character-count’
+‘-w’ in shar.
+‘no-check-existing’
+‘-x’ in shar.
+‘no-common’
+‘-3’ in wdiff.
+‘no-create’
+‘-c’ in touch.
+‘no-defines’
+‘-D’ in etags.
+‘no-deleted’
+‘-1’ in wdiff.
+‘no-dereference’
+‘-d’ in cp.
+‘no-inserted’
+‘-2’ in wdiff.
+23

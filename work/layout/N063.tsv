@@ -1,0 +1,57 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+69.0	708.0	163.4	11.0	Software Cause Areas
+183.3	708.0	294.8	11.0	Potential Software Causes
+69.0	696.5	118.7	11.0	to Consider
+187.8	684.0	519.2	11.0	6. Missing, tailored, or incomplete implementation of the safety-critical software
+205.8	672.5	480.7	11.0	requirements in SSP 50038, Computer-Based Control System Safety
+205.8	660.9	263.9	11.0	Requirements,
+187.8	649.5	386.9	11.0	7. Incorrect or incomplete HW/SW Lab Testing
+187.8	638.0	400.7	11.0	8. Inadequate testing of reused or heritage software
+187.8	626.5	509.1	11.0	9. Failure to open a software problem report when an unexpected event occurs
+187.8	615.0	523.0	11.0	10. Failure to include hardware personnel in reviews of software changes, software
+205.8	602.5	409.8	11.0	implementation, peer reviews, and software testing
+187.8	590.1	525.6	11.0	11. Failure to perform a safety review on all software changes and software defects.
+187.8	577.8	510.0	11.0	12. Defects in Commercial and Modification of Off-The-Shelf (OTS) Software,
+205.8	566.3	515.2	11.0	failure to perform assessments of available bug fixes and updates available in
+205.8	554.7	509.0	11.0	Commercial-Off-The-Shelf (COTS) software (Consider: operating systems,
+205.8	543.2	500.0	11.0	runtime libraries, device drivers packaged with the OS, third-party FPGA
+205.8	531.8	241.9	11.0	libraries)
+187.8	520.3	348.6	11.0	13. Insufficient use of coding standards
+187.8	507.8	416.5	11.0	14. Missing or inadequate static analysis checks on code
+187.8	495.4	303.0	11.0	15. Incorrect version loaded
+187.8	483.9	356.2	11.0	16. Incorrect configuration values or data
+187.8	472.4	373.7	11.0	17. No checks on external input files and data
+187.8	460.9	468.7	11.0	18. Errors in configuration data changes being uploaded to spacecraft
+187.8	448.5	430.2	11.0	19. Software/avionics simulator/emulator errors and defects
+187.8	437.0	286.1	11.0	20. Unverified software
+187.8	425.5	314.1	11.0	21. Unverified COTS software
+187.8	414.0	502.0	11.0	22. High Cyclomatic Complexity levels (over 15), the complexity of software
+205.8	401.6	514.3	11.0	components (preventing thorough testing and increasing likelihood of coding
+205.8	389.2	232.6	11.0	errors)
+187.8	376.8	433.6	11.0	23. Incomplete or inadequate software requirements analysis
+187.8	365.2	341.8	11.0	24. Compound software requirements
+187.8	352.9	408.1	11.0	25. Incomplete or inadequate software hazard analysis
+187.8	341.3	405.4	11.0	26. Incomplete or inadequate software safety analysis
+187.8	329.8	404.2	11.0	27. Incomplete or inadequate software static analyses
+187.8	317.5	414.6	11.0	28. Incomplete or inadequate software test data analysis
+187.8	305.9	524.0	11.0	29. Unrecorded software defects found during informal and formal software testing
+187.8	294.4	349.0	11.0	30. Auto-Coding tool faults and defects
+187.8	282.9	325.7	11.0	31. Errors in UML design models
+187.8	271.4	528.7	11.0	32. Software errors in hardware simulators due to lack of understanding of hardware
+205.8	259.0	258.0	11.0	requirements
+187.8	246.7	414.5	11.0	33. Incomplete or inadequate software test data analysis
+187.8	235.1	370.3	11.0	34. Inadequate BIT (Built- in-Test) coverage
+187.8	222.7	534.9	11.0	35. Inadequate regression testing and unit test coverage of flight software application-
+205.8	210.3	418.9	11.0	level source code (especially safety-critical software)
+187.8	197.9	524.7	11.0	36. Failure to test all nominal and planned contingency scenarios (breakout and re-
+205.8	185.4	522.4	11.0	rendezvous, launch abort) and complete mission duration (launch to docking to
+205.8	173.1	419.2	11.0	splashdown) in the hardware in the loop environment
+223.8	160.6	525.3	11.0	o Incomplete testing of unexpected conditions, boundary conditions, and
+241.8	148.2	343.5	11.0	software/interface inputs.
+187.8	135.9	514.1	11.0	37. Use or persistence of test data, files, or config files in an operational scenario
+187.8	124.3	523.6	11.0	38. Failure to provide multiple paths or triggers from safe states to hazardous states
+187.8	112.8	509.9	11.0	39. Interface Control Documents (ICD) and Interface Requirements Documents
+205.8	101.3	257.3	11.0	(IRD) Errors
+187.8	89.8	315.8	11.0	40. System requirements errors
+187.8	78.4	442.0	11.0	41. Misunderstanding of hardware configuration and operation
+281.7	26.6	321.7	13.3	63 of 65

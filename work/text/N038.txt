@@ -1,0 +1,46 @@
+NPR
+7150.2
+Section
+4.5.2 4.5.3 4.5.4 4.5.5 SWE
+#
+065d 066 187 068 NASA-STD-8739.8B
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+3. Confirm that the project tracks closure errors and
+defects found in code specifically written to perform
+test procedures.
+The project manager shall establish and maintain:
+...
+d. Software test report(s).
+1. Confirm that the project creates and maintains the
+test reports throughout software integration and test.
+2. Confirm that the project records the test report data
+and contains the as-run test data, the test results, and
+required approvals.
+3. Confirm that the project records all issues and
+discrepancies found during each test.
+4. Confirm that the project tracks to closure errors
+and defects found during testing.
+The project manager shall test the software
+against its requirements.
+1. Confirm test coverage of the requirements through
+the execution of the test procedures.
+2. Perform test witnessing for safety-criticality
+software.
+3. Confirm that any newly identified software
+contributions to hazards, events, or conditions found
+during testing are in the system safety data package.
+The project manager shall place software items
+under configuration management prior to testing.
+1. Confirm that software items to be tested are under
+configuration management before the start of testing.
+2. Confirm the project maintains the software items
+under configuration management through the
+completion of testing.
+The project manager shall evaluate test results
+and record the evaluation.
+1. Confirm that test results are assessed and recorded.
+2. Confirm that the project documents software non-
+conformances in a tracking system.
+3. Confirm that test results are sufficient verification
+artifacts for the hazard reports.
+38 of 65

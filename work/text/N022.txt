@@ -1,0 +1,30 @@
+NASA-STD-8739.8B
+NPR
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+7150.2
+#
+Section
+3.2.1 015 To better estimate the cost of development, the
+project manager shall establish, document, and
+maintain:
+a. Two cost estimate models and associated cost
+parameters for all Class A and B software
+projects that have an estimated project cost of $2
+million or more.
+b. One software cost estimate model and
+associated cost parameter(s) for all Class A and
+Class B software projects that have an estimated
+project cost of less than $2 million.
+c. One software cost estimate model and
+associated cost parameter(s) for all Class C and
+Class D software projects.
+d. One software cost estimate model and
+associated cost parameter(s) for all Class F
+software projects.
+1. Confirm that the required number of software cost
+estimates are complete and include software
+assurance cost estimate(s) for the project, including a
+cost estimate associated with handling safety-critical
+software and safety-critical data.
+22 of 65

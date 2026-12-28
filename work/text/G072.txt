@@ -1,0 +1,46 @@
+Chapter 7: The Release Process 68
+‘uninstall’
+Delete all the installed files—the copies that the ‘install’ and ‘install-*’
+targets create.
+This rule should not modify the directories where compilation is done, only the
+directories where files are installed.
+The uninstallation commands are divided into three categories, just like the in-
+stallation commands. See Section 7.2.7 [Install Command Categories], page 71.
+‘install-strip’
+Like install, but strip the executable files while installing them. In simple
+cases, this target can use the install target in a simple way:
+install-strip:
+‘clean’ $(MAKE) INSTALL_PROGRAM=’$(INSTALL_PROGRAM) -s’ \
+install
+But if the package installs scripts as well as real executables, the install-strip
+target can’t just refer to the install target; it has to strip the executables but
+not the scripts.
+install-stripshould not strip the executables in the build directory which are
+being copied for installation. It should only strip the copies that are installed.
+Normally we do not recommend stripping an executable unless you are sure the
+program has no bugs. However, it can be reasonable to install a stripped exe-
+cutable for actual execution while saving the unstripped executable elsewhere
+in case there is a bug.
+Delete all files in the current directory that are normally created by building
+the program. Also delete files in other directories if they are created by this
+makefile. However, don’t delete the files that record the configuration. Also
+preserve files that could be made by building, but normally aren’t because the
+distribution comes with them. There is no need to delete parent directories
+that were created with ‘mkdir -p’, since they could have existed anyway.
+Delete .pdf files here if they are not part of the distribution.
+‘distclean’
+Delete all files in the current directory (or created by this makefile) that are
+created by configuring or building the program. If you have unpacked the source
+and built the program without creating any other files, ‘make distclean’ should
+leave only the files that were in the distribution. However, there is no need to
+delete parent directories that were created with ‘mkdir -p’, since they could
+have existed anyway.
+‘mostlyclean’
+Like ‘clean’, but may refrain from deleting a few files that people normally
+don’t want to recompile. For example, the ‘mostlyclean’ target for GCC does
+not delete libgcc.a, because recompiling it is rarely necessary and takes a lot
+of time.
+‘maintainer-clean’
+Delete almost everything that can be reconstructed with this Makefile. This
+typically includes everything deleted by distclean, plus more: C source files
+produced by Bison, tags tables, Info files, and so on.

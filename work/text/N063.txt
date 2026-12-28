@@ -1,0 +1,57 @@
+NASA-STD-8739.8B
+Software Cause Areas
+Potential Software Causes
+to Consider
+6. Missing, tailored, or incomplete implementation of the safety-critical software
+requirements in SSP 50038, Computer-Based Control System Safety
+Requirements,
+7. Incorrect or incomplete HW/SW Lab Testing
+8. Inadequate testing of reused or heritage software
+9. Failure to open a software problem report when an unexpected event occurs
+10. Failure to include hardware personnel in reviews of software changes, software
+implementation, peer reviews, and software testing
+11. Failure to perform a safety review on all software changes and software defects.
+12. Defects in Commercial and Modification of Off-The-Shelf (OTS) Software,
+failure to perform assessments of available bug fixes and updates available in
+Commercial-Off-The-Shelf (COTS) software (Consider: operating systems,
+runtime libraries, device drivers packaged with the OS, third-party FPGA
+libraries)
+13. Insufficient use of coding standards
+14. Missing or inadequate static analysis checks on code
+15. Incorrect version loaded
+16. Incorrect configuration values or data
+17. No checks on external input files and data
+18. Errors in configuration data changes being uploaded to spacecraft
+19. Software/avionics simulator/emulator errors and defects
+20. Unverified software
+21. Unverified COTS software
+22. High Cyclomatic Complexity levels (over 15), the complexity of software
+components (preventing thorough testing and increasing likelihood of coding
+errors)
+23. Incomplete or inadequate software requirements analysis
+24. Compound software requirements
+25. Incomplete or inadequate software hazard analysis
+26. Incomplete or inadequate software safety analysis
+27. Incomplete or inadequate software static analyses
+28. Incomplete or inadequate software test data analysis
+29. Unrecorded software defects found during informal and formal software testing
+30. Auto-Coding tool faults and defects
+31. Errors in UML design models
+32. Software errors in hardware simulators due to lack of understanding of hardware
+requirements
+33. Incomplete or inadequate software test data analysis
+34. Inadequate BIT (Built- in-Test) coverage
+35. Inadequate regression testing and unit test coverage of flight software application-
+level source code (especially safety-critical software)
+36. Failure to test all nominal and planned contingency scenarios (breakout and re-
+rendezvous, launch abort) and complete mission duration (launch to docking to
+splashdown) in the hardware in the loop environment
+o Incomplete testing of unexpected conditions, boundary conditions, and
+software/interface inputs.
+37. Use or persistence of test data, files, or config files in an operational scenario
+38. Failure to provide multiple paths or triggers from safe states to hazardous states
+39. Interface Control Documents (ICD) and Interface Requirements Documents
+(IRD) Errors
+40. System requirements errors
+41. Misunderstanding of hardware configuration and operation
+63 of 65

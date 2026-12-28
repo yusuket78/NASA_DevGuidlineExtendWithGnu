@@ -1,0 +1,64 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	3.3.1 
+77.4	327.6	101.4	13.3	3.3.2 
+77.4	230.5	101.4	13.3	3.3.3 
+77.4	174.8	92.4	13.3	3.4 
+77.4	159.3	101.4	13.3	3.4.1 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	016 
+168.4	483.9	364.0	13.3	The project manager shall document and
+168.4	470.1	388.2	13.3	maintain a software schedule that satisfies the
+168.4	456.3	271.4	13.3	following conditions:
+168.4	442.5	400.2	13.3	a. Coordinates with the overall project schedule.
+168.4	428.7	399.3	13.3	b. Documents the interactions of milestones and
+168.4	414.8	367.0	13.3	deliverables between software, hardware,
+168.4	401.0	349.6	13.3	operations, and the rest of the system.
+168.4	387.2	401.8	13.3	c. Reflects the critical dependencies for software
+168.4	373.4	279.6	13.3	development activities.
+168.4	359.6	399.9	13.3	d. Identifies and accounts for dependencies with
+168.4	345.8	397.2	13.3	other projects and cross-program dependencies.
+419.5	483.9	651.3	13.3	1. Assess that the software schedule satisfies the
+419.5	470.1	563.4	13.3	conditions in the requirement.
+419.5	456.3	670.7	13.3	2. Develop a software assurance schedule, including
+419.5	442.5	662.5	13.3	software assurance products, audits, reporting, and
+419.5	428.7	459.7	13.3	reviews.
+131.2	327.6	149.2	13.3	018 
+168.4	327.6	404.2	13.3	The project manager shall regularly hold reviews
+168.4	313.8	350.4	13.3	of software schedule activities, status,
+168.4	300.0	388.9	13.3	performance metrics, and assessment/analysis
+168.4	286.2	388.1	13.3	results with the project stakeholders and track
+168.4	272.4	263.4	13.3	issues to resolution.
+419.5	327.6	677.4	13.3	1. Confirm the generation and distribution of periodic
+419.5	313.8	668.1	13.3	reports on software schedule activities, metrics, and
+419.5	300.0	661.7	13.3	status, including reports of software assurance and
+419.5	286.2	648.3	13.3	software safety schedule activities, metrics, and
+419.5	272.4	449.8	13.3	status.
+419.5	258.7	668.7	13.3	2. Confirm closure of any project software schedule
+419.5	244.9	451.1	13.3	issues.
+131.2	230.5	149.2	13.3	046 
+168.4	230.5	392.2	13.3	The project manager shall require the software
+168.4	216.7	394.8	13.3	developer(s) to provide a software schedule for
+168.4	202.9	382.7	13.3	the project's review, and schedule updates as
+168.4	189.1	217.2	13.3	requested.
+419.5	230.5	648.6	13.3	1. Confirm the project's schedules including the
+419.5	216.7	671.5	13.3	software assurance’s/software safety’s schedules are
+419.5	202.9	460.4	13.3	updated.
+168.4	174.8	255.9	13.3	Software Training
+131.2	159.3	149.2	13.3	017 
+168.4	159.3	404.5	13.3	The project manager shall plan, track, and ensure
+168.4	145.5	379.9	13.3	project specific software training for project
+168.4	131.7	217.9	13.3	personnel.
+419.5	159.3	675.8	13.3	1. Confirm that any project-specific software training
+419.5	145.5	672.9	13.3	has been planned, tracked, and completed for project
+419.5	131.7	675.9	13.3	personnel, including software assurance and software
+419.5	117.9	500.7	13.3	safety personnel.
+419.5	104.1	651.6	13.3	2. Confirm that software assurance and software
+419.5	90.3	666.0	13.3	safety personnel have completed the basic software
+419.5	76.5	619.0	13.3	assurance and/or software safety training.
+376.0	26.6	416.0	13.3	24 of 65

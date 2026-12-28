@@ -1,0 +1,38 @@
+Chapter 4: Program Behavior for All Programs 19
+‘exit-0’ ‘-e’ in unshar.
+‘expand-tabs’
+‘-t’ in diff.
+‘expression’
+‘-e’ in sed.
+‘extern-only’
+‘-g’ in nm.
+‘extract’ ‘-i’ in cpio; ‘-x’ in tar.
+‘faces’ ‘-f’ in finger.
+‘fast’ ‘-f’ in su.
+‘fatal-warnings’
+‘-E’ in m4.
+‘file’ ‘-f’ in gawk, info, make, mt, sed, and tar.
+‘field-separator’
+‘-F’ in gawk.
+‘file-prefix’
+‘-b’ in Bison.
+‘file-type’
+‘-F’ in ls.
+‘files-from’
+‘-T’ in tar.
+‘fill-column’
+Used in makeinfo.
+‘flag-truncation’
+‘-F’ in ptx.
+‘fixed-output-files’
+‘-y’ in Bison.
+‘follow’ ‘-f’ in tail.
+‘footnote-style’
+Used in makeinfo.
+‘force’ ‘-f’ in cp, ln, mv, and rm.
+‘force-prefix’
+‘-F’ in shar.
+‘foreground’
+‘format’ For server programs, run in the foreground; in other words, don’t do anything
+special to run the server in the background.
+Used in ls, time, and ptx.

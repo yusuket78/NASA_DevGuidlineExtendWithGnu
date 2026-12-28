@@ -1,0 +1,44 @@
+Chapter 5: Making The Best Use of C 36
+#ifdef foo
+...
+#endif /* foo */
+but, by contrast, write the comments this way for a ‘#ifndef’:
+#ifndef foo
+...
+#else /* foo */
+...
+#endif /* foo */
+#ifndef foo
+...
+#endif /* not foo */
+5.3 Clean Use of C Constructs
+Please explicitly declare the types of all objects. For example, you should explicitly declare
+all arguments to functions, and you should declare functions to return int rather than
+omitting the int.
+Some programmers like to use the GCC ‘-Wall’ option, and change the code whenever
+it issues a warning. If you want to do this, then do. Other programmers prefer not to use
+‘-Wall’, because it gives warnings for valid and legitimate code which they do not want to
+change. If you want to do this, then do. The compiler should be your servant, not your
+master.
+Don’t make the program ugly just to placate static analysis tools such as lint, clang,
+and GCC with extra warnings options such as -Wconversion and -Wundef. These tools can
+help find bugs and unclear code, but they can also generate so many false alarms that it
+hurts readability to silence them with unnecessary casts, wrappers, and other complications.
+For example, please don’t insert casts to void or calls to do-nothing functions merely to
+pacify a lint checker.
+Declarations of external functions and functions to appear later in the source file should
+all go in one place near the beginning of the file (somewhere before the first function
+definition in the file), or else should go in a header file. Don’t put extern declarations
+inside functions.
+It used to be common practice to use the same local variables (with names like tem) over
+and over for different values within one function. Instead of doing this, it is better to declare
+a separate local variable for each distinct purpose, and give it a name which is meaningful.
+This not only makes programs easier to understand, it also facilitates optimization by good
+compilers. You can also move the declaration of each local variable into the smallest scope
+that includes all its uses. This makes the program even cleaner.
+Don’t use local variables or parameters that shadow global identifiers. GCC’s ‘-Wshadow’
+option can detect this problem.
+Don’t declare multiple variables in one declaration that spans lines. Start a new decla-
+ration on each line, instead. For example, instead of this:
+int foo,
+bar;

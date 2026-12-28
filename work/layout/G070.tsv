@@ -1,0 +1,49 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	66
+118.8	682.1	255.3	7.5	datarootdir = $(prefix)/share
+118.8	671.7	231.8	7.5	datadir = $(datarootdir)
+118.8	661.2	227.1	7.5	exec_prefix = $(prefix)
+118.8	650.8	363.6	7.5	# Where to put the executable for the command ’gcc’.
+118.8	640.3	245.9	7.5	bindir = $(exec_prefix)/bin
+118.8	629.8	363.6	7.5	# Where to put the directories used by the compiler.
+118.8	619.4	283.6	7.5	libexecdir = $(exec_prefix)/libexec
+118.8	608.9	260.0	7.5	# Where to put the Info files.
+118.8	598.5	255.3	7.5	infodir = $(datarootdir)/info
+104.9	582.2	522.0	9.7	If your program installs a large number of files into one of the standard user-specified
+90.0	569.1	522.0	9.7	directories, it might be useful to group them into a subdirectory particular to that program.
+90.0	555.6	470.8	10.0	If you do this, you should write the install rule to create these subdirectories.
+104.9	539.8	522.0	9.7	Do not expect the user to include the subdirectory name in the value of any of the
+90.0	526.6	522.0	9.7	variables listed above. The idea of having a uniform set of variable names for installation
+90.0	513.5	522.0	9.7	directories is to enable the user to specify the exact same values for several different GNU
+90.0	500.3	522.0	9.7	packages. In order for this to be useful, all the packages must be designed so that they will
+90.0	487.2	265.5	9.7	work sensibly when the user does so.
+104.9	471.1	522.0	9.7	At times, not all of these variables may be implemented in the current release of Autoconf
+90.0	457.9	522.0	9.7	and/or Automake; but as of Autoconf 2.60, we believe all of them are. When any are
+90.0	444.8	522.0	9.7	missing, the descriptions here serve as specifications for what Autoconf will implement. As
+90.0	431.6	522.0	9.7	a programmer, you can either use a development version of Autoconf or avoid using these
+90.0	418.5	380.2	9.7	variables until a stable release is made which supports them.
+90.0	394.2	302.5	11.6	7.2.6 Standard Targets for Users
+90.0	377.0	431.4	9.7	All GNU programs should have the following targets in their Makefiles:
+90.0	357.6	113.2	10.0	‘all’ 
+147.6	357.6	522.0	10.0	Compile the entire program. This should be the default target. This target need
+147.6	344.7	522.0	9.7	not rebuild any documentation files; Info files should normally be included in
+147.6	331.6	522.0	9.7	the distribution, and PDF (and other documentation format) files should be
+147.6	318.4	322.2	9.7	made only when explicitly asked for.
+147.6	302.0	522.0	10.0	By default, the Make rules should compile and link with ‘-g’, so that executable
+147.6	289.2	522.0	9.7	programs have debugging symbols. Otherwise, you are essentially helpless in
+147.6	276.0	522.0	9.7	the face of a crash, and it is often far from easy to reproduce with a fresh build.
+90.0	256.6	136.2	10.0	‘install’ 
+147.6	256.6	522.0	10.0	Compile the program and copy the executables, libraries, and so on to the file
+147.6	243.8	522.0	9.7	names where they should reside for actual use. If there is a simple test to verify
+147.6	230.6	477.8	9.7	that a program is properly installed, this target should run that test.
+147.6	214.5	522.0	9.7	Do not strip executables when installing them. This helps eventual debugging
+147.6	201.4	522.0	9.7	that may be needed later, and nowadays disk space is cheap and dynamic loaders
+147.6	188.2	522.0	9.7	typically ensure debug sections are not loaded during normal execution. Users
+147.6	174.8	518.0	10.0	that need stripped binaries may invoke the install-strip target to do that.
+147.6	158.7	522.0	10.0	If possible, write the install target rule so that it does not modify anything in
+147.6	145.5	522.0	10.0	the directory where the program was built, provided ‘make all’ has just been
+147.6	132.7	522.0	9.7	done. This is convenient for building the program under one user name and
+147.6	119.5	276.2	9.7	installing it under another.
+147.6	103.4	522.0	9.7	The commands should create all the directories in which files are to be installed,
+147.6	90.2	522.0	9.7	if they don’t already exist. This includes the directories specified as the values
+147.6	76.8	522.0	10.0	of the variables prefix and exec_prefix, as well as all subdirectories that are

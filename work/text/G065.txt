@@ -1,0 +1,45 @@
+Chapter 7: The Release Process 61
+The DESTDIR variable is specified by the user on the make command line as an absolute
+file name. For example:
+make DESTDIR=/tmp/stage install
+DESTDIR should be supported only in the install* and uninstall* targets, as those are
+the only targets where it is useful.
+If your installation step would normally install /usr/local/bin/foo and /usr/
+local/lib/libfoo.a, then an installation invoked as in the example above would install
+/tmp/stage/usr/local/bin/foo and /tmp/stage/usr/local/lib/libfoo.a instead.
+Prepending the variable DESTDIR to each target in this way provides for staged installs,
+where the installed files are not placed directly into their expected location but are instead
+copied into a temporary location (DESTDIR). However, installed files maintain their relative
+directory structure and any embedded file names will not be modified.
+You should not set the value of DESTDIR in your Makefile at all; then the files are
+installed into their expected locations by default. Also, specifying DESTDIR should not
+change the operation of the software in any way, so its value should not be included in any
+file contents.
+DESTDIR support is commonly used in package creation. It is also helpful to users who
+want to understand what a given package will install where, and to allow users who don’t
+normally have permissions to install into protected areas to build and install before gaining
+those permissions. Finally, it can be useful with tools such as stow, where code is installed
+in one place but made to appear to be installed somewhere else using symbolic links or
+special mount operations. So, we strongly recommend GNU packages support DESTDIR,
+though it is not an absolute requirement.
+7.2.5 Variables for Installation Directories
+Installation directories should always be named by variables, so it is easy to install in a
+nonstandard place. The standard names for these variables and the values they should
+have in GNU packages are described below. They are based on a standard file system
+layout; variants of it are used in GNU/Linux and other modern operating systems.
+Installers are expected to override these values when calling make (e.g., make
+prefix=/usr install) or configure (e.g., configure --prefix=/usr). GNU packages
+should not try to guess which value should be appropriate for these variables on the
+system they are being installed onto: use the default settings specified here so that all
+GNU packages behave identically, allowing the installer to achieve any desired layout.
+All installation directories, and their parent directories, should be created (if necessary)
+before they are installed into.
+These first two variables set the root for the installation. All the other installation
+directories should be subdirectories of one of these two, and nothing should be directly
+installed into these two directories.
+prefix A prefix used in constructing the default values of the variables listed below.
+The default value of prefix should be /usr/local. When building the com-
+plete GNU system, the prefix will be empty and /usr will be a symbolic link
+to /. (If you are using Autoconf, write it as ‘@prefix@’.)
+Running ‘make install’ with a different value of prefix from the one used to
+build the program should not recompile the program.

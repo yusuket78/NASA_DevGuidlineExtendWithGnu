@@ -1,0 +1,41 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	26
+90.0	681.7	210.6	10.0	‘preserve-environment’
+147.6	668.6	196.0	10.0	‘-p’ in su.
+90.0	649.8	245.0	10.0	‘preserve-modification-time’
+147.6	636.6	207.4	10.0	‘-m’ in cpio.
+90.0	617.8	176.2	10.0	‘preserve-order’
+147.6	604.7	201.7	10.0	‘-s’ in tar.
+90.0	585.9	210.6	10.0	‘preserve-permissions’
+147.6	572.8	201.7	10.0	‘-p’ in tar.
+90.0	554.0	207.4	10.0	‘print’ ‘-l’ in diff.
+90.0	535.2	159.1	10.0	‘print-chars’
+147.6	522.0	201.7	10.0	‘-L’ in cmp.
+90.0	503.2	182.0	10.0	‘print-data-base’
+147.6	490.1	207.4	10.0	‘-p’ in make.
+90.0	471.3	182.0	10.0	‘print-directory’
+147.6	458.2	207.4	10.0	‘-w’ in make.
+90.0	439.4	182.0	10.0	‘print-file-name’
+147.6	426.2	196.0	10.0	‘-o’ in nm.
+90.0	407.4	170.5	10.0	‘print-symdefs’
+147.6	394.3	196.0	10.0	‘-s’ in nm.
+90.0	375.5	213.1	10.0	‘printer’ ‘-p’ in wdiff.
+90.0	356.7	196.0	10.0	‘prompt’ ‘-p’ in ed.
+90.0	337.9	264.8	10.0	‘proxy’ Specify an HTTP proxy.
+90.0	319.1	153.3	10.0	‘query-user’
+147.6	306.0	207.4	10.0	‘-X’ in shar.
+90.0	287.2	141.9	10.0	‘question’
+147.6	274.0	207.4	10.0	‘-q’ in make.
+90.0	255.3	124.7	10.0	‘quiet’ 
+147.6	255.3	522.0	10.0	Used in many programs to inhibit the usual output. Every program accepting
+147.6	242.1	389.1	10.0	‘--quiet’ should accept ‘--silent’ as a synonym.
+90.0	223.3	164.8	10.0	‘quiet-unshar’
+147.6	210.2	204.4	10.0	‘-Q’ in shar
+90.0	191.4	153.3	10.0	‘quote-name’
+147.6	178.2	196.0	10.0	‘-Q’ in ls.
+90.0	159.4	207.4	10.0	‘rcs’ ‘-n’ in diff.
+90.0	140.7	159.1	10.0	‘re-interval’
+147.6	127.5	213.3	10.0	Used in gawk.
+90.0	108.7	187.7	10.0	‘read-full-blocks’
+147.6	95.6	201.7	10.0	‘-B’ in tar.
+90.0	76.8	215.0	10.0	‘readnow’ Used in GDB.

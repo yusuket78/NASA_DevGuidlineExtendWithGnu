@@ -1,0 +1,40 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 52
+90.0	682.0	168.9	9.7	rather than this:
+118.8	665.7	376.5	9.1	2002-07-14 Usual Maintainer <usual@gnu.org>
+164.6	639.4	439.5	9.1	* sewing.c: Make it sew. Patch by jdoe@gnu.org.
+104.9	623.6	522.0	9.7	When committing someone else’s changes into a VCS, use the VCS features to specify
+90.0	610.2	427.5	10.0	the author. For example, with Git, use git commit --author=author.
+104.9	594.4	522.0	9.7	As for the date, that should be the date you applied the change. (With a VCS, use the
+90.0	581.0	417.2	10.0	appropriate command-line switches, e.g., git commit --date=date.)
+104.9	565.0	522.0	10.0	Modern VCS have commands to apply changes sent via email (e.g., Git has git am);
+90.0	552.1	522.0	9.7	in that case the author of the changeset and the date it was made will be automatically
+90.0	539.0	522.0	9.7	gleaned from the email message and recorded in the repository. If the patches are prepared
+90.0	525.5	522.0	10.0	with suitable VCS commands, such as git format-patch, the email message body will also
+90.0	512.7	522.0	9.7	have the original author of the changeset, so resending or forwarding the message will not
+90.0	499.5	522.0	9.7	interfere with attributing the changes to their author. Thus, we recommend that you request
+90.0	486.0	504.0	10.0	your contributors to use commands such as git format-patch to prepare the patches.
+90.0	462.2	230.1	11.6	6.8.3 Simple Changes
+90.0	445.0	442.9	9.7	Certain simple kinds of changes don’t need much detail in the change log.
+104.9	429.0	502.1	9.7	If the description of the change is short enough, it can serve as its own header line:
+118.8	412.6	353.6	9.1	2019-08-29 Eli Zaretskii <eliz@gnu.org>
+118.8	386.3	514.0	9.1	* lisp/simple.el (kill-do-not-save-duplicates): Doc fix. (Bug#36827)
+104.9	370.6	522.0	9.7	When you change the calling sequence of a function in a simple fashion, and you change
+90.0	357.4	522.0	9.7	all the callers of the function to use the new calling sequence, there is no need to make
+90.0	344.3	522.0	9.7	individual entries for all the callers that you changed. Just write in the entry for the
+90.0	331.1	348.3	9.7	function being called, “All callers changed”—like this:
+118.8	314.8	399.4	9.1	* keyboard.c (Fcommand_execute): New arg SPECIAL.
+118.8	301.6	233.3	9.1	All callers changed.
+104.9	285.9	522.0	9.7	When you change just comments or doc strings, it is enough to write an entry for the
+90.0	272.8	496.9	9.7	file, without mentioning the functions. Just “Doc fixes” is enough for the change log.
+104.9	256.7	522.0	9.7	When you make changes in many files that follow mechanically from one underlying
+90.0	243.6	522.0	9.7	change, it is enough to describe the underlying change. Here’s an example of a change that
+90.0	230.4	274.5	9.7	affects all of the files in the repository:
+118.8	214.1	376.5	9.1	2019-01-07 Paul Eggert <eggert@cs.ucla.edu>
+118.8	187.8	284.9	9.1	Update copyright year to 2019
+118.8	161.5	422.3	9.1	Run ’TZ=UTC0 admin/update-copyright $(git ls-files)’.
+104.9	145.7	522.0	9.7	Test suite files are part of the software, so we recommend treating them as code for
+90.0	132.6	188.3	9.7	change-log purposes.
+104.9	116.5	522.0	9.7	There’s no technical need to make change log entries for non-software files (manuals,
+90.0	103.4	522.0	9.7	help files, media files, etc.). This is because they are not susceptible to bugs that are hard
+90.0	90.2	522.0	9.7	to understand. To correct an error, you need not know the history of the erroneous passage;
+90.0	77.1	394.8	9.7	it is enough to compare what the file says with the actual facts.

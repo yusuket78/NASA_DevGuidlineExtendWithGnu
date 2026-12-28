@@ -1,0 +1,69 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	5.3.3 
+77.4	345.4	101.4	13.3	5.3.4 
+77.4	303.4	92.4	13.3	5.4 
+77.4	287.9	101.4	13.3	5.4.2 
+77.4	177.0	101.4	13.3	5.4.3 
+77.4	121.3	101.4	13.3	5.4.4 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	088 
+168.4	483.9	379.2	13.3	The project manager shall, for each planned
+168.4	470.1	381.9	13.3	software peer review or software inspection:
+168.4	456.3	388.9	13.3	a. Use a checklist or formal reading technique
+168.4	442.5	396.5	13.3	(e.g., perspective based reading) to evaluate the
+168.4	428.7	240.2	13.3	work products.
+168.4	414.8	380.2	13.3	b. Use established readiness and completion
+168.4	401.0	205.2	13.3	criteria.
+168.4	387.2	388.8	13.3	c. Track actions identified in the reviews until
+168.4	373.4	253.2	13.3	they are resolved.
+168.4	359.6	340.9	13.3	d. Identify the required participants.
+419.5	483.9	658.1	13.3	1. Confirm that the project meets the NPR 7150.2
+419.5	470.1	652.8	13.3	criteria in "a" through "d" for each software peer
+419.5	456.3	455.0	13.3	review.
+419.5	442.5	644.1	13.3	2. Confirm that the project resolves the actions
+419.5	428.7	620.5	13.3	identified from the software peer reviews.
+419.5	414.8	637.3	13.3	3. Perform audits on the peer-review process.
+131.2	345.4	149.2	13.3	089 
+168.4	345.4	379.2	13.3	The project manager shall, for each planned
+168.4	331.6	381.5	13.3	software peer review or software inspection,
+168.4	317.8	323.2	13.3	record necessary measurements.
+419.5	345.4	671.0	13.3	1. Confirm that the project records the software peer
+419.5	331.6	675.3	13.3	reviews or software inspection results measurements.
+168.4	303.4	284.6	13.3	Software Measurements
+131.2	287.9	149.2	13.3	090 
+168.4	287.9	377.9	13.3	The project manager shall establish, record,
+168.4	274.1	345.5	13.3	maintain, report, and utilize software
+168.4	260.3	370.9	13.3	management and technical measurements.
+419.5	287.9	670.0	13.3	1. Confirm that a measurement program establishes,
+419.5	274.1	638.0	13.3	records, maintains, reports, and uses software
+419.5	260.3	653.6	13.3	assurance, management, and technical measures.
+419.5	246.5	671.4	13.3	2. Perform trending and analyses on metrics (quality
+419.5	232.7	587.3	13.3	metrics, defect metrics) and report.
+419.5	218.9	642.3	13.3	3. Collect any identified Center/organizational
+419.5	205.1	674.7	13.3	metrics and submit them to the Center/organizational
+419.5	191.3	471.1	13.3	repository.
+131.2	177.0	149.2	13.3	093 
+168.4	177.0	377.3	13.3	The project manager shall analyze software
+168.4	163.2	392.1	13.3	measurement data collected using documented
+168.4	149.3	376.1	13.3	project-specified and Center/organizational
+168.4	135.5	265.5	13.3	analysis procedures.
+419.5	177.0	648.0	13.3	1. Confirm software measurement data analysis
+419.5	163.2	638.9	13.3	conforms to documented analysis procedures.
+419.5	149.3	655.2	13.3	2. Analyze software assurance measurement data
+419.5	135.5	465.7	13.3	collected.
+131.2	121.3	149.2	13.3	094 
+168.4	121.3	396.6	13.3	The project manager shall provide access to the
+168.4	107.5	369.5	13.3	software measurement data, measurement
+168.4	93.7	384.9	13.3	analyses, and software development status as
+168.4	79.9	401.5	13.3	requested to the sponsoring Mission Directorate,
+419.5	121.3	655.2	13.3	1. Confirm access to software measurement data,
+419.5	107.5	653.3	13.3	analysis, and status as requested to the following
+419.5	93.7	457.5	13.3	entities:
+419.5	79.9	579.7	13.3	- Sponsoring Mission Directorate
+376.0	26.6	416.0	13.3	45 of 65

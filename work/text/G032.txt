@@ -1,0 +1,40 @@
+Chapter 4: Program Behavior for All Programs 28
+‘sequence’
+Used by recode to choose files or pipes for sequencing passes.
+‘shell’ ‘-s’ in su.
+‘show-all’
+‘show-c-function’
+‘-A’ in cat.
+‘-p’ in diff.
+‘show-ends’
+‘-E’ in cat.
+‘show-function-line’
+‘-F’ in diff.
+‘show-tabs’
+‘-T’ in cat.
+‘silent’ Used in many programs to inhibit the usual output. Every program accepting
+‘--silent’ should accept ‘--quiet’ as a synonym.
+‘size’ ‘-s’ in ls.
+‘socket’ Specify a file descriptor for a network server to use for its socket, instead of
+opening and binding a new socket. This provides a way to run, in a non-
+privileged process, a server that normally needs a reserved port number.
+‘sort’ Used in ls.
+‘source’ ‘-W source’ in gawk.
+‘sparse’ ‘-S’ in tar.
+‘speed-large-files’
+‘-H’ in diff.
+‘split-at’
+‘-E’ in unshar.
+‘split-size-limit’
+‘-L’ in shar.
+‘squeeze-blank’
+‘-s’ in cat.
+‘start-delete’
+‘-w’ in wdiff.
+‘start-insert’
+‘-y’ in wdiff.
+‘starting-file’
+with.
+Used in tar and diff to specify which file within a directory to start processing
+‘statistics’
+‘-s’ in wdiff.

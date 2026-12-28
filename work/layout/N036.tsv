@@ -1,0 +1,61 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	4.4.3 
+77.4	442.0	101.4	13.3	4.4.4 
+77.4	289.7	101.4	13.3	4.4.5 
+77.4	206.3	101.4	13.3	4.4.6 
+77.4	164.4	101.4	13.3	4.4.7 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	061 
+168.4	483.9	383.0	13.3	The project manager shall select, define, and
+168.4	470.1	390.6	13.3	adhere to software coding methods, standards,
+168.4	456.3	225.6	13.3	and criteria.
+419.5	483.9	655.6	13.3	1. Analyze that the software code conforms to all
+419.5	470.1	635.7	13.3	required software coding methods, rules, and
+419.5	456.3	469.7	13.3	principles.
+131.2	442.0	149.2	13.3	135 
+168.4	442.0	382.3	13.3	The project manager shall use static analysis
+168.4	428.2	403.9	13.3	tools to analyze the code during the development
+168.4	414.4	375.3	13.3	and testing phases to, at a minimum, detect
+168.4	400.6	388.7	13.3	defects, software security, code coverage, and
+168.4	386.8	269.6	13.3	software complexity.
+419.5	442.0	661.0	13.3	1. Confirm the static analysis tool(s) are used with
+419.5	428.2	662.3	13.3	checkers to identify security and coding errors and
+419.5	414.4	456.3	13.3	defects.
+419.5	400.6	666.3	13.3	2. Assess that the project addresses the results from
+419.5	386.8	667.4	13.3	the static analysis tools used by software assurance,
+419.5	373.0	627.9	13.3	software safety, engineering, or the project.
+419.5	359.2	667.0	13.3	3. Confirm that the software code has been scanned
+419.5	345.4	623.0	13.3	for security defects and confirm the result.
+419.5	331.6	659.4	13.3	4. Confirm the code coverage data, per SWE-219.
+419.5	317.8	667.7	13.3	5. Confirm the software complexity data, per SWE-
+419.5	304.0	440.5	13.3	220.
+131.2	289.7	149.2	13.3	062 
+168.4	289.7	396.6	13.3	The project manager shall unit test the software
+168.4	275.9	193.9	13.3	code.
+419.5	289.7	670.8	13.3	1. Confirm that the project successfully executes the
+419.5	275.9	665.8	13.3	required unit tests, particularly those testing safety-
+419.5	262.1	503.3	13.3	critical functions.
+419.5	248.3	658.7	13.3	2. Confirm that the project addresses or otherwise
+419.5	234.5	664.5	13.3	tracks to closure errors, defects, or problem reports
+419.5	220.7	530.8	13.3	found during unit tests.
+131.2	206.3	149.2	13.3	186 
+168.4	206.3	406.2	13.3	The project manager shall assure that the unit test
+168.4	192.5	272.5	13.3	results are repeatable.
+419.5	206.3	673.1	13.3	1. Confirm that the project maintains the procedures,
+419.5	192.5	655.2	13.3	scripts, results, and data needed to repeat the unit
+419.5	178.7	668.7	13.3	testing (e.g., as-run scripts, test procedures, results).
+131.2	164.4	149.2	13.3	063 
+168.4	164.4	385.6	13.3	The project manager shall provide a software
+168.4	150.5	385.4	13.3	version description for each software release.
+419.5	164.4	672.4	13.3	1. Confirm that the project creates a correct software
+419.5	150.5	636.5	13.3	version description for each software release.
+419.5	136.7	636.2	13.3	2. For each software release, confirm that the
+419.5	122.9	662.4	13.3	software has been scanned for security defects and
+419.5	109.1	670.4	13.3	coding standard compliance and confirm the results.
+376.0	26.6	416.0	13.3	36 of 65

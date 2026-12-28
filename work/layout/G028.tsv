@@ -1,0 +1,40 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	24
+90.0	681.7	170.5	10.0	‘no-keep-going’
+147.6	668.6	207.4	10.0	‘-S’ in make.
+90.0	649.4	141.9	10.0	‘no-lines’
+147.6	636.3	211.1	10.0	‘-l’ in Bison.
+90.0	617.2	147.6	10.0	‘no-piping’
+147.6	604.0	207.4	10.0	‘-P’ in shar.
+90.0	584.9	213.1	10.0	‘no-prof’ ‘-e’ in gprof.
+90.0	565.7	141.9	10.0	‘no-regex’
+147.6	552.6	213.1	10.0	‘-R’ in etags.
+90.0	533.5	196.0	10.0	‘no-sort’ ‘-p’ in nm.
+90.0	514.3	147.6	10.0	‘no-splash’
+147.6	501.5	317.8	9.7	Don’t print a startup splash screen.
+90.0	482.1	141.9	10.0	‘no-split’
+147.6	468.9	236.2	10.0	Used in makeinfo.
+90.0	449.8	147.6	10.0	‘no-static’
+147.6	436.6	213.1	10.0	‘-a’ in gprof.
+90.0	417.5	213.1	10.0	‘no-time’ ‘-E’ in gprof.
+90.0	398.4	164.8	10.0	‘no-timestamp’
+147.6	385.2	207.4	10.0	‘-m’ in shar.
+90.0	366.1	159.1	10.0	‘no-validate’
+147.6	352.9	236.2	10.0	Used in makeinfo.
+90.0	333.8	253.4	10.0	‘no-wait’ Used in emacsclient.
+90.0	314.7	136.2	10.0	‘no-warn’ 
+147.6	314.7	366.5	10.0	Used in various programs to inhibit warnings.
+90.0	295.6	207.4	10.0	‘node’ ‘-n’ in info.
+90.0	276.4	141.9	10.0	‘nodename’
+147.6	263.3	213.1	10.0	‘-n’ in uname.
+90.0	244.2	159.1	10.0	‘nonmatching’
+147.6	231.0	207.4	10.0	‘-f’ in cpio.
+90.0	211.9	224.6	10.0	‘nstuff’ ‘-n’ in objdump.
+90.0	192.7	213.1	10.0	‘null’ ‘-0’ in xargs.
+90.0	173.6	201.7	10.0	‘number’ ‘-n’ in cat.
+90.0	154.5	182.0	10.0	‘number-nonblank’
+147.6	141.3	201.7	10.0	‘-b’ in cat.
+90.0	122.2	164.8	10.0	‘numeric-sort’
+147.6	109.1	196.0	10.0	‘-n’ in nm.
+90.0	89.9	182.0	10.0	‘numeric-uid-gid’
+147.6	76.8	243.7	10.0	‘-n’ in cpio and ls.

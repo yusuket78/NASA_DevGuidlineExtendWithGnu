@@ -1,0 +1,51 @@
+NPR
+7150.2
+Section
+3.1.12 3.1.13 3.1.14 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+121 Where approved, the project manager shall
+document and reflect the tailored requirement in
+the plans or procedures controlling the
+development, acquisition, and deployment of the
+affected software.
+1. Confirm that any requirement tailoring in the
+Requirements Mapping Matrix has the required
+approvals.
+2. Develop a tailoring matrix of software assurance
+and software safety requirements.
+125 Each project manager with software components
+shall maintain a requirements mapping matrix or
+multiple requirements mapping matrices against
+requirements in this NPR, including those
+delegated to other parties or accomplished by
+contract vehicles or Space Act Agreements.
+1. Confirm that the project maintains a requirements
+mapping matrix (matrices) for all requirements in
+NPR 7150.2.
+2. Maintain the requirements mapping matrix
+(matrices) for requirements in NASA-STD-8739.8.
+027
+The project manager shall satisfy the following
+conditions when a Commercial-Off-The-Shelf
+(COTS), Government Off-The-Shelf (GOTS),
+Modified Off-The-Shelf (MOTS), Open Source
+Software (OSS), or reused software component is
+acquired or used:
+a. The requirements to be met by the software
+component are identified.
+b. The software component includes
+documentation to fulfill its intended purpose
+(e.g., usage instructions).
+c. Proprietary rights, usage rights, ownership,
+warranty, licensing rights, transfer rights, and
+conditions of use (e.g., required copyright,
+author, and applicable license notices within the
+software code, or a requirement to redistribute the
+licensed software only under the same license
+(e.g., GNU GPL, ver.3, license)) have been
+1. Confirm that the conditions listed in "a" through
+"f" are complete for any COTS, GOTS, MOTS, OSS,
+or reused software that is acquired or used.
+20 of 65

@@ -1,0 +1,44 @@
+90.0	731.8	522.0	9.7	Chapter 2: Keeping Free Software Free 2
+90.0	681.4	365.9	12.7	2.1 Referring to Proprietary Programs
+90.0	662.9	522.0	9.7	Don’t in any circumstances refer to Unix source code for or during your work on GNU! (Or
+90.0	649.7	261.5	9.7	to any other proprietary programs.)
+104.9	634.0	522.0	9.7	If you have a vague recollection of the internals of a Unix program, this does not abso-
+90.0	620.9	522.0	9.7	lutely mean you can’t write an imitation of it, but do try to organize the imitation internally
+90.0	607.7	522.0	9.7	along different lines, because this is likely to make the details of the Unix version irrelevant
+90.0	594.6	232.8	9.7	and dissimilar to your results.
+104.9	578.8	522.0	9.7	For example, Unix utilities were generally optimized to minimize memory use; if you go
+90.0	565.7	522.0	9.7	for speed instead, your program will be very different. You could keep the entire input file
+90.0	552.5	522.0	9.7	in memory and scan it there instead of using stdio. Use a smarter algorithm discovered
+90.0	539.4	522.0	9.7	more recently than the Unix program. Eliminate use of temporary files. Do it in one pass
+90.0	526.2	305.7	9.7	instead of two (we did this in the assembler).
+104.9	510.5	522.0	9.7	Or, on the contrary, emphasize simplicity instead of speed. For some applications, the
+90.0	497.4	394.1	9.7	speed of today’s computers makes simpler algorithms adequate.
+104.9	481.6	522.0	9.7	Or go for generality. For example, Unix programs often have static tables or fixed-size
+90.0	468.5	522.0	9.7	strings, which make for arbitrary limits; use dynamic allocation instead. Make sure your
+90.0	455.3	522.0	9.7	program handles NULs and other funny characters in the input files. Add a programming
+90.0	442.2	442.6	9.7	language for extensibility and write part of the program in that language.
+104.9	426.5	522.0	9.7	Or turn some parts of the program into independently usable libraries. Or use a simple
+90.0	413.3	522.0	9.7	garbage collector instead of tracking precisely when to free memory, or use a new GNU
+90.0	400.2	207.2	9.7	facility such as obstacks.
+90.0	371.4	292.4	12.7	2.2 Accepting Contributions
+90.0	353.0	522.0	9.7	If the program you are working on is copyrighted by the Free Software Foundation, then
+90.0	339.8	522.0	9.7	when someone else sends you a piece of code to add to the program, we need legal papers
+90.0	326.7	522.0	9.7	to use it—just as we asked you to sign papers initially. Each person who makes a nontrivial
+90.0	313.5	522.0	9.7	contribution to a program must sign some sort of legal papers in order for us to have clear
+90.0	300.4	368.9	9.7	title to the program; the main author alone is not enough.
+104.9	284.6	522.0	9.7	So, before adding in any contributions from other people, please tell us, so we can arrange
+90.0	271.5	522.0	9.7	to get the papers. Then wait until we tell you that we have received the signed papers,
+90.0	258.3	284.1	9.7	before you actually use the contribution.
+104.9	242.6	522.0	9.7	This applies both before you release the program and afterward. If you receive diffs to
+90.0	229.5	486.0	9.7	fix a bug, and they make significant changes, we need legal papers for that change.
+104.9	213.7	522.0	9.7	This also applies to comments and documentation files. For copyright law, comments
+90.0	200.6	522.0	9.7	and code are just text. Copyright applies to all kinds of text, so we need legal papers for
+90.0	187.4	133.4	9.7	all kinds.
+104.9	171.7	522.0	9.7	We know it is frustrating to ask for legal papers; it’s frustrating for us as well. But if you
+90.0	158.6	522.0	9.7	don’t wait, you are going out on a limb—for example, what if the contributor’s employer
+90.0	145.4	422.0	9.7	won’t sign a disclaimer? You might have to take that code out again!
+104.9	129.7	522.0	9.7	You don’t need papers for changes of a few lines here or there, since they are not
+90.0	116.5	522.0	9.7	significant for copyright purposes. Also, you don’t need papers if all you get from the
+90.0	103.4	522.0	9.7	suggestion is some ideas, not actual code which you use. For example, if someone sent you
+90.0	90.2	522.0	9.7	one implementation, but you write a different implementation of the same idea, you don’t
+90.0	77.1	181.3	9.7	need to get papers.

@@ -1,0 +1,40 @@
+Chapter 6: Documenting Programs 52
+rather than this:
+2002-07-14 Usual Maintainer <usual@gnu.org>
+* sewing.c: Make it sew. Patch by jdoe@gnu.org.
+When committing someone else’s changes into a VCS, use the VCS features to specify
+the author. For example, with Git, use git commit --author=author.
+As for the date, that should be the date you applied the change. (With a VCS, use the
+appropriate command-line switches, e.g., git commit --date=date.)
+Modern VCS have commands to apply changes sent via email (e.g., Git has git am);
+in that case the author of the changeset and the date it was made will be automatically
+gleaned from the email message and recorded in the repository. If the patches are prepared
+with suitable VCS commands, such as git format-patch, the email message body will also
+have the original author of the changeset, so resending or forwarding the message will not
+interfere with attributing the changes to their author. Thus, we recommend that you request
+your contributors to use commands such as git format-patch to prepare the patches.
+6.8.3 Simple Changes
+Certain simple kinds of changes don’t need much detail in the change log.
+If the description of the change is short enough, it can serve as its own header line:
+2019-08-29 Eli Zaretskii <eliz@gnu.org>
+* lisp/simple.el (kill-do-not-save-duplicates): Doc fix. (Bug#36827)
+When you change the calling sequence of a function in a simple fashion, and you change
+all the callers of the function to use the new calling sequence, there is no need to make
+individual entries for all the callers that you changed. Just write in the entry for the
+function being called, “All callers changed”—like this:
+* keyboard.c (Fcommand_execute): New arg SPECIAL.
+All callers changed.
+When you change just comments or doc strings, it is enough to write an entry for the
+file, without mentioning the functions. Just “Doc fixes” is enough for the change log.
+When you make changes in many files that follow mechanically from one underlying
+change, it is enough to describe the underlying change. Here’s an example of a change that
+affects all of the files in the repository:
+2019-01-07 Paul Eggert <eggert@cs.ucla.edu>
+Update copyright year to 2019
+Run ’TZ=UTC0 admin/update-copyright $(git ls-files)’.
+Test suite files are part of the software, so we recommend treating them as code for
+change-log purposes.
+There’s no technical need to make change log entries for non-software files (manuals,
+help files, media files, etc.). This is because they are not susceptible to bugs that are hard
+to understand. To correct an error, you need not know the history of the erroneous passage;
+it is enough to compare what the file says with the actual facts.

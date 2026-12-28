@@ -1,0 +1,40 @@
+244.7	739.9	367.3	15.5	NASA-STD-8739.8B
+72.0	706.2	511.0	13.3	analysis may include identifying missing, incomplete, or inaccurate products, relationships,
+72.0	692.4	285.1	13.3	deliverables, activities, required actions, etc.
+72.0	666.6	506.9	13.3	Approve. When the responsible originating official, or designated decision authority, of a
+72.0	652.8	532.7	13.3	document, report, condition, etc., has agreed, via their signature, to the content and indicates the
+72.0	639.0	537.8	13.3	document is ready for release, baselining, distribution, etc. Usually, there are one “approver” and
+72.0	625.2	529.4	13.3	several stakeholders who would need to “concur” for official acceptance of a document, report,
+72.0	611.4	536.0	13.3	etc. (for example, the project manager would approve the Software Development Plan, but SMA
+72.0	597.6	169.2	13.3	would concur on it.)
+72.0	571.8	525.6	13.3	Assess. Judge results against plans or work product requirements. Assess includes judging for
+72.0	558.0	512.3	13.3	practicality, timeliness, correctness, completeness, compliance, evaluation of rationale, etc.,
+72.0	544.2	496.9	13.3	reviewing activities performed, and independently tracking corrective actions to closure.
+72.0	518.4	503.0	13.3	Assure. When software assurance personnel make certain that others have performed the
+72.0	504.6	408.9	13.3	specified software assurance, management, and engineering activities.
+72.0	478.8	524.7	13.3	Audit. (1) systematic, independent, and documented process for obtaining audit evidence and
+72.0	465.0	486.3	13.3	evaluating it objectively to determine the extent to which audit criteria are fulfilled (2)
+72.0	451.2	523.1	13.3	independent examination of a work product or set of work products to assess compliance with
+72.0	437.4	527.9	13.3	specifications, standards, contractual agreements, or other criteria (3) independent examination
+72.0	423.6	526.3	13.3	of a software product, software process, or set of software processes to assess compliance with
+72.0	409.8	525.3	13.3	specifications, standards, contractual agreements, or other criteria (4) systematic, independent,
+72.0	396.0	529.0	13.3	documented process for obtaining records, statements of fact, or other relevant information and
+72.0	382.2	535.3	13.3	assessing them objectively, to determine the extent to which specified requirements are fulfilled.
+72.0	368.4	528.2	13.3	Note: An audit can be an internal audit (first-party) or an external audit (second party or a third
+72.0	354.6	528.8	13.3	party), and it can be a combined or integrated audit (combining two or more disciplines). Audit
+72.0	340.8	507.4	13.3	results are a clear indication of whether the audit criteria have been met. (IEEE Definition)
+72.0	315.0	466.4	13.3	Concur. A documented agreement that a proposed course of action is acceptable.
+72.0	289.2	480.1	13.3	Condition. (1) measurable qualitative or quantitative attribute that is stipulated for a
+72.0	275.4	519.5	13.3	requirement and that indicates a circumstance or event under which a requirement applies (2)
+72.0	261.6	539.3	13.3	description of a contingency to be considered in the representation of a problem, or a reference to
+72.0	247.8	524.5	13.3	other procedures to be considered as part of the condition (3) true or false logical predicate (4)
+72.0	234.0	499.6	13.3	logical predicate involving one or more behavior model elements (5) Boolean expression
+72.0	220.2	231.2	13.3	containing no Boolean operators.
+72.0	194.3	531.0	13.3	Configuration Item. An aggregation of hardware, software, or both established and baselined,
+72.0	180.5	521.1	13.3	with any modifications tracked and managed. Examples include requirements document, data
+72.0	166.7	228.8	13.3	block, Use Case, or unit of code.
+72.0	140.9	522.1	13.3	Confirm. Checks to see that activities specified in the software engineering requirements are
+72.0	127.1	499.5	13.3	adequately done and evidence of the activities exists as proof. Confirm includes ensuring
+72.0	113.3	521.9	13.3	activities are done completely and correctly and have expected content according to approved
+72.0	99.5	115.7	13.3	tailoring.
+286.0	26.6	326.0	13.3	10 of 65

@@ -1,0 +1,50 @@
+NPR
+7150.2
+Section
+4.4.8 4.5 4.5.2 4.5.2 4.5.2 SWE
+#
+136 065a 065b 065c NASA-STD-8739.8B
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+The project manager shall validate and accredit
+the software tool(s) required to develop or
+maintain software.
+1. Confirm that the software tool(s) needed to create
+and maintain software is validated and accredited.
+Software Testing
+The project manager shall establish and maintain:
+a. Software test plan(s).
+…
+1. Confirm that software test plans have been
+established, contain correct content, and are
+maintained.
+2. Confirm that the software test plan addresses the
+verification of safety-critical software, specifically
+the off-nominal scenarios.
+The project manager shall establish and maintain:
+...
+b. Software test procedure(s).
+…
+1. Confirm that the test procedures have been
+established and are updated when changes to tests or
+requirements occur.
+2. Analyze the software test procedures for:
+a. Coverage of the software requirements.
+b. Acceptance or pass/fail criteria,
+c. The inclusion of operational and off-nominal
+conditions, including boundary conditions,
+d. Requirements coverage and hazards per SWE-066
+and SWE-192, respectively.
+e. Requirements coverage for cybersecurity per
+SWE-157 and SWE-210.
+The project manager shall establish and maintain:
+...
+c. Software test(s), including any code
+specifically written to perform test procedures.
+…
+1. Confirm that the project creates and maintains any
+code specifically written to perform test procedures
+in a software configuration management system.
+2. Confirm that the project records all issues and
+discrepancies in code specifically written to perform
+test procedures.
+37 of 65

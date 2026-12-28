@@ -1,0 +1,43 @@
+Chapter 6: Documenting Programs 50
+there is a change in the header part of a function definition, the heading of the diff hunk
+as shown in the VCS log commands will name the wrong function as being modified
+(usually, the function defined before the one being modified), so using those diffs to
+glean the names of the modified functions will produce inaccurate results. You will need
+to use specialized scripts, such as gnulib’s vcs-to-changelog.py, mentioned below, to
+solve these difficulties, and make sure it supports the source languages used by your
+project.
+• While modern VCS commands, such as Git’s git log -L and git log -G, provide
+powerful means for finding changes that affected a certain function or macro or data
+structure (and thus might make ChangeLog files unnecessary if you have the repos-
+itory available), they can sometimes fail. For example, git log -L doesn’t support
+syntax of some programming languages out of the box. Mentioning the modified func-
+tions/macros explicitly allows finding the related changes simply and reliably.
+• Some VCS commands have difficulties or limitations when tracking changes across file
+moves or renames. Again, if the entities are mentioned explicitly, those difficulties can
+be overcome.
+• Users that review changes using the generated ChangeLogfiles may not have the reposi-
+tory and the VCS commands available to them. Naming the modified entities alleviates
+that problem.
+For these reasons, providing lists of modified files and functions with each change makes the
+change logs more useful, and we therefore recommend to include them whenever possible
+and practical.
+It is also possible to generate the lists naming the modified entities by running a script.
+One such script is mklog.py (written in Python 3); it is used by the GCC project. Gnulib
+provides another variant of such a script, called vcs-to-changelog.py, part of the vcs-to-
+changelogmodule. Note that these scripts currently support fewer programming languages
+than the manual commands provided by Emacs (see Section 6.8.2 [Style of Change Logs],
+page 50). Therefore, the above mentioned method of generating the ChangeLog file from
+the VCS commit history, for instance via the gitlog-to-changelog script, usually gives
+better results—provided that the contributors stick to providing good commit messages.
+6.8.2 Style of Change Logs
+Here are some simple examples of change log entries, starting with the header line that
+says who made the change and when it was installed, followed by descriptions of specific
+changes. (These examples are drawn from Emacs.) Keep in mind that the line which shows
+the date of the change and the author’s name and email address is needed only in a separate
+ChangeLog file, not when the change logs are kept in a VCS.
+2019-08-29 Noam Postavsky <npostavs@gmail.com>
+Handle completely undecoded input in term (Bug#29918)
+* lisp/term.el (term-emulate-terminal): Avoid errors if the whole
+decoded string is eight-bit characters. Don’t attempt to save the
+string for next iteration in that case.
+* test/lisp/term-tests.el (term-decode-partial)

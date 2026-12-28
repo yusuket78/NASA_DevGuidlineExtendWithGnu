@@ -1,0 +1,52 @@
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+77.4	525.7	100.7	13.3	NPR
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+77.4	511.9	110.4	13.3	7150.2
+141.4	511.9	147.4	13.3	#
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	4.6.6 
+131.2	483.9	149.2	13.3	196 
+168.4	483.9	389.6	13.3	The project manager shall identify the records
+168.4	470.1	402.5	13.3	and software tools to be archived, the location of
+168.4	456.3	380.7	13.3	the archive, and procedures for access to the
+168.4	442.5	381.5	13.3	products for software retirement or disposal.
+419.5	483.9	671.1	13.3	1. Confirm that the project has identified the records
+419.5	470.1	569.1	13.3	and software tools for archival.
+419.5	456.3	662.9	13.3	2. Confirm the project has an archival location and
+419.5	442.5	668.7	13.3	the procedures for archiving and accessing software
+419.5	428.7	571.4	13.3	retirement or disposal products.
+419.5	414.8	669.7	13.3	3. Confirm that the project archives all software and
+419.5	401.0	511.6	13.3	records as planned.
+77.4	386.8	392.5	13.3	5 Supporting Software Life-Cycle Requirements
+77.4	371.2	92.4	13.3	5.1 
+168.4	371.2	347.5	13.3	Software Configuration Management
+77.4	355.7	101.4	13.3	5.1.2 
+131.2	355.7	149.2	13.3	079 
+168.4	355.7	386.9	13.3	The project manager shall develop a software
+168.4	341.9	407.1	13.3	configuration management plan that describes the
+168.4	328.1	395.9	13.3	functions, responsibilities, and authority for the
+168.4	314.3	368.5	13.3	implementation of software configuration
+168.4	300.5	303.6	13.3	management for the project.
+419.5	355.7	669.7	13.3	1. Assess that a software configuration management
+419.5	341.9	645.6	13.3	plan has been developed and complies with the
+419.5	328.1	648.6	13.3	requirements in NPR 7150.2 and Center/project
+419.5	314.3	465.7	13.3	guidance.
+77.4	282.8	101.4	13.3	5.1.3 
+131.2	282.8	149.2	13.3	080 
+168.4	282.8	383.5	13.3	The project manager shall track and evaluate
+168.4	269.0	311.0	13.3	changes to software products.
+419.5	282.8	672.3	13.3	1. Analyze proposed software and hardware changes
+419.5	269.0	667.7	13.3	to software products for impacts, particularly safety
+419.5	255.2	480.7	13.3	and security.
+419.5	241.4	475.5	13.3	2. Confirm:
+419.5	227.6	596.7	13.3	a. that the project tracks the changes,
+419.5	213.8	655.9	13.3	b. that the changes are approved and documented
+419.5	200.0	531.4	13.3	before implementation,
+419.5	186.2	660.3	13.3	c. that the implementation of changes is complete,
+419.5	172.4	436.8	13.3	and
+419.5	158.6	589.9	13.3	d. that the project tests the changes.
+419.5	144.8	654.3	13.3	3. Confirm software changes follow the software
+419.5	131.0	532.3	13.3	change control process.
+376.0	26.6	416.0	13.3	42 of 65

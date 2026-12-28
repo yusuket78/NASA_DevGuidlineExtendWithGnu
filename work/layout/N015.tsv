@@ -1,0 +1,36 @@
+244.7	739.9	367.3	15.5	NASA-STD-8739.8B
+72.0	703.9	462.4	15.5	4. SOFTWARE ASSURANCE AND SOFTWARE SAFETY
+72.0	687.8	187.2	15.5	REQUIREMENTS
+72.0	662.1	281.6	13.3	4.1 Software Assurance Description
+117.0	634.1	532.5	13.3	Software assurance is the level of confidence that software is free from vulnerabilities,
+72.0	620.3	535.3	13.3	either intentionally designed into the software or accidentally inserted at any time during its life-
+72.0	606.5	507.8	13.3	cycle, and that the software functions in an intended manner and that the software does not
+72.0	592.7	506.8	13.3	function in an unintended manner. The objectives of the Software Assurance and Software
+72.0	578.9	189.8	13.3	Safety Standard include:
+72.0	553.2	500.7	13.3	a. Ensuring that the processes, procedures, and products used to produce and sustain the
+90.0	539.4	520.6	13.3	software conform to all specified requirements and standards that govern those processes,
+90.0	525.6	213.3	13.3	procedures, and products.
+72.0	499.8	535.1	13.3	b. Ensuring that the software systems are safe and that the software safety-critical requirements
+90.0	486.0	222.6	13.3	and processes are followed.
+72.0	460.2	311.5	13.3	c. Ensuring that the software systems are secure.
+117.0	434.4	527.9	13.3	Project and SMA Management support of the software assurance function is essential
+72.0	420.6	510.6	13.3	for software assurance processes to be effective. The software assurance support minimally
+72.0	406.8	115.3	13.3	includes:
+72.0	381.0	521.4	13.3	a. Management is familiar with and understands the software assurance function’s purposes,
+90.0	367.2	237.2	13.3	concepts, practices, and needs.
+72.0	341.4	504.5	13.3	b. Management provides the software assurance activities with skilled resources (people,
+90.0	327.6	478.1	13.3	equipment, knowledge, methods, facilities, and tools) to accomplish their project
+90.0	313.8	165.7	13.3	responsibilities.
+72.0	288.0	538.9	13.3	c. Management receives and acts upon information provided by the software assurance function
+90.0	274.2	190.2	13.3	throughout a project.
+117.0	248.4	497.3	13.3	The Software Assurance and Software Safety Standard’s requirements apply to
+72.0	234.6	522.8	13.3	organizations in their roles as both Acquirers and Providers. A single organization can use the
+72.0	220.8	535.6	13.3	standard in a self-imposed mode or in a multi-party situation. The same organization or different
+72.0	206.9	482.0	13.3	organizations can implement the Software Assurance and Software Safety Standard’s
+72.0	193.1	521.2	13.3	requirements, and the job can originate from a Memorandum of Agreement, Memorandum of
+72.0	179.3	211.5	13.3	Understanding, or a contract.
+72.0	153.5	318.9	13.3	4.2 Safety-Critical Software Determination
+117.0	125.6	530.1	13.3	Software is classified as safety-critical if it meets at least one of the following criteria:
+72.0	99.8	382.8	13.3	a. Causes or contributes to a system hazardous condition/event,
+72.0	74.0	428.2	13.3	b. Provides control or mitigation for a system hazardous condition/event,
+286.0	26.6	326.0	13.3	15 of 65

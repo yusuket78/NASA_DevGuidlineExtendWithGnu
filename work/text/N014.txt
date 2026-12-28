@@ -1,0 +1,10 @@
+NASA-STD-8739.8B
+supplier is: a subcontractor, at any tier, performing contract services or producing the contract articles for
+a contractor.). (Source NASA-HDBK-8709.22)
+System Safety. Application of engineering and management principles, criteria, and techniques
+to optimize safety and reduce risks within the constraints of operational effectiveness, time, and
+cost.
+Tailoring. The process used to refine or modify a requirement for a particular project with a
+justified purpose.
+Track. To follow and note the course or progress of the product.
+14 of 65

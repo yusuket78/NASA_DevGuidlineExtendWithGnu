@@ -1,0 +1,39 @@
+Chapter 4: Program Behavior for All Programs 25
+‘nx’ Used in GDB.
+‘old-file’
+‘-o’ in make.
+‘one-file-system’
+‘-x’ in cp and du.
+‘only-file’
+‘-o’ in ptx.
+‘only-prof’
+‘-f’ in gprof.
+‘only-time’
+‘-F’ in gprof.
+‘options’ ‘-o’ in getopt, fdlist, fdmount, fdmountd, and fdumount.
+‘output’ In various programs, specify the output file name.
+‘output-prefix’
+‘-o’ in shar.
+‘override’
+‘-o’ in rm.
+‘overwrite’
+‘-c’ in unshar.
+‘owner’ ‘-o’ in install.
+‘paginate’
+‘-l’ in diff.
+‘paragraph-indent’
+Used in makeinfo.
+‘-p’ in mkdir and rmdir.
+‘parents’ ‘pass-all’
+‘-p’ in ul.
+‘pass-through’
+‘-p’ in cpio.
+‘port’ ‘-P’ in finger.
+‘portability’
+‘-c’ in cpio.
+‘posix’ Used in gawk.
+‘prefix-builtins’
+‘-P’ in m4.
+‘prefix’ ‘-f’ in csplit.
+‘preserve’
+Used in tar and cp.

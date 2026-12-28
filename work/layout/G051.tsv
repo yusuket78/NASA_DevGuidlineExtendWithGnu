@@ -1,0 +1,40 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 47
+90.0	682.0	522.0	9.7	describe the program’s command line arguments and how to run it (the sort of information
+90.0	668.6	522.0	10.0	people would look for in a man page). Start with an ‘@example’ containing a template for
+90.0	655.7	345.2	9.7	all the options and arguments that the program uses.
+104.9	639.5	522.0	9.7	Alternatively, put a menu item in some menu whose item name fits one of the above
+90.0	626.4	522.0	9.7	patterns. This identifies the node which that item points to as the node for this purpose,
+90.0	613.2	266.6	9.7	regardless of the node’s actual name.
+104.9	596.8	522.0	10.0	The ‘--usage’ feature of the Info reader looks for such a node or menu item in order to
+90.0	583.9	436.4	9.7	find the relevant text, so it is essential for every Texinfo file to have one.
+104.9	567.7	522.0	9.7	If one manual describes several programs, it should have such a node for each program
+90.0	554.6	207.7	9.7	described in the manual.
+90.0	525.0	259.8	12.7	6.4 License for Manuals
+90.0	506.5	522.0	9.7	Please use the GNU Free Documentation License for all GNU manuals that are more than
+90.0	493.4	522.0	9.7	a few pages long. Likewise for a collection of short documents—you only need one copy of
+90.0	480.2	522.0	9.7	the GNU FDL for the whole collection. For a single short document, you can use a very
+90.0	467.1	455.2	9.7	permissive non-copyleft license, to avoid taking up space with a long license.
+104.9	450.6	522.0	10.0	See https://www.gnu.org/copyleft/fdl-howto.html for more explanation of how to
+90.0	437.8	180.2	9.7	employ the GFDL.
+104.9	421.6	522.0	9.7	Note that it is not obligatory to include a copy of the GNU GPL or GNU LGPL in a
+90.0	408.4	522.0	9.7	manual whose license is neither the GPL nor the LGPL. It can be a good idea to include
+90.0	395.3	522.0	9.7	the program’s license in a large manual; in a short manual, whose size would be increased
+90.0	382.1	503.4	9.7	considerably by including the program’s license, it is probably better not to include it.
+90.0	352.5	228.7	12.7	6.5 Manual Credits
+90.0	334.1	522.0	9.7	Please credit the principal human writers of the manual as the authors, on the title page
+90.0	320.9	522.0	9.7	of the manual. If a company sponsored the work, thank the company in a suitable place in
+90.0	307.8	353.4	9.7	the manual, but do not cite the company as an author.
+90.0	278.1	236.6	12.7	6.6 Printed Manuals
+90.0	259.7	522.0	9.7	The FSF publishes some GNU manuals in printed form. To encourage sales of these man-
+90.0	246.5	522.0	9.7	uals, the on-line versions of the manual should mention at the very start that the printed
+90.0	233.4	522.0	9.7	manual is available and should point at information for getting it—for instance, with a link
+90.0	219.9	522.0	10.0	to the page https://www.gnu.org/order/order.html. This should not be included in the
+90.0	207.1	351.4	9.7	printed manual, though, because there it is redundant.
+104.9	190.9	522.0	9.7	It is also useful to explain in the on-line forms of the manual how the user can print out
+90.0	177.8	229.0	9.7	the manual from the sources.
+90.0	148.2	232.3	12.7	6.7 The NEWS File
+90.0	129.4	522.0	10.0	In addition to its manual, the package should have a file named NEWS which contains a list
+90.0	116.5	522.0	9.7	of user-visible changes worth mentioning. In each new release, add items to the front of the
+90.0	103.4	522.0	9.7	file and identify the version they pertain to. Don’t discard old items; leave them in the file
+90.0	90.2	522.0	9.7	after the newer items. This way, a user upgrading from any previous version can see what
+90.0	77.1	122.8	9.7	is new.

@@ -1,0 +1,45 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	14
+90.0	682.0	138.0	9.7	GPL/Ada 
+147.6	682.0	334.5	9.7	GNU GPL with the exception for Ada.
+90.0	659.6	125.1	10.0	Apache 
+147.6	659.6	522.0	10.0	The Apache Software Foundation license, https://directory.fsf.org/wiki/
+147.6	646.5	248.0	10.0	License:Apache2.0.
+90.0	624.4	126.2	10.0	Artistic 
+147.6	624.4	500.3	10.0	The Artistic license used for Perl, https://directory.fsf.org/wiki/
+147.6	611.2	299.5	10.0	License:ArtisticLicense2.0.
+90.0	589.2	495.3	10.0	Expat The Expat license, https://directory.fsf.org/wiki/License:Expat.
+90.0	567.1	522.0	10.0	MPL The Mozilla Public License, https://directory.fsf.org/wiki/
+147.6	553.9	236.5	10.0	License:MPLv2.0.
+90.0	532.2	120.6	9.7	OBSD 
+147.6	532.2	485.5	9.7	The original (4-clause) BSD license, incompatible with the GNU GPL,
+147.6	518.7	437.0	10.0	https://directory.fsf.org/wiki/License:BSD_4Clause.
+90.0	496.6	522.0	10.0	PHP The license used for PHP, https://directory.fsf.org/wiki/
+147.6	483.5	242.3	10.0	License:PHPv3.01.
+90.0	461.7	157.9	9.7	public domain
+147.6	448.5	392.3	9.7	The non-license that is being in the public domain,
+147.6	435.1	488.5	10.0	https://www.gnu.org/licenses/license-list.html#PublicDomain.
+90.0	413.0	522.0	10.0	Python The license for Python, https://directory.fsf.org/wiki/
+147.6	399.9	259.4	10.0	License:Python2.0.1.
+90.0	378.1	120.2	9.7	RBSD 
+147.6	378.1	439.1	9.7	The revised (3-clause) BSD, compatible with the GNU GPL,
+147.6	364.6	437.0	10.0	https://directory.fsf.org/wiki/License:BSD_3Clause.
+90.0	342.9	109.1	9.7	X11 
+147.6	342.9	522.0	9.7	The simple non-copyleft license used for most versions of the X Window System,
+147.6	329.4	391.2	10.0	https://directory.fsf.org/wiki/License:X11.
+90.0	307.3	108.8	10.0	Zlib 
+147.6	307.3	496.1	10.0	The license for Zlib, https://directory.fsf.org/wiki/License:Zlib.
+104.9	284.1	522.0	9.7	More information about these licenses and many more are on the GNU licensing web
+90.0	270.6	389.3	10.0	pages, https://www.gnu.org/licenses/license-list.html.
+90.0	243.3	168.1	12.0	4.8.2 --help
+90.0	226.1	522.0	10.0	The standard --help option should output brief documentation for how to invoke the
+90.0	213.3	522.0	9.7	program, on standard output, then exit successfully. Other options and arguments should
+90.0	200.1	500.8	9.7	be ignored once this is seen, and the program should not perform its normal function.
+104.9	180.7	522.0	10.0	Near the end of the ‘--help’ option’s output, please place lines giv-
+90.0	167.9	522.0	9.7	ing the email address for bug reports, the package’s home page (normally
+90.0	154.4	522.0	10.0	‘https://www.gnu.org/software/pkg’), and the general page for help using GNU
+90.0	141.6	290.3	9.7	programs. The format should be like this:
+118.8	122.2	296.3	9.1	Report bugs to: mailing-address
+118.8	109.0	405.2	9.1	pkg home page: <https://www.gnu.org/software/pkg/>
+118.8	95.9	479.6	9.1	General help using GNU software: <https://www.gnu.org/gethelp/>
+104.9	77.1	419.2	9.7	It is ok to mention other appropriate mailing lists and web pages.

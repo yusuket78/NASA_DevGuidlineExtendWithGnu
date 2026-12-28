@@ -1,0 +1,48 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	68
+90.0	681.7	147.6	10.0	‘uninstall’
+147.6	668.6	522.0	10.0	Delete all the installed files—the copies that the ‘install’ and ‘install-*’
+147.6	655.7	215.6	9.7	targets create.
+147.6	640.5	522.0	9.7	This rule should not modify the directories where compilation is done, only the
+147.6	627.4	315.2	9.7	directories where files are installed.
+147.6	612.2	522.0	9.7	The uninstallation commands are divided into three categories, just like the in-
+147.6	599.1	522.0	9.7	stallation commands. See Section 7.2.7 [Install Command Categories], page 71.
+90.0	581.6	170.5	10.0	‘install-strip’
+147.6	568.4	522.0	10.0	Like install, but strip the executable files while installing them. In simple
+147.6	555.3	442.3	10.0	cases, this target can use the install target in a simple way:
+176.4	543.2	242.3	7.5	install-strip:
+90.0	380.2	124.7	10.0	‘clean’ 
+214.1	532.8	444.7	7.5	$(MAKE) INSTALL_PROGRAM=’$(INSTALL_PROGRAM) -s’ \
+251.7	522.3	284.7	7.5	install
+147.6	506.7	522.0	10.0	But if the package installs scripts as well as real executables, the install-strip
+147.6	493.5	522.0	10.0	target can’t just refer to the install target; it has to strip the executables but
+147.6	480.7	219.9	9.7	not the scripts.
+147.6	465.2	522.0	10.0	install-stripshould not strip the executables in the build directory which are
+147.6	452.4	520.7	9.7	being copied for installation. It should only strip the copies that are installed.
+147.6	437.2	522.0	9.7	Normally we do not recommend stripping an executable unless you are sure the
+147.6	424.1	522.0	9.7	program has no bugs. However, it can be reasonable to install a stripped exe-
+147.6	410.9	522.0	9.7	cutable for actual execution while saving the unstripped executable elsewhere
+147.6	397.7	252.0	9.7	in case there is a bug.
+147.6	380.2	522.0	10.0	Delete all files in the current directory that are normally created by building
+147.6	367.4	522.0	9.7	the program. Also delete files in other directories if they are created by this
+147.6	354.3	522.0	9.7	makefile. However, don’t delete the files that record the configuration. Also
+147.6	341.1	522.0	9.7	preserve files that could be made by building, but normally aren’t because the
+147.6	328.0	522.0	9.7	distribution comes with them. There is no need to delete parent directories
+147.6	314.5	495.8	10.0	that were created with ‘mkdir -p’, since they could have existed anyway.
+147.6	299.3	439.4	10.0	Delete .pdf files here if they are not part of the distribution.
+90.0	282.1	147.6	10.0	‘distclean’
+147.6	269.3	522.0	9.7	Delete all files in the current directory (or created by this makefile) that are
+147.6	256.1	522.0	9.7	created by configuring or building the program. If you have unpacked the source
+147.6	242.7	522.0	10.0	and built the program without creating any other files, ‘make distclean’ should
+147.6	229.8	522.0	9.7	leave only the files that were in the distribution. However, there is no need to
+147.6	216.4	522.0	10.0	delete parent directories that were created with ‘mkdir -p’, since they could
+147.6	203.5	247.1	9.7	have existed anyway.
+90.0	186.0	159.1	10.0	‘mostlyclean’
+147.6	172.9	522.0	10.0	Like ‘clean’, but may refrain from deleting a few files that people normally
+147.6	159.7	522.0	10.0	don’t want to recompile. For example, the ‘mostlyclean’ target for GCC does
+147.6	146.6	522.0	10.0	not delete libgcc.a, because recompiling it is rarely necessary and takes a lot
+147.6	133.7	184.3	9.7	of time.
+90.0	116.2	187.7	10.0	‘maintainer-clean’
+147.6	103.4	522.0	9.7	Delete almost everything that can be reconstructed with this Makefile. This
+147.6	89.9	522.0	10.0	typically includes everything deleted by distclean, plus more: C source files
+147.6	77.1	397.8	9.7	produced by Bison, tags tables, Info files, and so on.

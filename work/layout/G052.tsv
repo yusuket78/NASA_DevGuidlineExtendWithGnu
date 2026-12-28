@@ -1,0 +1,42 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 48
+104.9	681.7	522.0	10.0	If the NEWS file gets very long, move some of the older items into a file named ONEWS and
+90.0	668.9	335.9	9.7	put a note at the end referring the user to that file.
+90.0	634.1	209.1	12.7	6.8 Change Logs
+90.0	615.7	522.0	9.7	Keep a change log to describe all the changes made to program source files. The purpose of
+90.0	602.5	522.0	9.7	this is so that people investigating bugs in the future will know about the changes that might
+90.0	589.4	522.0	9.7	have introduced the bug. Often a new bug can be found by looking at what was recently
+90.0	576.2	522.0	9.7	changed. More importantly, change logs can help you eliminate conceptual inconsistencies
+90.0	563.1	522.0	9.7	between different parts of a program, by giving you a history of how the conflicting concepts
+90.0	549.9	435.1	9.7	arose, who they came from, and why the conflicting changes were made.
+104.9	530.3	522.0	9.7	Therefore, change logs should be detailed enough and accurate enough to provide the
+90.0	517.2	522.0	9.7	information commonly required for such software forensics. Specifically, change logs should
+90.0	504.0	344.6	9.7	make finding answers to the following questions easy:
+98.9	484.4	334.8	10.3	• What changes affected a particular source file?
+98.9	466.6	502.6	10.3	• Was a particular source file renamed or moved, and if so, as part of what change?
+98.9	448.7	505.8	10.3	• What changes affected a given function or macro or definition of a data structure?
+98.9	430.9	522.0	10.3	• Was a function (or a macro or the definition of a data structure) renamed or moved
+111.6	417.7	363.9	9.7	from another file, and if so, as part of which change?
+98.9	399.8	413.1	10.3	• What changes deleted a function (or macro or data structure)?
+98.9	382.0	465.8	10.3	• What was the rationale for a given change, and what were its main ideas?
+98.9	364.1	522.0	10.3	• Is there any additional information regarding the change, and if so, where can it be
+111.6	351.0	143.7	9.7	found?
+104.9	326.7	458.5	9.7	Historically, change logs were maintained on specially formatted files. 
+471.3	326.7	522.0	9.7	Nowadays,
+90.0	313.5	522.0	9.7	projects commonly keep their source files under a version control system (VCS), such as
+90.0	300.4	522.0	9.7	Git, Subversion, or Mercurial. If the VCS repository is publicly accessible, and changes
+90.0	287.2	522.0	9.7	are committed to it separately (one commit for each logical changeset) and record the
+90.0	274.1	522.0	9.7	authors of each change, then the information recorded by the VCS can be used to produce
+90.0	260.9	522.0	9.7	the change logs out of VCS logs, and to answer the above questions by using the suitable
+90.0	247.8	522.0	9.7	VCS commands. (However, the VCS log messages still need to provide some supporting
+90.0	234.6	522.0	9.7	information, as described below.) Projects that maintain such VCS repositories can decide
+90.0	221.5	522.0	9.7	not to maintain separate change log files, and instead rely on the VCS to keep the change
+90.0	208.3	111.3	9.7	logs.
+104.9	188.7	522.0	9.7	If you decide not to maintain separate change log files, you should still consider providing
+90.0	175.6	522.0	9.7	them in the release tarballs, for the benefit of users who’d like to review the change logs
+90.0	162.1	522.0	10.0	without accessing the project’s VCS repository. Scripts exist that can produce ChangeLog
+90.0	149.0	522.0	10.0	files from the VCS logs; for example, the gitlog-to-changelog script, which is part of
+90.0	135.8	522.0	10.0	Gnulib, can do that for Git repositories. In Emacs, the command C-x v a (vc-update-
+90.0	122.7	516.9	10.0	change-log) does the job of incrementally updating a ChangeLog file from the VCS logs.
+104.9	103.1	522.0	10.0	If separate change log files are maintained, they are normally called ChangeLog, and
+90.0	90.2	522.0	9.7	each such file covers an entire directory. Each directory can have its own change log file, or
+90.0	77.1	439.7	9.7	a directory can use the change log of its parent directory—it’s up to you.

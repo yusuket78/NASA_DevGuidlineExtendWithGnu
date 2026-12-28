@@ -1,0 +1,40 @@
+Chapter 6: Documenting Programs 47
+describe the program’s command line arguments and how to run it (the sort of information
+people would look for in a man page). Start with an ‘@example’ containing a template for
+all the options and arguments that the program uses.
+Alternatively, put a menu item in some menu whose item name fits one of the above
+patterns. This identifies the node which that item points to as the node for this purpose,
+regardless of the node’s actual name.
+The ‘--usage’ feature of the Info reader looks for such a node or menu item in order to
+find the relevant text, so it is essential for every Texinfo file to have one.
+If one manual describes several programs, it should have such a node for each program
+described in the manual.
+6.4 License for Manuals
+Please use the GNU Free Documentation License for all GNU manuals that are more than
+a few pages long. Likewise for a collection of short documents—you only need one copy of
+the GNU FDL for the whole collection. For a single short document, you can use a very
+permissive non-copyleft license, to avoid taking up space with a long license.
+See https://www.gnu.org/copyleft/fdl-howto.html for more explanation of how to
+employ the GFDL.
+Note that it is not obligatory to include a copy of the GNU GPL or GNU LGPL in a
+manual whose license is neither the GPL nor the LGPL. It can be a good idea to include
+the program’s license in a large manual; in a short manual, whose size would be increased
+considerably by including the program’s license, it is probably better not to include it.
+6.5 Manual Credits
+Please credit the principal human writers of the manual as the authors, on the title page
+of the manual. If a company sponsored the work, thank the company in a suitable place in
+the manual, but do not cite the company as an author.
+6.6 Printed Manuals
+The FSF publishes some GNU manuals in printed form. To encourage sales of these man-
+uals, the on-line versions of the manual should mention at the very start that the printed
+manual is available and should point at information for getting it—for instance, with a link
+to the page https://www.gnu.org/order/order.html. This should not be included in the
+printed manual, though, because there it is redundant.
+It is also useful to explain in the on-line forms of the manual how the user can print out
+the manual from the sources.
+6.7 The NEWS File
+In addition to its manual, the package should have a file named NEWS which contains a list
+of user-visible changes worth mentioning. In each new release, add items to the front of the
+file and identify the version they pertain to. Don’t discard old items; leave them in the file
+after the newer items. This way, a user upgrading from any previous version can see what
+is new.

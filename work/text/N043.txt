@@ -1,0 +1,57 @@
+NPR
+7150.2
+Section
+5.1.4 5.1.5 5.1.6 5.1.7 5.1.8 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+081 The project manager shall identify the software
+configuration items (e.g., software records, code,
+data, tools, models, scripts) and their versions to
+be controlled for the project.
+1. Confirm that the project has identified the
+configuration items and their versions to be
+controlled.
+2. Assess that the software safety-critical items are
+configuration managed, including hazard reports and
+safety analysis.
+082 The project manager shall establish and
+implement procedures to:
+a. Designate the levels of control through which
+each identified software configuration item is
+required to pass.
+b. Identify the persons or groups with authority to
+authorize changes.
+c. Identify the persons or groups to make changes
+at each level.
+1. Confirm that software assurance has participation
+in software control activities.
+2. Perform an audit against the configuration
+management procedures to confirm that the project
+follows the established procedures.
+083 The project manager shall prepare and maintain
+records of the configuration status of software
+configuration items.
+1. Confirm that the project maintains records of the
+configuration status of the configuration items.
+084 The project manager shall perform software
+configuration audits to determine the correct
+version of the software configuration items and
+verify that they conform to the records that define
+them.
+1. Confirm that the project manager performed
+software configuration audits to determine the correct
+version of the software configuration items and verify
+that the results of the audit conform to the records
+that define them.
+085 The project manager shall establish and
+implement procedures for the storage, handling,
+delivery, release, and maintenance of deliverable
+software products.
+1. Confirm that the project establishes procedures for
+storage, processing, distribution, release, and support
+of deliverable software products.
+2. Perform audits on the project to ensure that the
+project follows defined procedures for deliverable
+software products.
+43 of 65

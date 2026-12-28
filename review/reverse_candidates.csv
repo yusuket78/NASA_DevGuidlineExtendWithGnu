@@ -1,0 +1,941 @@
+﻿NASA_ID,GNU_ID,重み,共通語,判定との関係
+033,G0629.01,10.46,been options,語一致のみ・未承認
+033,G0940.03,7.427,development,語一致のみ・未承認
+033,G0027.01,6.734,activities,語一致のみ・未承認
+033,G0719.02,6.734,activities,語一致のみ・未承認
+033,G0758.05,6.734,decision,語一致のみ・未承認
+013,G0006.01,13.468,cover minimum,主候補
+013,G0161.01,10.2,address place,語一致のみ・未承認
+013,G0084.01,7.427,defined,語一致のみ・未承認
+013,G1000.03,7.427,security,語一致のみ・未承認
+013,G0029.02,6.734,directive,語一致のみ・未承認
+024,G0749.03,11.558,changes recorded,語一致のみ・未承認
+024,G0112.01,11.271,associated including,語一致のみ・未承認
+024,G0742.01,10.865,affected changes,語一致のみ・未承認
+024,G0744.01,10.865,affected changes,語一致のみ・未承認
+024,G0800.02,9.361,associated changes,語一致のみ・未承認
+034,G0084.01,7.427,defined,語一致のみ・未承認
+034,G0635.03,6.734,based,語一致のみ・未承認
+034,G0907.02,6.734,based,語一致のみ・未承認
+034,G0003.01,5.029,document,語一致のみ・未承認
+034,G0005.01,5.029,document,語一致のみ・未承認
+036,G0750.01,13.468,maintain review,語一致のみ・未承認
+036,G0758.01,13.371,each following list,語一致のみ・未承認
+036,G0758.05,13.371,each following list,語一致のみ・未承認
+036,G0751.01,11.217,each maintained,語一致のみ・未承認
+036,G0758.04,11.191,developers list,語一致のみ・未承認
+037,G0084.01,7.427,defined,語一致のみ・未承認
+037,G0091.01,6.041,documented,語一致のみ・未承認
+037,G0708.03,6.041,documented,語一致のみ・未承認
+037,G0709.01,6.041,documented,語一致のみ・未承認
+037,G0728.01,6.041,documented,語一致のみ・未承認
+039,G0750.01,13.468,maintain review,語一致のみ・未承認
+039,G0704.01,12.657,technical years,語一致のみ・未承認
+039,G0825.03,12.369,report status,語一致のみ・未承認
+039,G0129.02,11.271,once perform,語一致のみ・未承認
+039,G0160.02,11.271,once perform,語一致のみ・未承認
+040,G0741.01,12.468,change information provide,語一致のみ・未承認
+040,G0749.03,12.468,change information provide,語一致のみ・未承認
+040,G0736.02,11.026,available information,語一致のみ・未承認
+040,G0640.02,9.011,information provide,語一致のみ・未承認
+040,G0748.01,7.749,change information,語一致のみ・未承認
+042,G0166.01,12.657,developers require,語一致のみ・未承認
+042,G0960.02,10.865,format generated,語一致のみ・未承認
+042,G0998.02,10.092,generated source,語一致のみ・未承認
+042,G0992.02,9.804,form source,語一致のみ・未承認
+042,G0011.01,7.757,code source,語一致のみ・未承認
+139,G0007.02,7.427,consistent,語一致のみ・未承認
+139,G0035.01,4.131,their,語一致のみ・未承認
+139,G0065.01,4.131,their,語一致のみ・未承認
+139,G0117.01,4.131,their,語一致のみ・未承認
+139,G0166.01,4.131,their,語一致のみ・未承認
+121,G0940.03,7.427,development,語一致のみ・未承認
+121,G0742.01,6.734,affected,語一致のみ・未承認
+121,G0744.01,6.734,affected,語一致のみ・未承認
+121,G0753.02,6.734,requirement,語一致のみ・未承認
+121,G0893.04,6.734,requirement,語一致のみ・未承認
+125,G0749.03,9.83,each maintain,語一致のみ・未承認
+125,G1000.03,7.427,against,語一致のみ・未承認
+125,G0032.03,7.427,components,語一致のみ・未承認
+125,G0071.01,6.041,including,語一致のみ・未承認
+125,G0112.01,6.041,including,語一致のみ・未承認
+027,G0139.02,15.034,copyright notices source,語一致のみ・未承認
+027,G0625.01,14.434,purpose used within,語一致のみ・未承認
+027,G0011.01,13.392,code proprietary source,主候補
+027,G0904.01,12.923,modified same used,語一致のみ・未承認
+027,G0753.02,12.369,author requirement,語一致のみ・未承認
+015,G0071.01,15.319,data including number,語一致のみ・未承認
+015,G0734.02,14.596,better include including,語一致のみ・未承認
+015,G0673.02,14.37,complete data than,語一致のみ・未承認
+015,G0112.01,11.271,associated including,語一致のみ・未承認
+015,G0079.01,10.154,data less,語一致のみ・未承認
+151,G0603.02,15.852,code including state,語一致のみ・未承認
+151,G0751.01,13.468,covers entire,語一致のみ・未承認
+151,G0734.02,12.369,including size,語一致のみ・未承認
+151,G0034.02,12.082,functionality includes,語一致のみ・未承認
+151,G0673.01,11.42,assumptions code,語一致のみ・未承認
+174,G0734.02,12.369,including size,語一致のみ・未承認
+174,G0610.01,7.427,parameters,語一致のみ・未承認
+174,G0639.01,7.427,submit,語一致のみ・未承認
+174,G0136.01,6.734,major,語一致のみ・未承認
+174,G0990.01,6.734,major,語一致のみ・未承認
+016,G0754.03,11.859,between overall,語一致のみ・未承認
+016,G0842.02,10.172,cross system,語一致のみ・未承認
+016,G0904.01,9.884,between system,語一致のみ・未承認
+016,G0034.03,9.661,overall system,語一致のみ・未承認
+016,G0064.03,9.661,overall system,語一致のみ・未承認
+018,G0027.01,6.734,activities,語一致のみ・未承認
+018,G0719.02,6.734,activities,語一致のみ・未承認
+018,G0564.01,6.734,analysis,語一致のみ・未承認
+018,G0607.01,6.734,analysis,語一致のみ・未承認
+018,G0758.05,6.734,generation,語一致のみ・未承認
+046,G0750.01,7.427,review,語一致のみ・未承認
+046,G0855.03,7.427,updated,語一致のみ・未承認
+046,G0046.02,6.329,require,語一致のみ・未承認
+046,G0048.02,6.329,require,語一致のみ・未承認
+046,G0166.01,6.329,require,語一致のみ・未承認
+017,G0943.04,7.427,ensure,語一致のみ・未承認
+017,G0701.02,6.734,basic,語一致のみ・未承認
+017,G0881.01,6.734,basic,語一致のみ・未承認
+017,G0629.01,6.329,been,語一致のみ・未承認
+017,G0640.02,6.329,been,語一致のみ・未承認
+020,G0758.01,9.83,definitions each,語一致のみ・未承認
+020,G0673.02,9.425,containing each,語一致のみ・未承認
+020,G0709.01,7.633,each system,語一致のみ・未承認
+020,G0940.02,7.427,descriptions,語一致のみ・未承認
+020,G0032.01,6.734,highest,語一致のみ・未承認
+176,G0751.01,11.217,each maintained,語一致のみ・未承認
+176,G0749.03,9.83,each maintain,語一致のみ・未承認
+176,G0796.01,7.427,records,語一致のみ・未承認
+176,G0855.03,7.427,updated,語一致のみ・未承認
+176,G0750.01,6.041,maintain,語一致のみ・未承認
+022,G0064.03,10.249,implement standard,語一致のみ・未承認
+022,G0708.01,6.329,according,語一致のみ・未承認
+022,G0758.01,6.329,according,語一致のみ・未承認
+022,G0777.02,6.329,according,語一致のみ・未承認
+022,G0818.02,5.818,implement,語一致のみ・未承認
+141,G0758.05,11.453,decision following,語一致のみ・未承認
+141,G0980.01,10.865,categories category,語一致のみ・未承認
+141,G0758.03,9.198,explicitly section,語一致のみ・未承認
+141,G0084.01,7.427,defined,語一致のみ・未承認
+141,G0943.04,7.427,ensure,語一致のみ・未承認
+131,G0943.04,12.775,ensure execution,語一致のみ・未承認
+131,G0977.01,7.427,executed,語一致のみ・未承認
+131,G0751.01,7.427,maintained,語一致のみ・未承認
+131,G0917.05,6.734,exists,語一致のみ・未承認
+131,G0943.14,6.734,exists,語一致のみ・未承認
+178,G0998.02,10.092,provided source,語一致のみ・未承認
+178,G0057.01,9.629,code perform,語一致のみ・未承認
+178,G0011.01,7.757,code source,語一致のみ・未承認
+178,G0689.01,7.757,code source,語一致のみ・未承認
+178,G0849.02,7.757,code source,語一致のみ・未承認
+179,G0606.01,6.734,issues,語一致のみ・未承認
+179,G1000.03,6.734,issues,語一致のみ・未承認
+179,G0043.01,4.719,provide,語一致のみ・未承認
+179,G0094.02,4.719,provide,語一致のみ・未承認
+179,G0120.01,4.719,provide,語一致のみ・未承認
+205,G0112.01,16.133,associated contain including,語一致のみ・未承認
+205,G0752.04,15.466,each either known,語一致のみ・未承認
+205,G0904.01,14.221,between data system,語一致のみ・未承認
+205,G0940.03,13.063,development either,語一致のみ・未承認
+205,G0917.05,12.369,either exists,語一致のみ・未承認
+023,G0067.04,10.76,implemented standard,語一致のみ・未承認
+023,G0064.03,10.249,implement standard,語一致のみ・未承認
+023,G0032.03,7.427,components,語一致のみ・未承認
+023,G0109.01,6.734,contained,語一致のみ・未承認
+023,G0992.01,6.734,contained,語一致のみ・未承認
+134,G0904.01,25.05,between data execution independent system,語一致のみ・未承認
+134,G0943.04,24.99,ensure execution loaded needed,語一致のみ・未承認
+134,G0852.01,18.401,rules single source work,語一致のみ・未承認
+134,G0608.01,17.943,first functions place source,語一致のみ・未承認
+134,G0082.01,17.899,checks conditions error,主候補
+219,G0758.05,11.859,decision modified,語一致のみ・未承認
+219,G0603.02,10.727,code condition,語一致のみ・未承認
+219,G0760.01,10.067,modified possible,語一致のみ・未承認
+219,G0761.01,10.067,modified possible,語一致のみ・未承認
+219,G0794.01,9.474,code test,語一致のみ・未承認
+220,G0600.02,14.517,lower than value,語一致のみ・未承認
+220,G0640.02,13.741,needs provide than,語一致のみ・未承認
+220,G0681.01,9.223,cannot than,語一致のみ・未承認
+220,G1012.01,9.223,cannot than,語一致のみ・未承認
+220,G0934.01,9.022,needs than,語一致のみ・未承認
+146,G0071.01,17.804,data including limits,語一致のみ・未承認
+146,G0998.02,15.121,generated made source,語一致のみ・未承認
+146,G0893.03,14.37,code made tools,語一致のみ・未承認
+146,G0875.01,13.245,management through,語一致のみ・未承認
+146,G0098.02,13.171,input same source,語一致のみ・未承認
+206,G0166.01,12.657,developers require,語一致のみ・未承認
+206,G0094.02,8.457,provide used,語一致のみ・未承認
+206,G0749.03,8.457,provide used,語一致のみ・未承認
+206,G0904.01,8.074,data used,語一致のみ・未承認
+206,G0700.01,7.427,auto,語一致のみ・未承認
+032,G0641.01,12.775,higher level,語一致のみ・未承認
+032,G1000.03,12.775,issues lead,語一致のみ・未承認
+032,G0753.02,12.215,follows requirement,語一致のみ・未承認
+032,G0838.01,11.964,perform process,語一致のみ・未承認
+032,G0084.01,7.427,defined,語一致のみ・未承認
+147,G0112.01,11.271,associated including,語一致のみ・未承認
+147,G0071.01,10.377,data including,語一致のみ・未承認
+147,G0116.01,10.172,associated specify,語一致のみ・未承認
+147,G0904.01,8.074,data used,語一致のみ・未承認
+147,G0700.01,7.427,auto,語一致のみ・未承認
+148,G0749.03,22.742,each however information record used,語一致のみ・未承認
+148,G0811.02,20.712,appropriate information license notices,語一致のみ・未承認
+148,G0139.02,19.326,copyright information notices source,主候補
+148,G0758.05,17.394,each following however information,語一致のみ・未承認
+148,G0017.02,15.753,author each title,主候補
+156,G0032.03,7.427,components,語一致のみ・未承認
+156,G1000.03,7.427,security,語一致のみ・未承認
+156,G0071.01,6.041,including,語一致のみ・未承認
+156,G0112.01,6.041,including,語一致のみ・未承認
+156,G0603.02,6.041,including,語一致のみ・未承認
+154,G0738.02,6.734,identify,語一致のみ・未承認
+154,G0990.01,6.734,identify,語一致のみ・未承認
+154,G0012.01,6.329,along,語一致のみ・未承認
+154,G0998.02,6.329,along,語一致のみ・未承認
+154,G1015.04,6.329,along,語一致のみ・未承認
+157,G0064.03,14.093,implement standard system,語一致のみ・未承認
+157,G0943.12,12.013,documentation system systems,語一致のみ・未承認
+157,G1017.02,12.013,documentation system systems,語一致のみ・未承認
+157,G0067.04,10.472,implementation standard,語一致のみ・未承認
+157,G0810.03,10.29,access documentation,語一致のみ・未承認
+159,G1000.03,7.427,security,語一致のみ・未承認
+159,G0564.01,6.734,analysis,語一致のみ・未承認
+159,G0607.01,6.734,analysis,語一致のみ・未承認
+159,G0749.03,6.329,record,語一致のみ・未承認
+159,G0817.03,6.329,record,語一致のみ・未承認
+207,G0123.01,7.427,guidelines,語一致のみ・未承認
+207,G0164.02,7.427,practices,語一致のみ・未承認
+207,G0738.02,6.734,identify,語一致のみ・未承認
+207,G0990.01,6.734,identify,語一致のみ・未承認
+207,G0749.03,6.329,record,語一致のみ・未承認
+185,G0607.01,12.552,analysis static,語一致のみ・未承認
+185,G0571.03,10.249,standard static,語一致のみ・未承認
+185,G0681.01,10.034,code results,語一致のみ・未承認
+185,G0904.01,9.817,data independent,語一致のみ・未承認
+185,G0905.03,9.817,data independent,語一致のみ・未承認
+210,G0732.02,7.427,collection,語一致のみ・未承認
+210,G0738.02,6.734,identify,語一致のみ・未承認
+210,G0990.01,6.734,identify,語一致のみ・未承認
+210,G0078.01,6.734,storage,語一致のみ・未承認
+210,G0087.02,6.734,storage,語一致のみ・未承認
+052,G0749.03,19.797,maintain record recorded,語一致のみ・未承認
+052,G0641.01,12.775,higher level,語一致のみ・未承認
+052,G0165.01,10.322,code design,語一致のみ・未承認
+052,G0103.02,10.172,design system,語一致のみ・未承認
+052,G0904.01,9.884,between system,語一致のみ・未承認
+050,G0749.03,12.369,maintain record,語一致のみ・未承認
+050,G0032.03,7.427,components,語一致のみ・未承認
+050,G0045.01,7.427,established,語一致のみ・未承認
+050,G0817.03,6.329,record,語一致のみ・未承認
+050,G0948.03,6.329,record,語一致のみ・未承認
+051,G0940.02,13.468,missing specifications,語一致のみ・未承認
+051,G0635.03,10.942,based systems,語一致のみ・未承認
+051,G0741.01,7.427,detailed,語一致のみ・未承認
+051,G0832.01,7.427,hardware,語一致のみ・未承認
+051,G0564.01,6.734,analysis,語一致のみ・未承認
+184,G0832.01,11.328,hardware include,語一致のみ・未承認
+184,G0820.03,9.131,contains include,語一致のみ・未承認
+184,G1017.02,7.862,documentation include,語一致のみ・未承認
+184,G0673.01,7.427,assumptions,語一致のみ・未承認
+184,G0581.01,7.427,operator,語一致のみ・未承認
+053,G0751.01,7.427,maintained,語一致のみ・未承認
+053,G0091.01,6.041,documented,語一致のみ・未承認
+053,G0708.03,6.041,documented,語一致のみ・未承認
+053,G0709.01,6.041,documented,語一致のみ・未承認
+053,G0728.01,6.041,documented,語一致のみ・未承認
+054,G0007.01,7.427,addressed,語一致のみ・未承認
+054,G0647.02,7.427,differences,語一致のみ・未承認
+054,G0738.02,6.734,identify,語一致のみ・未承認
+054,G0990.01,6.734,identify,語一致のみ・未承認
+054,G0102.01,6.041,among,語一致のみ・未承認
+055,G0943.04,7.427,ensure,語一致のみ・未承認
+055,G0142.02,7.427,shown,語一致のみ・未承認
+055,G0068.03,6.041,environment,主候補
+055,G0084.01,6.041,environment,語一致のみ・未承認
+055,G0116.01,6.041,environment,語一致のみ・未承認
+057,G0656.04,7.427,addresses,語一致のみ・未承認
+057,G0032.03,7.427,components,語一致のみ・未承認
+057,G0749.03,7.427,recorded,語一致のみ・未承認
+057,G0079.01,6.734,interfaces,語一致のみ・未承認
+057,G0658.02,6.734,interfaces,語一致のみ・未承認
+143,G0904.01,11.117,architecture categories,語一致のみ・未承認
+143,G0980.01,10.865,categories category,語一致のみ・未承認
+143,G0084.01,7.427,defined,語一致のみ・未承認
+143,G0750.01,7.427,review,語一致のみ・未承認
+143,G0027.01,6.734,activities,語一致のみ・未承認
+058,G0749.03,12.369,maintain record,語一致のみ・未承認
+058,G0715.01,10.154,concepts functions,語一致のみ・未承認
+058,G0725.02,10.154,concepts functions,語一致のみ・未承認
+058,G1000.03,7.427,against,語一致のみ・未承認
+058,G0117.02,7.427,coded,語一致のみ・未承認
+060,G0165.01,10.322,code design,語一致のみ・未承認
+060,G1023.02,8.855,code contain,語一致のみ・未承認
+060,G0084.01,7.427,defined,語一致のみ・未承認
+060,G0034.01,7.427,implements,語一致のみ・未承認
+060,G0080.01,6.329,design,語一致のみ・未承認
+061,G0835.05,7.427,methods,語一致のみ・未承認
+061,G0102.01,7.427,select,語一致のみ・未承認
+061,G0139.02,5.23,rules,語一致のみ・未承認
+061,G0826.02,5.23,rules,語一致のみ・未承認
+061,G0846.01,5.23,rules,語一致のみ・未承認
+135,G0607.01,17.899,analysis static tools,主候補
+135,G0078.01,15.629,code during static,語一致のみ・未承認
+135,G0904.01,13.892,data during used,語一致のみ・未承認
+135,G0564.01,12.082,analysis tools,主候補
+135,G0564.02,11.165,tool used,主候補
+062,G0943.14,11.299,errors test,語一致のみ・未承認
+062,G0011.01,9.811,code during,語一致のみ・未承認
+062,G0078.01,9.811,code during,語一致のみ・未承認
+062,G0849.02,9.811,code during,語一致のみ・未承認
+062,G0794.01,9.474,code test,語一致のみ・未承認
+186,G0012.01,6.041,results,語一致のみ・未承認
+186,G0681.01,6.041,results,語一致のみ・未承認
+186,G0700.02,6.041,results,語一致のみ・未承認
+186,G0761.05,6.041,results,語一致のみ・未承認
+186,G0113.01,5.481,needed,語一致のみ・未承認
+063,G0738.02,13.556,each release version,主候補
+063,G0990.01,13.556,each release version,主候補
+063,G0681.01,13.468,correct results,語一致のみ・未承認
+063,G0640.02,11.048,been provide,語一致のみ・未承認
+063,G0012.01,10.172,results version,語一致のみ・未承認
+136,G0564.02,7.427,tool,語一致のみ・未承認
+136,G0749.03,6.041,maintain,語一致のみ・未承認
+136,G0750.01,6.041,maintain,語一致のみ・未承認
+136,G0810.02,6.041,maintain,語一致のみ・未承認
+136,G0891.02,6.041,maintain,語一致のみ・未承認
+065a,G0656.04,7.427,addresses,語一致のみ・未承認
+065a,G0681.01,7.427,correct,語一致のみ・未承認
+065a,G0045.01,7.427,established,語一致のみ・未承認
+065a,G0751.01,7.427,maintained,語一致のみ・未承認
+065a,G0800.01,7.427,scenarios,語一致のみ・未承認
+065b,G0943.14,11.81,fail test,語一致のみ・未承認
+065b,G0749.03,10.172,changes maintain,語一致のみ・未承認
+065b,G0045.01,7.427,established,語一致のみ・未承認
+065b,G0882.01,7.427,respectively,語一致のみ・未承認
+065b,G0855.03,7.427,updated,語一致のみ・未承認
+065c,G0057.01,14.417,code configuration perform,語一致のみ・未承認
+065c,G0943.14,11.299,errors test,語一致のみ・未承認
+065c,G0606.01,10.727,code issues,語一致のみ・未承認
+065c,G0119.01,10.578,specifically system,語一致のみ・未承認
+065c,G0603.02,10.034,code including,語一致のみ・未承認
+065d,G0943.14,11.299,errors test,語一致のみ・未承認
+065d,G0563.01,11.07,creates data,語一致のみ・未承認
+065d,G0904.01,10.154,data during,語一致のみ・未承認
+065d,G0749.03,9.83,each maintain,語一致のみ・未承認
+065d,G0132.01,9.019,contains each,語一致のみ・未承認
+066,G0904.01,19.345,data during execution system,語一致のみ・未承認
+066,G0078.01,11.165,during execution,語一致のみ・未承認
+066,G0943.04,11.165,during execution,語一致のみ・未承認
+066,G0914.01,9.684,data execution,語一致のみ・未承認
+066,G0849.02,9.395,during package,語一致のみ・未承認
+187,G0875.01,13.245,management through,語一致のみ・未承認
+187,G0712.03,10.472,start through,語一致のみ・未承認
+187,G0608.01,9.313,before place,語一致のみ・未承認
+187,G0738.02,6.329,items,語一致のみ・未承認
+187,G0738.03,6.329,items,語一致のみ・未承認
+068,G0749.03,13.756,record recorded,語一致のみ・未承認
+068,G0016.02,7.427,tracking,語一致のみ・未承認
+068,G0161.01,6.734,reports,語一致のみ・未承認
+068,G0633.02,6.734,reports,語一致のみ・未承認
+068,G0817.03,6.329,record,語一致のみ・未承認
+070,G0564.01,12.082,analysis tools,語一致のみ・未承認
+070,G0607.01,12.082,analysis tools,語一致のみ・未承認
+070,G0125.03,6.329,achieve,語一致のみ・未承認
+070,G0640.01,6.329,achieve,語一致のみ・未承認
+070,G0895.02,6.329,achieve,語一致のみ・未承認
+071,G0741.01,11.453,provide specifically,語一致のみ・未承認
+071,G0698.01,7.427,adequate,語一致のみ・未承認
+071,G0007.02,7.427,consistent,語一致のみ・未承認
+071,G0800.01,7.427,scenarios,語一致のみ・未承認
+071,G0119.01,6.734,specifically,語一致のみ・未承認
+073,G0032.03,7.427,components,語一致のみ・未承認
+073,G0640.02,7.427,platform,語一致のみ・未承認
+073,G0031.01,6.734,high,語一致のみ・未承認
+073,G0079.02,6.734,high,語一致のみ・未承認
+073,G0028.04,3.844,system,語一致のみ・未承認
+189,G0940.01,11.964,implemented release,語一致のみ・未承認
+189,G0749.03,11.217,each recorded,語一致のみ・未承認
+189,G0738.02,9.425,each release,語一致のみ・未承認
+189,G0990.01,9.425,each release,語一致のみ・未承認
+189,G0943.04,7.427,ensure,語一致のみ・未承認
+190,G0606.01,10.727,code issues,語一致のみ・未承認
+190,G0681.01,10.034,code results,語一致のみ・未承認
+190,G0078.01,9.341,code execution,語一致のみ・未承認
+190,G1006.02,7.427,potential,語一致のみ・未承認
+190,G0564.02,7.427,tool,語一致のみ・未承認
+191,G1000.03,14.161,issues security,語一致のみ・未承認
+191,G0951.02,12.775,includes produced,語一致のみ・未承認
+191,G0606.01,10.727,code issues,語一致のみ・未承認
+191,G0794.01,9.474,code test,語一致のみ・未承認
+191,G0078.01,9.341,code execution,語一致のみ・未承認
+192,G0105.02,6.734,cause,語一致のみ・未承認
+192,G0833.04,6.734,cause,語一致のみ・未承認
+192,G0562.01,6.734,technique,語一致のみ・未承認
+192,G0819.02,6.734,technique,語一致のみ・未承認
+192,G0701.01,5.818,through,語一致のみ・未承認
+193,G0904.01,13.997,data during system,語一致のみ・未承認
+193,G0943.04,12.552,during loaded,語一致のみ・未承認
+193,G0817.03,12.215,affect configuration,語一致のみ・未承認
+193,G0681.01,11.42,code correct,語一致のみ・未承認
+193,G0893.03,11.42,code operations,語一致のみ・未承認
+211,G0127.02,9.695,accept same,語一致のみ・未承認
+211,G0583.01,9.408,level same,語一致のみ・未承認
+211,G0032.03,7.427,components,語一致のみ・未承認
+211,G0891.02,7.427,embedded,語一致のみ・未承認
+211,G0872.01,5.818,intended,語一致のみ・未承認
+075,G0133.01,7.427,completeness,語一致のみ・未承認
+075,G0034.01,7.427,implements,語一致のみ・未承認
+075,G0893.03,7.427,operations,語一致のみ・未承認
+075,G0027.01,6.734,activities,語一致のみ・未承認
+075,G0719.02,6.734,activities,語一致のみ・未承認
+077,G0943.06,11.81,built provided,語一致のみ・未承認
+077,G0112.01,11.522,built including,語一致のみ・未承認
+077,G0895.02,10.46,appropriate being,語一致のみ・未承認
+077,G0057.01,10.423,configuration perform,語一致のみ・未承認
+077,G0838.01,10.018,perform support,語一致のみ・未承認
+194,G0017.02,10.524,each sign,語一致のみ・未承認
+194,G0673.02,9.83,complete each,語一致のみ・未承認
+194,G0749.03,7.921,changes each,語一致のみ・未承認
+194,G0752.04,7.921,changes each,語一致のみ・未承認
+194,G0017.01,6.734,sign,語一致のみ・未承認
+195,G0749.03,9.779,maintain used,語一致のみ・未承認
+195,G0635.03,6.734,based,語一致のみ・未承認
+195,G0907.02,6.734,based,語一致のみ・未承認
+195,G0750.01,6.041,maintain,語一致のみ・未承認
+195,G0810.02,6.041,maintain,語一致のみ・未承認
+196,G0750.01,7.427,accessing,語一致のみ・未承認
+196,G1000.03,7.427,archive,語一致のみ・未承認
+196,G0796.01,7.427,records,語一致のみ・未承認
+196,G0738.02,6.734,identify,語一致のみ・未承認
+196,G0990.01,6.734,identify,語一致のみ・未承認
+079,G0823.01,10.606,configuration describes,語一致のみ・未承認
+079,G0875.01,7.427,management,語一致のみ・未承認
+079,G0629.01,6.329,been,語一致のみ・未承認
+079,G0640.02,6.329,been,語一致のみ・未承認
+079,G0943.06,6.329,been,語一致のみ・未承認
+080,G0791.01,12.376,change changes follow,語一致のみ・未承認
+080,G0708.03,12.082,documented implementation,語一致のみ・未承認
+080,G0564.02,10.922,before process,語一致のみ・未承認
+080,G0970.02,10.635,before tests,語一致のみ・未承認
+080,G0972.02,10.635,before tests,語一致のみ・未承認
+081,G0564.01,16.213,analysis their tools,語一致のみ・未承認
+081,G0738.02,13.063,identify items,語一致のみ・未承認
+081,G0607.01,12.082,analysis tools,語一致のみ・未承認
+081,G0071.01,10.377,data including,語一致のみ・未承認
+081,G0603.02,10.034,code including,語一致のみ・未承認
+082,G0875.01,13.245,management through,語一致のみ・未承認
+082,G0818.03,10.606,configuration implement,語一致のみ・未承認
+082,G0738.02,10.524,each identify,語一致のみ・未承認
+082,G0990.01,10.524,each identify,語一致のみ・未承認
+082,G0057.01,10.423,configuration perform,語一致のみ・未承認
+083,G0823.01,10.423,configuration status,語一致のみ・未承認
+083,G0835.04,10.423,configuration status,語一致のみ・未承認
+083,G0785.03,7.427,prepare,主候補
+083,G0796.01,7.427,records,主候補
+083,G0738.02,6.329,items,語一致のみ・未承認
+084,G0681.01,13.468,correct results,語一致のみ・未承認
+084,G0738.02,10.46,items version,語一致のみ・未承認
+084,G0057.01,10.423,configuration perform,語一致のみ・未承認
+084,G0012.01,10.172,results version,語一致のみ・未承認
+084,G0738.03,9.479,items them,語一致のみ・未承認
+085,G0838.01,10.018,perform support,主候補
+085,G0084.01,7.427,defined,語一致のみ・未承認
+085,G0943.04,7.427,ensure,主候補
+085,G0080.01,7.427,handling,語一致のみ・未承認
+085,G0670.01,7.427,processing,語一致のみ・未承認
+045,G0012.01,6.041,results,語一致のみ・未承認
+045,G0681.01,6.041,results,語一致のみ・未承認
+045,G0700.02,6.041,results,語一致のみ・未承認
+045,G0761.05,6.041,results,語一致のみ・未承認
+086,G0838.01,11.964,perform process,語一致のみ・未承認
+086,G0875.01,7.427,management,語一致のみ・未承認
+086,G0016.02,7.427,tracking,語一致のみ・未承認
+086,G0027.01,6.734,activities,語一致のみ・未承認
+086,G0719.02,6.734,activities,語一致のみ・未承認
+087,G0057.01,17.056,code over perform,語一致のみ・未承認
+087,G0907.02,11.217,based value,語一致のみ・未承認
+087,G0600.02,10.524,lower value,語一致のみ・未承認
+087,G0165.01,10.322,code design,語一致のみ・未承認
+087,G0758.01,10.118,according each,語一致のみ・未承認
+088,G0712.02,15.088,each reading through,語一致のみ・未承認
+088,G0713.02,15.088,each reading through,語一致のみ・未承認
+088,G0838.01,11.964,perform process,語一致のみ・未承認
+088,G0564.02,11.81,process until,語一致のみ・未承認
+088,G0712.03,11.299,reading through,語一致のみ・未承認
+089,G0749.03,10.118,each record,語一致のみ・未承認
+089,G0796.01,7.427,records,語一致のみ・未承認
+089,G0750.01,7.427,review,語一致のみ・未承認
+089,G0817.03,6.329,record,語一致のみ・未承認
+089,G0948.03,6.329,record,語一致のみ・未承認
+090,G0749.03,18.698,maintain record repository,語一致のみ・未承認
+090,G0750.01,15.52,maintain repository them,語一致のみ・未承認
+090,G0639.01,13.756,submit technical,語一致のみ・未承認
+090,G0875.01,10.578,management them,語一致のみ・未承認
+090,G0704.01,9.479,technical them,語一致のみ・未承認
+093,G0564.01,6.734,analysis,語一致のみ・未承認
+093,G0607.01,6.734,analysis,語一致のみ・未承認
+093,G0091.01,6.041,documented,語一致のみ・未承認
+093,G0708.03,6.041,documented,語一致のみ・未承認
+093,G0709.01,6.041,documented,語一致のみ・未承認
+094,G0758.01,11.048,entities following,語一致のみ・未承認
+094,G0758.05,11.048,entities following,語一致のみ・未承認
+094,G0741.01,9.438,following provide,語一致のみ・未承認
+094,G0940.03,7.427,development,語一致のみ・未承認
+094,G0064.01,7.427,organizations,語一致のみ・未承認
+199,G0943.04,7.427,ensure,語一致のみ・未承認
+199,G0034.02,6.041,functionality,語一致のみ・未承認
+199,G0119.01,6.041,functionality,語一致のみ・未承認
+199,G0120.01,6.041,functionality,語一致のみ・未承認
+199,G0121.02,6.041,functionality,語一致のみ・未承認
+200,G0777.02,7.427,collects,語一致のみ・未承認
+200,G0677.01,7.427,problems,語一致のみ・未承認
+200,G0717.01,6.734,report,語一致のみ・未承認
+200,G0825.03,6.734,report,語一致のみ・未承認
+200,G0161.01,6.734,reports,語一致のみ・未承認
+201,G0749.03,13.468,maintain recorded,語一致のみ・未承認
+201,G0734.02,9.942,include including,語一致のみ・未承認
+201,G0832.01,9.248,include tools,語一致のみ・未承認
+201,G0747.01,7.427,rationale,語一致のみ・未承認
+201,G0071.01,6.041,including,語一致のみ・未承認
+202,G0112.01,11.271,associated including,語一致のみ・未承認
+202,G0818.02,11.165,implement tools,語一致のみ・未承認
+202,G0071.01,10.983,including number,語一致のみ・未承認
+202,G0818.03,10.606,configuration implement,語一致のみ・未承認
+202,G0712.02,10.118,access each,語一致のみ・未承認
+203,G0032.03,7.427,components,語一致のみ・未承認
+203,G0064.03,5.818,implement,語一致のみ・未承認
+203,G0818.02,5.818,implement,語一致のみ・未承認
+203,G0818.03,5.818,implement,語一致のみ・未承認
+203,G0869.01,5.818,implement,語一致のみ・未承認
+204,G0838.01,11.964,perform process,語一致のみ・未承認
+204,G0044.01,7.427,improvement,語一致のみ・未承認
+204,G0076.02,7.427,loop,語一致のみ・未承認
+204,G0706.02,7.427,opportunities,語一致のみ・未承認
+204,G0749.03,7.427,recorded,語一致のみ・未承認
+N001,G0074.02,9.661,space system,語一致のみ・未承認
+N001,G0064.03,8.275,standard system,語一致のみ・未承認
+N001,G0819.01,8.275,standard system,語一致のみ・未承認
+N001,G1018.02,7.837,distribution system,語一致のみ・未承認
+N001,G0754.04,7.427,public,語一致のみ・未承認
+N002,G0758.01,23.169,change changed description following text,語一致のみ・未承認
+N002,G0990.01,19.103,identify minor release,語一致のみ・未承認
+N002,G0758.05,18.553,change changed consider following,語一致のみ・未承認
+N002,G0758.03,16.786,change changed changes section,語一致のみ・未承認
+N002,G0757.02,15.267,change description moved,語一致のみ・未承認
+N003,G0640.02,18.504,been information programs provide,語一致のみ・未承認
+N003,G0736.02,14.987,https information link,語一致のみ・未承認
+N003,G0161.01,14.841,email https programs,語一致のみ・未承認
+N003,G0065.01,14.841,programs published standards,語一致のみ・未承認
+N003,G0080.01,13.063,design facilities,語一致のみ・未承認
+N004,G0758.01,16.384,definitions description list,語一致のみ・未承認
+N004,G0723.02,14.171,additional documentation reference,語一致のみ・未承認
+N004,G0168.03,11.191,list table,語一致のみ・未承認
+N004,G1007.02,11.07,definitions document,語一致のみ・未承認
+N004,G0004.01,10.903,documents list,語一致のみ・未承認
+N005,G0749.03,19.61,each maintain produce used,語一致のみ・未承認
+N005,G0904.01,19.104,between independent system used,語一致のみ・未承認
+N005,G1017.02,17.994,include produce system systems,語一致のみ・未承認
+N005,G0673.02,16.852,containing each vary,語一致のみ・未承認
+N005,G0891.01,16.159,each expected provides,語一致のみ・未承認
+N006,G0161.01,20.275,general https programs reports,語一致のみ・未承認
+N006,G0749.03,16.843,accessible information keep,語一致のみ・未承認
+N006,G0725.02,15.527,apply general section,主候補
+N006,G0758.05,15.157,decision information their,語一致のみ・未承認
+N006,G0064.03,14.604,developing standard system,語一致のみ・未承認
+N007,G0639.01,16.558,patch technical users,語一致のみ・未承認
+N007,G0086.02,15.016,creating general section,語一致のみ・未承認
+N007,G0875.01,14.492,management programs users,語一致のみ・未承認
+N007,G1000.03,13.245,creating security,語一致のみ・未承認
+N007,G0032.03,12.932,reference section users,語一致のみ・未承認
+N008,G0633.01,14.435,conflicts programs system,語一致のみ・未承認
+N008,G0064.03,14.093,implement standard system,語一致のみ・未承認
+N008,G0754.03,13.468,aspects between,語一致のみ・未承認
+N008,G0904.01,13.049,between programs system,語一致のみ・未承認
+N008,G0129.01,12.854,information standard version,語一致のみ・未承認
+N009,G0904.01,20.29,data execution independent modified,語一致のみ・未承認
+N009,G0907.01,17.244,data independent tree,語一致のみ・未承認
+N009,G0112.01,15.925,associated including look,語一致のみ・未承認
+N009,G0914.01,14.626,data execution specific,語一致のみ・未承認
+N009,G0800.02,12.657,associated entity,語一致のみ・未承認
+N010,G0597.03,21.148,containing first second work,語一致のみ・未承認
+N010,G0564.01,17.599,analysis false their,語一致のみ・未承認
+N010,G0716.01,16.906,course model them,語一致のみ・未承認
+N010,G0003.01,16.748,document information official,語一致のみ・未承認
+N010,G0998.02,16.526,distribution include independent them,語一致のみ・未承認
+N011,G0749.03,28.693,change information keep maintain produce used,語一致のみ・未承認
+N011,G0750.01,22.049,change maintain review without,語一致のみ・未承認
+N011,G0608.01,18.424,external function place source,語一致のみ・未承認
+N011,G0904.01,17.399,data independent system used,語一致のみ・未承認
+N011,G0638.01,17.271,part port time,語一致のみ・未承認
+N012,G0904.01,22.88,architecture data independent system used,語一致のみ・未承認
+N012,G1017.02,21.212,allowed include produce system,語一致のみ・未承認
+N012,G1014.01,20.895,remain service services,語一致のみ・未承認
+N012,G0891.01,19.934,directly provides target their,語一致のみ・未承認
+N012,G0073.02,19.826,include resulting system well,語一致のみ・未承認
+N013,G0849.02,26.428,built code during part programs source,語一致のみ・未承認
+N013,G0998.02,23.472,generated include provided source them,語一致のみ・未承認
+N013,G0603.02,22.586,code condition including state,語一致のみ・未承認
+N013,G0904.01,20.9,data during programs system used,語一致のみ・未承認
+N013,G0800.02,20.247,associated available include support,語一致のみ・未承認
+N014,G0911.05,15.52,course purpose system,語一致のみ・未承認
+N014,G0625.01,14.434,purpose used within,語一致のみ・未承認
+N014,G0566.01,12.524,modify system used,語一致のみ・未承認
+N014,G0839.01,11.271,producing system,語一致のみ・未承認
+N014,G0716.01,11.048,course particular,語一致のみ・未承認
+N015,G1017.02,28.453,essential free include produce system systems,語一致のみ・未承認
+N015,G0758.05,17.478,following functions information their,語一致のみ・未承認
+N015,G0904.01,17.459,during same system used,語一致のみ・未承認
+N015,G0839.01,17.159,both same specified system,語一致のみ・未承認
+N015,G0821.01,17.122,causes same time,語一致のみ・未承認
+N016,G0838.01,16.172,part perform process,語一致のみ・未承認
+N016,G0992.02,15.767,classified means part,語一致のみ・未承認
+N016,G0121.01,14.33,programs providing within,語一致のみ・未承認
+N016,G0046.01,14.107,facilities part programs,語一致のみ・未承認
+N016,G0603.02,12.552,condition state,語一致のみ・未承認
+N048,G0119.01,30.409,functionality provides requires system while work,語一致のみ・未承認
+N048,G0064.03,28.647,developing makes objective overall system,語一致のみ・未承認
+N048,G0120.01,20.861,control functionality provide same,語一致のみ・未承認
+N048,G0760.01,18.099,include makes providing them,語一致のみ・未承認
+N048,G0741.01,17.782,answers provide questions,語一致のみ・未承認
+N049,G0064.03,23.129,objective overall specifications system,語一致のみ・未承認
+N049,G0749.03,23.049,below each information keep provide,語一致のみ・未承認
+N049,G0800.02,22.906,associated available describes first,語一致のみ・未承認
+N049,G0754.03,22.523,aspects different made overall,語一致のみ・未承認
+N049,G0943.04,22.464,during execution needed typically,語一致のみ・未承認
+N050,G0904.01,28.788,between data execution independent system used,語一致のみ・未承認
+N050,G0914.01,19.414,data execution specific while,語一致のみ・未承認
+N050,G0749.03,18.575,each provide still used,語一致のみ・未承認
+N050,G0048.02,15.43,require support whether,語一致のみ・未承認
+N050,G0713.04,15.088,address each point,語一致のみ・未承認
+N051,G0749.03,27.037,changes maintain provide record supporting,語一致のみ・未承認
+N051,G0750.01,19.286,maintain providing review,語一致のみ・未承認
+N051,G0943.04,18.256,ensure execution needed,語一致のみ・未承認
+N051,G0807.01,17.782,effort supporting time,語一致のみ・未承認
+N051,G0057.01,16.395,perform possible supporting,語一致のみ・未承認
+N052,G0904.01,25.972,architecture during execution independent system,語一致のみ・未承認
+N052,G0943.04,18.593,during ensure execution,語一致のみ・未承認
+N052,G0800.02,17.645,associated changes function support,語一致のみ・未承認
+N052,G0635.03,17.157,based form support,語一致のみ・未承認
+N052,G0112.01,16.501,associated contains including,語一致のみ・未承認
+N053,G0656.03,20.713,address different essential well,語一致のみ・未承認
+N053,G0120.01,20.101,control interface provide user,語一致のみ・未承認
+N053,G0119.01,19.513,interface provides system user,語一致のみ・未承認
+N053,G0741.01,18.88,accurate detailed provide,語一致のみ・未承認
+N053,G0165.01,17.851,architecture design parts,語一致のみ・未承認
+N054,G0904.01,19.161,architecture between used users,語一致のみ・未承認
+N054,G0850.01,18.424,between important source users,語一致のみ・未承認
+N054,G0607.01,17.899,analysis static tools,語一致のみ・未承認
+N054,G0875.01,17.146,management through users,語一致のみ・未承認
+N054,G0007.02,17.088,consistent important possible,語一致のみ・未承認
+N055,G0064.03,29.235,developing implement objective overall system,語一致のみ・未承認
+N055,G1012.01,25.027,among known many support system,語一致のみ・未承認
+N055,G0754.03,23.622,aspects between functions overall,語一致のみ・未承認
+N055,G0943.04,20.895,dynamic ensure helps,語一致のみ・未承認
+N055,G0656.03,20.756,cases essential information type,語一致のみ・未承認
+N056,G0943.04,30.808,during ensure execution loaded needed,語一致のみ・未承認
+N056,G0904.01,28.565,data during execution independent system used,語一致のみ・未承認
+N056,G0758.05,27.481,because change decision each following while,語一致のみ・未承認
+N056,G0165.01,21.893,code extended first parts,語一致のみ・未承認
+N056,G0914.01,19.414,data execution specific while,語一致のみ・未承認
+N057,G0749.03,20.067,changes each record supporting,語一致のみ・未承認
+N057,G0911.05,16.264,modified programs system their,語一致のみ・未承認
+N057,G0807.01,15.936,each effort supporting,語一致のみ・未承認
+N057,G1006.02,14.723,potential programs their,語一致のみ・未承認
+N057,G0914.01,14.435,modify next programs,語一致のみ・未承認
+N058,G0121.01,35.057,consider mode phased providing running within,語一致のみ・未承認
+N058,G0098.02,24.262,best input place running same,語一致のみ・未承認
+N058,G0681.01,23.535,correct place requires results,語一致のみ・未承認
+N058,G0758.05,23.222,commands consider each functions providing,語一致のみ・未承認
+N058,G0119.01,19.58,mode requires system work,語一致のみ・未承認
+N059,G0943.14,31.848,additional command commands errors ones real,語一致のみ・未承認
+N059,G0821.01,25.625,causes configuration named time write,語一致のみ・未承認
+N059,G0761.05,22.947,above gives messages provided,語一致のみ・未承認
+N059,G0823.01,22.329,configuration named options status write,語一致のみ・未承認
+N059,G0868.02,20.771,before command error failure,語一致のみ・未承認
+N060,G0904.01,40.206,data during execution operating same shared system used,語一致のみ・未承認
+N060,G0914.01,25.199,data execution reboot than while,語一致のみ・未承認
+N060,G0821.01,25.148,causes configuration same time write,語一致のみ・未承認
+N060,G0119.01,21.903,functionality system user while write,語一致のみ・未承認
+N060,G0103.02,20.868,design device error system,語一致のみ・未承認
+N061,G0943.14,28.392,commands else errors exists unknown,語一致のみ・未承認
+N061,G0904.01,27.953,between data files shared system used,語一致のみ・未承認
+N061,G0121.01,20.762,consider interface mode used,語一致のみ・未承認
+N061,G0103.02,20.644,error issue syntax system,語一致のみ・未承認
+N061,G0603.02,20.334,code else including state,語一致のみ・未承認
+N062,G0758.05,25.991,cannot change commands consider functions names,語一致のみ・未承認
+N062,G0868.02,21.618,before error failure problem,語一致のみ・未承認
+N062,G0673.02,19.718,complete data single than,語一致のみ・未承認
+N062,G0073.02,19.275,error failing name system,語一致のみ・未承認
+N062,G0082.01,18.41,checks detect error,語一致のみ・未承認
+N063,G0057.01,28.578,code configuration over paths perform,語一致のみ・未承認
+N063,G0904.01,22.2,data during files operating system,語一致のみ・未承認
+N063,G0943.14,20.66,being errors test version,語一致のみ・未承認
+N063,G0689.01,20.532,application code documents source,語一致のみ・未承認
+N063,G0079.02,19.997,files high interface level,語一致のみ・未承認
+N064,G0943.14,31.982,being command commands errors test unknown,語一致のみ・未承認
+N064,G0119.01,29.901,interface mode provides system user work,語一致のみ・未承認
+N064,G0758.05,25.385,commands consider each functions information names,語一致のみ・未承認
+N064,G0777.02,23.906,describe entry formats function variable,語一致のみ・未承認
+N064,G0080.01,23.004,design function handling interface,語一致のみ・未承認
+N065,G0943.14,28.004,command commands errors exists unknown,語一致のみ・未承認
+N065,G0121.01,27.496,consider console interface mode used,語一致のみ・未承認
+N065,G0098.02,27.432,error input layout messages screen,語一致のみ・未承認
+N065,G0904.01,23.083,data during execution system used,語一致のみ・未承認
+N065,G0119.01,22.254,console interface mode system,語一致のみ・未承認
+SASS-01,G0084.01,7.427,defined,語一致のみ・未承認
+SASS-01,G0027.01,6.734,activities,語一致のみ・未承認
+SASS-01,G0719.02,6.734,activities,語一致のみ・未承認
+SASS-01,G0125.03,6.329,table,語一致のみ・未承認
+SASS-01,G0168.03,6.329,table,語一致のみ・未承認
+4.5a,G0750.01,7.427,review,語一致のみ・未承認
+4.5a,G0034.01,4.431,standard,語一致のみ・未承認
+4.5a,G0035.01,4.431,standard,語一致のみ・未承認
+4.5a,G0048.02,4.431,standard,語一致のみ・未承認
+4.5a,G0055.03,4.431,standard,語一致のみ・未承認
+4.4.2.1,G0904.01,15.232,between execution system,語一致のみ・未承認
+4.4.2.1,G0713.04,15.088,address each point,語一致のみ・未承認
+4.4.2.1,G0066.01,13.574,follow specific system,語一致のみ・未承認
+4.4.2.1,G0708.02,12.082,highest level,語一致のみ・未承認
+4.4.2.1,G1017.02,11.271,priority system,語一致のみ・未承認
+4.4.2.2,G0904.01,13.623,between system used,語一致のみ・未承認
+4.4.2.2,G0564.02,11.165,tool used,語一致のみ・未承認
+4.4.2.2,G1018.02,10.172,scope system,語一致のみ・未承認
+4.4.2.2,G0709.01,9.884,documented system,語一致のみ・未承認
+4.4.2.2,G0566.01,7.582,system used,語一致のみ・未承認
+4.4.2.3,G0750.01,7.427,review,語一致のみ・未承認
+4.4.2.3,G0639.01,6.329,technical,語一致のみ・未承認
+4.4.2.3,G0704.01,6.329,technical,語一致のみ・未承認
+4.4.2.3,G0795.01,6.329,technical,語一致のみ・未承認
+4.4.2.4,G0912.01,14.605,data independent while,語一致のみ・未承認
+4.4.2.4,G0750.01,13.756,review still,語一致のみ・未承認
+4.4.2.4,G0943.06,12.657,been provided,語一致のみ・未承認
+4.4.2.4,G0761.05,12.369,provided results,語一致のみ・未承認
+4.4.2.4,G0998.02,11.81,independent provided,語一致のみ・未承認
+4.4.2.5,G0807.01,17.782,effort supporting time,語一致のみ・未承認
+4.4.2.5,G0749.03,14.668,changes provide supporting,語一致のみ・未承認
+4.4.2.5,G0761.05,11.859,providing results,語一致のみ・未承認
+4.4.2.5,G0721.01,11.676,future possible,語一致のみ・未承認
+4.4.2.5,G0943.09,11.522,includes needed,語一致のみ・未承認
+4.4.2.6,G0126.02,10.537,allow provide,語一致のみ・未承認
+4.4.2.6,G0962.03,10.537,allow provide,語一致のみ・未承認
+4.4.2.6,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.6,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.6,G0006.01,7.427,minimum,語一致のみ・未承認
+4.4.2.7,G0739.01,12.146,items note,語一致のみ・未承認
+4.4.2.7,G0564.01,10.865,analysis their,語一致のみ・未承認
+4.4.2.7,G1018.02,10.172,scope system,語一致のみ・未承認
+4.4.2.7,G0709.01,9.884,documented system,語一致のみ・未承認
+4.4.2.7,G0625.01,9.479,their within,語一致のみ・未承認
+4.4.2.8,G0749.03,12.369,maintain record,語一致のみ・未承認
+4.4.2.8,G0810.02,11.859,maintain note,語一致のみ・未承認
+4.4.2.8,G0044.01,7.427,improvement,語一致のみ・未承認
+4.4.2.8,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.8,G0738.02,6.734,identify,語一致のみ・未承認
+4.4.2.9,G1000.03,7.427,against,語一致のみ・未承認
+4.4.2.9,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.9,G0064.01,7.427,organizations,語一致のみ・未承認
+4.4.2.9,G0027.01,6.734,activities,語一致のみ・未承認
+4.4.2.9,G0719.02,6.734,activities,語一致のみ・未承認
+4.4.2.10,G0940.03,7.427,development,語一致のみ・未承認
+4.4.2.10,G1006.02,7.427,potential,語一致のみ・未承認
+4.4.2.10,G0564.01,6.734,analysis,語一致のみ・未承認
+4.4.2.10,G0607.01,6.734,analysis,語一致のみ・未承認
+4.4.2.10,G0561.01,6.329,effort,語一致のみ・未承認
+4.4.2.11,G0940.03,7.427,development,語一致のみ・未承認
+4.4.2.11,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.11,G0064.01,7.427,organizations,語一致のみ・未承認
+4.4.2.11,G0738.02,6.734,identify,語一致のみ・未承認
+4.4.2.11,G0990.01,6.734,identify,語一致のみ・未承認
+4.4.2.12,G0940.03,7.427,development,語一致のみ・未承認
+4.4.2.12,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.12,G0064.01,7.427,organizations,語一致のみ・未承認
+4.4.2.12,G0738.02,6.734,identify,語一致のみ・未承認
+4.4.2.12,G0990.01,6.734,identify,語一致のみ・未承認
+4.4.2.13,G0034.01,7.427,implements,語一致のみ・未承認
+4.4.2.13,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.13,G0064.01,7.427,organizations,語一致のみ・未承認
+4.4.2.13,G0821.02,6.041,listed,語一致のみ・未承認
+4.4.2.13,G0898.01,6.041,listed,語一致のみ・未承認
+4.4.2.14,G0904.01,16.647,during execution independent,語一致のみ・未承認
+4.4.2.14,G0078.01,11.165,during execution,語一致のみ・未承認
+4.4.2.14,G0943.04,11.165,during execution,語一致のみ・未承認
+4.4.2.14,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.14,G0064.01,7.427,organizations,語一致のみ・未承認
+4.4.2.15,G0007.01,7.427,addressed,語一致のみ・未承認
+4.4.2.15,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.15,G0606.01,6.734,issues,語一致のみ・未承認
+4.4.2.15,G1000.03,6.734,issues,語一致のみ・未承認
+4.4.2.16,G0593.01,9.248,function within,語一致のみ・未承認
+4.4.2.16,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.16,G0689.01,6.734,application,語一致のみ・未承認
+4.4.2.16,G0930.03,6.734,application,語一致のみ・未承認
+4.4.2.16,G0635.03,6.041,form,語一致のみ・未承認
+4.4.2.17,G0864.01,11.42,related user,語一致のみ・未承認
+4.4.2.17,G0739.01,10.322,items user,語一致のみ・未承認
+4.4.2.17,G0120.01,9.341,cases user,語一致のみ・未承認
+4.4.2.17,G0904.01,9.325,architecture system,語一致のみ・未承認
+4.4.2.17,G0738.01,9.223,contains user,語一致のみ・未承認
+4.4.2.18,G0658.03,8.18,functions system,語一致のみ・未承認
+4.4.2.18,G1005.02,7.427,computing,語一致のみ・未承認
+4.4.2.18,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.18,G0893.03,7.427,operations,語一致のみ・未承認
+4.4.2.18,G0864.01,7.427,related,語一致のみ・未承認
+4.4.2.19,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.19,G0012.01,6.041,results,語一致のみ・未承認
+4.4.2.19,G0681.01,6.041,results,語一致のみ・未承認
+4.4.2.19,G0700.02,6.041,results,語一致のみ・未承認
+4.4.2.19,G0761.05,6.041,results,語一致のみ・未承認
+4.4.2.20,G0821.01,7.427,causes,語一致のみ・未承認
+4.4.2.20,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.20,G0635.03,6.734,based,語一致のみ・未承認
+4.4.2.20,G0907.02,6.734,based,語一致のみ・未承認
+4.4.2.20,G0689.03,6.041,contributors,語一致のみ・未承認
+4.4.2.21,G0967.05,7.427,appropriately,語一致のみ・未承認
+4.4.2.21,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.21,G0875.01,7.427,management,語一致のみ・未承認
+4.4.2.21,G0064.01,7.427,organizations,語一致のみ・未承認
+4.4.2.21,G1000.03,7.427,security,語一致のみ・未承認
+4.4.2.22,G0119.01,19.513,interface provides system user,語一致のみ・未承認
+4.4.2.22,G0842.02,10.172,operation system,語一致のみ・未承認
+4.4.2.22,G1018.02,10.172,scope system,語一致のみ・未承認
+4.4.2.22,G0904.01,9.884,between system,語一致のみ・未承認
+4.4.2.22,G0739.01,9.811,note user,語一致のみ・未承認
+4.4.2.23,G0119.01,19.513,interface provides system user,語一致のみ・未承認
+4.4.2.23,G1017.02,14.38,essential system systems,語一致のみ・未承認
+4.4.2.23,G0120.01,14.06,interface provide user,語一致のみ・未承認
+4.4.2.23,G0712.02,12.146,access through,語一致のみ・未承認
+4.4.2.23,G0810.03,12.146,access note,語一致のみ・未承認
+4.4.2.24,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.24,G0028.04,3.844,system,語一致のみ・未承認
+4.4.2.24,G0032.02,3.844,system,語一致のみ・未承認
+4.4.2.24,G0034.03,3.844,system,語一致のみ・未承認
+4.4.2.24,G0064.03,3.844,system,語一致のみ・未承認
+4.4.2.25,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.25,G0082.01,5.818,conditions,語一致のみ・未承認
+4.4.2.25,G0621.01,5.818,conditions,語一致のみ・未承認
+4.4.2.25,G0758.04,5.818,conditions,語一致のみ・未承認
+4.4.2.25,G0798.02,5.818,conditions,語一致のみ・未承認
+4.4.2.26,G0007.02,12.369,consistent possible,語一致のみ・未承認
+4.4.2.26,G0754.03,11.859,between overall,語一致のみ・未承認
+4.4.2.26,G0895.02,10.172,desired system,語一致のみ・未承認
+4.4.2.26,G1018.02,10.172,scope system,語一致のみ・未承認
+4.4.2.26,G0904.01,9.884,between system,語一致のみ・未承認
+4.4.2.27,G0119.01,14.165,provides system user,語一致のみ・未承認
+4.4.2.27,G0739.01,9.811,note user,語一致のみ・未承認
+4.4.2.27,G0064.03,9.661,implement system,語一致のみ・未承認
+4.4.2.27,G0818.03,9.661,implement system,語一致のみ・未承認
+4.4.2.27,G0904.01,9.325,architecture system,語一致のみ・未承認
+4.4.2.28,G0165.01,17.851,architecture design parts,語一致のみ・未承認
+4.4.2.28,G0904.01,15.366,architecture between system,語一致のみ・未承認
+4.4.2.28,G0741.01,14.161,accurate detailed,語一致のみ・未承認
+4.4.2.28,G0895.02,10.578,behave system,語一致のみ・未承認
+4.4.2.28,G0754.03,10.29,between different,語一致のみ・未承認
+4.4.2.29,G0904.01,15.423,architecture between users,語一致のみ・未承認
+4.4.2.29,G0850.01,14.661,between important users,語一致のみ・未承認
+4.4.2.29,G0741.01,14.161,accurate detailed,語一致のみ・未承認
+4.4.2.29,G0583.01,12.775,level operators,語一致のみ・未承認
+4.4.2.29,G0007.02,12.146,consistent important,語一致のみ・未承認
+4.4.2.30,G0112.01,11.271,associated including,語一致のみ・未承認
+4.4.2.30,G0032.03,7.427,components,語一致のみ・未承認
+4.4.2.30,G0007.02,7.427,consistent,語一致のみ・未承認
+4.4.2.30,G0681.01,7.427,correct,語一致のみ・未承認
+4.4.2.30,G0741.01,7.427,detailed,語一致のみ・未承認
+4.4.2.31,G0165.01,9.474,architecture code,語一致のみ・未承認
+4.4.2.31,G0007.02,7.427,consistent,語一致のみ・未承認
+4.4.2.31,G0599.02,6.041,complete,語一致のみ・未承認
+4.4.2.31,G0673.02,6.041,complete,語一致のみ・未承認
+4.4.2.31,G0677.01,6.041,complete,語一致のみ・未承認
+4.4.2.32,G0755.01,9.341,best code,語一致のみ・未承認
+4.4.2.32,G0164.02,7.427,practices,語一致のみ・未承認
+4.4.2.32,G0031.01,5.348,best,主候補
+4.4.2.32,G0044.01,5.348,best,語一致のみ・未承認
+4.4.2.32,G0098.02,5.348,best,語一致のみ・未承認
+4.4.2.33,G0998.02,10.092,generated source,語一致のみ・未承認
+4.4.2.33,G0951.02,9.804,includes source,語一致のみ・未承認
+4.4.2.33,G0011.01,7.757,code source,語一致のみ・未承認
+4.4.2.33,G0689.01,7.757,code source,語一致のみ・未承認
+4.4.2.33,G0849.02,7.757,code source,語一致のみ・未承認
+4.4.2.34,G0096.01,8.994,appropriate source,語一致のみ・未承認
+4.4.2.34,G0758.07,7.502,source used,語一致のみ・未承認
+4.4.2.34,G1000.03,7.427,security,語一致のみ・未承認
+4.4.2.34,G0071.01,6.041,including,語一致のみ・未承認
+4.4.2.34,G0112.01,6.041,including,語一致のみ・未承認
+4.4.2.35,G1000.03,7.427,security,語一致のみ・未承認
+4.4.2.35,G0007.02,4.942,possible,語一致のみ・未承認
+4.4.2.35,G0057.01,4.942,possible,語一致のみ・未承認
+4.4.2.35,G0597.01,4.942,possible,語一致のみ・未承認
+4.4.2.35,G0597.03,4.942,possible,語一致のみ・未承認
+4.4.2.36,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.36,G0034.01,7.427,implements,語一致のみ・未承認
+4.4.2.36,G1000.03,7.427,security,語一致のみ・未承認
+4.4.2.37,G0607.01,17.899,analysis static tools,語一致のみ・未承認
+4.4.2.37,G0564.01,12.082,analysis tools,語一致のみ・未承認
+4.4.2.37,G0564.02,10.067,process used,語一致のみ・未承認
+4.4.2.37,G0603.02,10.034,code including,語一致のみ・未承認
+4.4.2.37,G0681.01,10.034,code results,語一致のみ・未承認
+4.4.2.38,G0007.02,7.427,consistent,語一致のみ・未承認
+4.4.2.38,G0681.01,7.427,correct,語一致のみ・未承認
+4.4.2.38,G0068.01,6.734,units,語一致のみ・未承認
+4.4.2.38,G0068.02,6.734,units,語一致のみ・未承認
+4.4.2.38,G0080.01,6.329,design,語一致のみ・未承認
+4.4.2.39,G1012.01,20.644,among known many system,語一致のみ・未承認
+4.4.2.39,G0904.01,19.664,between others system used,語一致のみ・未承認
+4.4.2.39,G0754.03,19.286,aspects between overall,語一致のみ・未承認
+4.4.2.39,G0064.03,15.479,implement overall system,語一致のみ・未承認
+4.4.2.39,G0103.02,14.891,design important system,語一致のみ・未承認
+4.4.2.40,G0681.01,11.42,code correct,語一致のみ・未承認
+4.4.2.40,G0165.01,10.322,code design,語一致のみ・未承認
+4.4.2.40,G0103.02,10.172,design system,語一致のみ・未承認
+4.4.2.40,G0603.02,10.034,code including,語一致のみ・未承認
+4.4.2.40,G0758.03,9.684,cases functions,語一致のみ・未承認
+4.4.2.41,G0681.01,11.42,code correct,語一致のみ・未承認
+4.4.2.41,G0754.03,10.377,between functions,語一致のみ・未承認
+4.4.2.41,G0165.01,10.322,code design,語一致のみ・未承認
+4.4.2.41,G0103.02,10.172,design system,語一致のみ・未承認
+4.4.2.41,G0904.01,9.884,between system,語一致のみ・未承認
+4.4.2.42,G0112.01,10.092,associated contain,語一致のみ・未承認
+4.4.2.42,G0800.02,9.613,associated support,語一致のみ・未承認
+4.4.2.42,G0064.03,7.427,objective,語一致のみ・未承認
+4.4.2.42,G0080.01,6.329,design,語一致のみ・未承認
+4.4.2.42,G0103.02,6.329,design,語一致のみ・未承認
+4.4.2.43,G1018.02,11.839,include system what,語一致のみ・未承認
+4.4.2.43,G0629.02,11.453,meaning state,語一致のみ・未承認
+4.4.2.43,G0034.02,11.389,includes within,語一致のみ・未承認
+4.4.2.43,G0116.01,11.271,associated environment,語一致のみ・未承認
+4.4.2.43,G0895.02,10.172,desired system,語一致のみ・未承認
+4.4.2.44,G0943.04,7.427,ensure,語一致のみ・未承認
+4.4.2.44,G1000.03,7.427,security,語一致のみ・未承認
+4.4.2.44,G0970.01,6.041,tests,語一致のみ・未承認
+4.4.2.44,G0970.02,6.041,tests,語一致のみ・未承認
+4.4.2.44,G0972.01,6.041,tests,語一致のみ・未承認
+4.4.2.45,G0681.01,10.034,code results,語一致のみ・未承認
+4.4.2.45,G0078.01,9.341,code execution,語一致のみ・未承認
+4.4.2.45,G0564.01,6.734,analysis,語一致のみ・未承認
+4.4.2.45,G0607.01,6.734,analysis,語一致のみ・未承認
+4.4.2.45,G0012.01,6.041,results,語一致のみ・未承認
+4.4.2.46,G0712.02,9.607,each through,語一致のみ・未承認
+4.4.2.46,G0713.02,9.607,each through,語一致のみ・未承認
+4.4.2.46,G0105.02,6.734,cause,語一致のみ・未承認
+4.4.2.46,G0833.04,6.734,cause,語一致のみ・未承認
+4.4.2.46,G0562.01,6.734,technique,語一致のみ・未承認
+4.4.2.47,G0632.01,10.578,loaded system,語一致のみ・未承認
+4.4.2.47,G0904.01,8.18,data system,語一致のみ・未承認
+4.4.2.47,G0943.04,6.734,loaded,語一致のみ・未承認
+4.4.2.47,G0970.01,6.041,tests,語一致のみ・未承認
+4.4.2.47,G0970.02,6.041,tests,語一致のみ・未承認
+4.4.2.48,G0109.03,5.23,associated,語一致のみ・未承認
+4.4.2.48,G0111.02,5.23,associated,語一致のみ・未承認
+4.4.2.48,G0112.01,5.23,associated,語一致のみ・未承認
+4.4.2.48,G0114.01,5.23,associated,語一致のみ・未承認
+4.4.2.48,G0116.01,5.23,associated,語一致のみ・未承認
+4.4.2.49,G0119.01,19.02,provides system while work,語一致のみ・未承認
+4.4.2.49,G0754.03,17.655,change changes different overall,語一致のみ・未承認
+4.4.2.49,G0753.01,14.36,change complete entry,語一致のみ・未承認
+4.4.2.49,G0012.01,14.283,because different results,語一致のみ・未承認
+4.4.2.49,G0842.02,14.165,because operation system,語一致のみ・未承認
+4.5b,G0911.05,13.099,modified system their,語一致のみ・未承認
+4.5b,G0168.03,9.479,their update,語一致のみ・未承認
+4.5b,G0754.03,9.256,changes modified,語一致のみ・未承認
+4.5b,G0758.05,9.256,modified their,語一致のみ・未承認
+4.5b,G0891.02,9.256,modified their,語一致のみ・未承認

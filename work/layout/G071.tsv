@@ -1,0 +1,51 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	67
+147.6	681.7	522.0	10.0	needed. One way to do this is by means of an installdirs target as described
+147.6	668.9	177.9	9.7	below.
+147.6	653.0	522.0	10.0	Use ‘-’ before any command for installing a man page, so that make will ignore
+147.6	640.1	522.0	9.7	any errors. This is in case there are systems that don’t have the Unix man page
+147.6	627.0	301.4	9.7	documentation system installed.
+147.6	611.0	522.0	10.0	The way to install Info files is to copy them into $(infodir) with $(INSTALL_
+147.6	597.9	522.0	10.0	DATA) (see Section 7.2.3 [Command Variables], page 59), and then run the
+147.6	584.7	522.0	10.0	install-info program if it is present. install-info is a program that edits
+147.6	571.6	522.0	10.0	the Info dir file to add or update the menu entry for the given Info file; it is
+147.6	558.7	281.6	9.7	part of the Texinfo package.
+147.6	543.1	522.0	9.7	Here is a sample rule to install an Info file that also tries to handle some
+147.6	529.7	448.5	10.0	additional situations, such as install-info not being present.
+176.4	517.2	350.6	7.5	do-install-info: foo.info installdirs
+214.1	506.7	294.1	7.5	$(NORMAL_INSTALL)
+176.4	496.3	383.5	7.5	# Prefer an info file in . to one in srcdir.
+214.1	485.8	364.7	7.5	if test -f foo.info; then d=.; \
+218.8	475.4	336.4	7.5	else d="$(srcdir)"; fi; \
+214.1	464.9	355.3	7.5	$(INSTALL_DATA) $$d/foo.info \
+223.5	454.4	369.4	7.5	"$(DESTDIR)$(infodir)/foo.info"
+176.4	444.0	350.6	7.5	# Run install-info only if it exists.
+176.4	433.5	402.4	7.5	# Use ’if’ instead of just prepending ’-’ to the
+176.4	423.0	411.8	7.5	# line so we notice real errors from install-info.
+176.4	412.6	392.9	7.5	# Use ’$(SHELL) -c’ because some shells do not
+176.4	402.1	416.5	7.5	# fail gracefully when there is an unknown command.
+214.1	391.7	284.7	7.5	$(POST_INSTALL)
+214.1	381.2	407.1	7.5	if $(SHELL) -c ’install-info --version’ \
+228.2	370.7	336.4	7.5	>/dev/null 2>&1; then \
+223.5	360.3	468.3	7.5	install-info --dir-file="$(DESTDIR)$(infodir)/dir" \
+284.7	349.8	444.7	7.5	"$(DESTDIR)$(infodir)/foo.info"; \
+214.1	339.4	275.3	7.5	else true; fi
+147.6	323.3	522.0	10.0	When writing the install target, you must classify all the commands into
+147.6	310.5	522.0	9.7	three categories: normal ones, pre-installation commands and post-installation
+147.6	297.3	477.8	9.7	commands. See Section 7.2.7 [Install Command Categories], page 71.
+90.0	279.0	164.8	10.0	‘install-html’
+90.0	265.8	159.1	10.0	‘install-pdf’
+90.0	252.7	153.3	10.0	‘install-ps’
+147.6	239.8	522.0	9.7	These targets install documentation in formats other than Info; they’re intended
+147.6	226.7	522.0	9.7	to be called explicitly by the person installing the package, if that format is
+147.6	213.2	522.0	10.0	desired. GNU prefers Info files, so these must be installed by the install
+147.6	200.4	179.1	9.7	target.
+147.6	184.7	522.0	9.7	When you have many documentation files to install, we recommend that you
+147.6	171.6	522.0	9.7	avoid collisions and clutter by arranging for these targets to install in subdi-
+147.6	158.1	522.0	10.0	rectories of the appropriate installation directory, such as htmldir. As one
+147.6	145.3	522.0	9.7	example, if your package has multiple manuals, and you wish to install HTML
+147.6	131.8	522.0	10.0	documentation with many files (such as the “split” mode output by makeinfo
+147.6	118.7	522.0	10.0	--html), you’ll certainly want to use subdirectories, or two nodes with the same
+147.6	105.8	396.0	9.7	name in different manuals will overwrite each other.
+147.6	89.9	521.8	10.0	Please make these install-format targets invoke the commands for the format
+147.6	77.1	401.6	9.7	target, for example, by making format a dependency.

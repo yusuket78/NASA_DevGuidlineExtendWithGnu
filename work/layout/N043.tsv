@@ -1,0 +1,68 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	5.1.4 
+77.4	400.6	101.4	13.3	5.1.5 
+77.4	275.9	101.4	13.3	5.1.6 
+77.4	230.3	101.4	13.3	5.1.7 
+77.4	160.8	101.4	13.3	5.1.8 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	081 
+168.4	483.9	395.6	13.3	The project manager shall identify the software
+168.4	470.1	403.4	13.3	configuration items (e.g., software records, code,
+168.4	456.3	400.3	13.3	data, tools, models, scripts) and their versions to
+168.4	442.5	305.2	13.3	be controlled for the project.
+419.5	483.9	632.7	13.3	1. Confirm that the project has identified the
+419.5	470.1	628.1	13.3	configuration items and their versions to be
+419.5	456.3	471.1	13.3	controlled.
+419.5	442.5	662.6	13.3	2. Assess that the software safety-critical items are
+419.5	428.7	673.4	13.3	configuration managed, including hazard reports and
+419.5	414.8	492.8	13.3	safety analysis.
+131.2	400.6	149.2	13.3	082 
+168.4	400.6	358.6	13.3	The project manager shall establish and
+168.4	386.8	290.9	13.3	implement procedures to:
+168.4	373.0	398.9	13.3	a. Designate the levels of control through which
+168.4	359.2	386.6	13.3	each identified software configuration item is
+168.4	345.4	247.2	13.3	required to pass.
+168.4	331.6	407.3	13.3	b. Identify the persons or groups with authority to
+168.4	317.8	257.5	13.3	authorize changes.
+168.4	304.0	406.5	13.3	c. Identify the persons or groups to make changes
+168.4	290.2	231.2	13.3	at each level.
+419.5	400.6	669.7	13.3	1. Confirm that software assurance has participation
+419.5	386.8	559.5	13.3	in software control activities.
+419.5	373.0	634.3	13.3	2. Perform an audit against the configuration
+419.5	359.2	664.7	13.3	management procedures to confirm that the project
+419.5	345.4	588.0	13.3	follows the established procedures.
+131.2	275.9	149.2	13.3	083 
+168.4	275.9	397.5	13.3	The project manager shall prepare and maintain
+168.4	262.1	389.6	13.3	records of the configuration status of software
+168.4	248.3	264.9	13.3	configuration items.
+419.5	275.9	665.7	13.3	1. Confirm that the project maintains records of the
+419.5	262.1	644.7	13.3	configuration status of the configuration items.
+131.2	230.3	149.2	13.3	084 
+168.4	230.3	379.2	13.3	The project manager shall perform software
+168.4	216.5	381.8	13.3	configuration audits to determine the correct
+168.4	202.7	395.6	13.3	version of the software configuration items and
+168.4	188.9	407.6	13.3	verify that they conform to the records that define
+168.4	175.1	195.4	13.3	them.
+419.5	230.3	644.3	13.3	1. Confirm that the project manager performed
+419.5	216.5	677.1	13.3	software configuration audits to determine the correct
+419.5	202.7	678.3	13.3	version of the software configuration items and verify
+419.5	188.9	659.0	13.3	that the results of the audit conform to the records
+419.5	175.1	500.4	13.3	that define them.
+131.2	160.8	149.2	13.3	085 
+168.4	160.8	358.6	13.3	The project manager shall establish and
+168.4	146.9	398.6	13.3	implement procedures for the storage, handling,
+168.4	133.1	403.2	13.3	delivery, release, and maintenance of deliverable
+168.4	119.3	256.9	13.3	software products.
+419.5	160.8	674.7	13.3	1. Confirm that the project establishes procedures for
+419.5	146.9	674.3	13.3	storage, processing, distribution, release, and support
+419.5	133.1	577.3	13.3	of deliverable software products.
+419.5	119.3	656.7	13.3	2. Perform audits on the project to ensure that the
+419.5	105.5	659.8	13.3	project follows defined procedures for deliverable
+419.5	91.8	508.0	13.3	software products.
+376.0	26.6	416.0	13.3	43 of 65

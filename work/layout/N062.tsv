@@ -1,0 +1,58 @@
+69.0	708.0	163.4	11.0	Software Cause Areas
+69.0	696.5	118.7	11.0	to Consider
+69.0	579.9	166.5	11.0	Fault tolerance and fault
+69.0	568.5	146.0	11.0	management errors
+69.0	173.4	171.8	11.0	Software processes errors 
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+183.3	708.0	294.8	11.0	Potential Software Causes
+183.3	684.0	368.5	11.0	41. Incomplete or missing software stress test
+183.3	672.5	427.0	11.0	42. Errors in the data dictionary or data dictionary processes
+183.3	660.9	301.3	11.0	43. Confusing feature names
+183.3	649.5	365.8	11.0	44. More than one name for the same feature
+183.3	638.0	296.3	11.0	45. Repeated code modules
+183.3	626.5	336.3	11.0	46. Failure to initialize a loop-control
+183.3	615.0	374.8	11.0	47. Failure to initialize (or reinitialize) pointers
+183.3	603.5	376.3	11.0	48. Failure to initialize (or reinitialize) registers
+183.3	591.9	286.8	11.0	49. Failure to clear a flag
+183.3	579.9	329.7	11.0	1. Missing software error handling
+183.3	568.5	364.8	11.0	2. Missing or incorrect fault detection logic
+183.3	557.0	363.1	11.0	3. Missing or incorrect fault recovery logic
+183.3	544.5	443.6	11.0	4. Problems with the execution of emergency safing operations
+183.3	532.2	438.0	11.0	5. Failure to halt all hazard functions after an interlock failure
+183.3	519.8	533.9	11.0	6. The software cannot respond to an off-nominal condition within the time needed to
+201.3	508.3	308.0	11.0	prevent a hazardous event.
+183.3	496.8	324.8	11.0	7. Common mode software faults
+219.3	485.2	360.4	11.0	o Lack of backup flight software
+219.3	473.7	346.8	11.0	o Lack of dissimilar software
+219.3	462.2	386.0	11.0	o Lack of dissimilar control algorithms
+183.3	450.7	391.6	11.0	8. A hazard causal factor occurrence isn't detected
+219.3	438.3	495.5	11.0	o Software fails to sense a change in the condition of the hardware
+219.3	426.0	345.0	11.0	o Failure to detect a problem
+219.3	413.5	503.2	11.0	o Failure to detect and react to a system failure (Examples of system
+237.3	401.1	529.9	11.0	failures: Aural Warning System Failure, Communication System Failure,
+237.3	388.6	523.3	11.0	Facility Fire and Gas Detection System Failure, Critical Sensor Failure,
+237.3	376.3	504.0	11.0	Facility Control System Failure, Control System Failure, Common
+237.3	363.9	333.9	11.0	Control System Failure)
+183.3	351.4	383.2	11.0	9. False positives in Fault Detection Algorithms
+183.3	339.1	506.6	11.0	10. Failure to perform prerequisite checks before the execution of safety-critical
+201.3	326.6	284.0	11.0	software commands.
+219.3	314.2	406.9	11.0	o Failure to verify operator input commands
+183.3	302.7	414.1	11.0	11. Failure to terminate/complete process in a given time
+183.3	291.2	464.9	11.0	12. Memory corruption, critical data variables overwritten in memory
+183.3	279.8	453.4	11.0	13. Single or double event upset/bit flip or Hardware induced error
+183.3	268.3	358.5	11.0	14. Incorrect interfaces, errors in interfaces
+183.3	256.7	315.6	11.0	15. Missing self-test capabilities
+183.3	245.2	367.9	11.0	16. Failing to consider stress on the hardware
+183.3	233.7	321.3	11.0	17. Incomplete end-to-end testing
+183.3	222.2	368.5	11.0	18. Incomplete or missing software stress test
+183.3	210.8	427.0	11.0	19. Errors in the data dictionary or data dictionary processes
+183.3	199.2	501.4	11.0	20. Failure to provide or ensure secure access for input data, commanding, and
+201.3	185.5	296.3	13.3	software modifications.
+187.8	173.4	490.4	11.0	1. Failure to implement software development processes or implementing
+205.8	161.9	289.9	11.0	inadequate processes
+187.8	150.4	410.8	11.0	2. Inadequate software assurance support and reviews
+187.8	138.9	399.3	11.0	3. Missing or inadequate software assurance audits
+187.8	127.5	470.7	11.0	4. Failure to follow the documented software development processes
+187.8	115.9	519.2	11.0	5. Missing, tailored, or incomplete implementation of the safety-critical software
+205.8	104.4	320.2	11.0	requirements in NPR 7150.2
+281.7	26.6	321.7	13.3	62 of 65

@@ -1,0 +1,43 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	11
+104.9	682.0	522.0	9.7	If this procedure finds the executable, we call the directory it was found in the invocation
+90.0	668.9	522.0	9.7	directory. The program should check for the presence in that directory of the associated
+90.0	655.7	151.9	9.7	files it needs.
+104.9	636.7	522.0	9.7	If the program’s executable is normally built in a subdirectory of the main build directory,
+90.0	623.5	522.0	9.7	and the main build directory contains associated files (perhaps including subdirectories), the
+90.0	610.4	522.0	9.7	program should look at the parent of the invocation directory, checking for the associated
+90.0	597.2	395.5	9.7	files and subdirectories the main build directory should contain.
+104.9	578.2	522.0	9.7	If the invocation directory doesn’t contain what’s needed, but the executable file name
+90.0	565.1	522.0	9.7	is a symbolic link, the program should try using the link target’s containing directory as
+90.0	551.9	206.4	9.7	the invocation directory.
+104.9	532.9	522.0	9.7	If this procedure doesn’t come up with an invocation directory that is valid—normally
+90.0	519.4	522.0	10.0	the case for an installed program that was found via PATH—the program should look for
+90.0	506.6	522.0	9.7	the associated files in the directories where the program’s makefile installs them. See Sec-
+90.0	493.4	283.0	9.7	tion 7.2.5 [Directory Variables], page 61.
+104.9	474.1	522.0	10.0	Providing valid information in argv[0] is a convention, not guaranteed. Well-behaved
+90.0	461.3	522.0	9.7	programs that launch other programs, such as shells, follow the convention; your code
+90.0	448.1	522.0	9.7	should follow it too, when launching other programs. But it is always possible to launch
+90.0	434.7	346.3	10.0	the program and give a nonsensical value in argv[0].
+104.9	415.9	522.0	9.7	Therefore, any program that needs to know the location of its executable, or that of of
+90.0	402.8	522.0	9.7	other associated files, should offer the user environment variables to specify those locations
+90.0	389.6	135.8	9.7	explicitly.
+104.9	370.3	522.0	10.0	Don’t give special privilege, such as with the setuid bit, to programs that will search
+90.0	357.5	522.0	9.7	heuristically for associated files or for their own executables when invoked that way. Limit
+90.0	344.3	522.0	9.7	that privilege to programs that find associated files in hard-coded installed locations such
+90.0	330.9	208.0	10.0	as under /usr and /etc.
+104.9	312.1	522.0	9.7	See Section “Bourne Shell Variables” in Bash Reference Manual, for more information
+90.0	298.7	147.2	10.0	about PATH.
+90.0	265.1	362.7	12.7	4.7 Standards for Graphical Interfaces
+90.0	246.6	522.0	9.7	When you write a program that provides a graphical user interface, please make it work
+90.0	233.2	522.0	10.0	with the X Window System, using the GTK+ toolkit or the GNUstep toolkit, unless the
+90.0	220.3	522.0	9.7	functionality specifically requires some alternative (for example, “displaying jpeg images
+90.0	207.2	207.3	9.7	while in console mode”).
+104.9	188.2	522.0	9.7	In addition, please provide a command-line interface to control the functionality. (In
+90.0	175.0	522.0	9.7	many cases, the graphical user interface can be a separate program which invokes the
+90.0	161.9	475.1	9.7	command-line program.) This is so that the same jobs can be done from scripts.
+104.9	142.8	522.0	9.7	Please also consider providing a D-bus interface for use from other running programs,
+90.0	129.7	522.0	9.7	such as within GNOME. (GNOME used to use CORBA for this, but that is being phased
+90.0	116.5	522.0	9.7	out.) In addition, consider providing a library interface (for use from C), and perhaps a
+90.0	103.4	522.0	9.7	keyboard-driven console interface (for use by users from console mode). Once you are doing
+90.0	90.2	522.0	9.7	the work to provide the functionality and the graphical interface, these won’t be much extra
+90.0	77.1	116.1	9.7	work.

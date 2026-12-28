@@ -1,0 +1,38 @@
+Chapter 4: Program Behavior for All Programs 24
+‘no-keep-going’
+‘-S’ in make.
+‘no-lines’
+‘-l’ in Bison.
+‘no-piping’
+‘-P’ in shar.
+‘no-prof’ ‘-e’ in gprof.
+‘no-regex’
+‘-R’ in etags.
+‘no-sort’ ‘-p’ in nm.
+‘no-splash’
+Don’t print a startup splash screen.
+‘no-split’
+Used in makeinfo.
+‘no-static’
+‘-a’ in gprof.
+‘no-time’ ‘-E’ in gprof.
+‘no-timestamp’
+‘-m’ in shar.
+‘no-validate’
+Used in makeinfo.
+‘no-wait’ Used in emacsclient.
+‘no-warn’ Used in various programs to inhibit warnings.
+‘node’ ‘-n’ in info.
+‘nodename’
+‘-n’ in uname.
+‘nonmatching’
+‘-f’ in cpio.
+‘nstuff’ ‘-n’ in objdump.
+‘null’ ‘-0’ in xargs.
+‘number’ ‘-n’ in cat.
+‘number-nonblank’
+‘-b’ in cat.
+‘numeric-sort’
+‘-n’ in nm.
+‘numeric-uid-gid’
+‘-n’ in cpio and ls.

@@ -1,0 +1,39 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+81.4	706.2	534.4	13.3	4.4.2.44 The IV&V Provider shall verify that the project tests the required software security
+81.4	692.4	477.0	13.3	risk mitigations to ensure that the security objectives for the software are satisfied.
+81.4	666.6	529.4	13.3	4.4.2.45 The IV&V Provider shall verify that code coverage is measured by analysis of the
+81.4	652.8	233.2	13.3	results of the execution of tests.
+81.4	627.0	526.1	13.3	4.4.2.46 The IV&V Provider shall verify through independent testing each of the software
+81.4	613.2	446.2	13.3	requirements that trace to a hazardous event, cause, or mitigation technique.
+81.4	587.4	496.8	13.3	4.4.2.47 The IV&V Provider shall verify the project’s acceptance tests for loaded or
+81.4	573.6	473.7	13.3	uplinked data, rules, and code that affects software and software system behavior.
+81.4	547.8	522.0	13.3	4.4.2.48 The IV&V Provider shall participate in all NASA quality audits, assessment and
+81.4	534.0	252.3	13.3	reviews associated with the project.
+81.4	508.2	518.6	13.3	4.4.2.49 The IV&V Provider shall assess the software maintenance and operational risks
+81.4	494.4	483.7	13.3	concerning software elements to support the planning of IV&V activities during the
+81.4	480.6	175.2	13.3	maintenance phase.
+81.4	454.8	523.1	13.3	Note 1: The approach to software development on some projects results in different parts of
+81.4	441.0	501.3	13.3	the software going into operation at different times in the overall project life-cycle. For
+81.4	427.2	526.6	13.3	example, a lander mission to Mars may complete the software needed for the cruise phase to
+81.4	413.4	538.5	13.3	Mars while continuing to work on the entry, descent, landing, and surface operations software.
+81.4	399.6	529.0	13.3	Some software may also have an extended lifetime such that operational updates are anytime
+81.4	385.8	286.5	13.3	during the operational use of the software.
+81.4	360.0	529.1	13.3	Note 2: In some cases, software anomalies cause changes to the software. IV&V is important
+81.4	346.2	505.2	13.3	because software changes can often have ripple effects throughout the system and cause
+81.4	332.4	500.0	13.3	emergent behaviors. The IV&V analysis provides insight into these possible effects and
+81.4	318.6	367.2	13.3	provides an overall assessment of the impact of the change.
+63.4	292.8	411.0	13.3	4.5 Principles Related to Tailoring the Standard Requirements
+108.4	264.9	493.9	13.3	The SMA TA for the project shall review and concur with any tailored Software
+63.4	251.1	327.9	13.3	Assurance and Software Safety Standard requirements.
+108.4	225.3	488.5	13.3	Software requirements tailoring is the process used to seek relief from standard
+63.4	211.5	521.3	13.3	requirements consistent with program or project objectives, acceptable risk, and constraints. To
+63.4	197.7	527.9	13.3	accommodate the wide variety of software systems and subsystems, applying these requirements
+63.4	183.9	529.6	13.3	to specific software assurance, software safety, and IV&V efforts may be tailored where justified
+63.4	170.1	529.9	13.3	and approved. NASA established the TA governance model to approve and mitigate any changes
+63.4	156.3	523.3	13.3	to applying the Software Assurance and Software Safety Standard requirements. Tailoring from
+63.4	142.5	492.6	13.3	requirements in the Software Assurance and Software Safety Standard is governed by the
+63.4	128.7	513.3	13.3	following requirements. Tailoring at the Center level is decided by the SMA TA and the NPR
+63.4	114.9	533.0	13.3	7150.2 requirements mapping matrix applicability. Tailor the software assurance, software safety,
+63.4	101.1	310.7	13.3	and IV&V requirements using the following levels:
+81.4	75.3	499.6	13.3	a. The first level of tailoring is the Software Classification Decision, see NPR 7150.2.
+281.7	26.6	321.7	13.3	56 of 65

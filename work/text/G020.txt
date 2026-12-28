@@ -1,0 +1,38 @@
+Chapter 4: Program Behavior for All Programs 16
+‘assign’ ‘-v’ in gawk.
+‘assume-new’
+‘-W’ in make.
+‘assume-old’
+‘-o’ in make.
+‘auto-check’
+‘-a’ in recode.
+‘auto-pager’
+‘auto-reference’
+‘avoid-wraps’
+‘-a’ in wdiff.
+‘-A’ in ptx.
+‘-n’ in wdiff.
+‘background’
+‘backward-search’
+For server programs, run in the background.
+‘-B’ in ctags.
+‘basename’
+‘-f’ in shar.
+‘batch’ Used in GDB.
+‘baud’ Used in GDB.
+‘before’ ‘-b’ in tac.
+‘binary’ ‘-b’ in cpio and diff.
+‘bits-per-code’
+‘-b’ in shar.
+‘block-size’
+‘blocks’ Used in cpio and tar.
+‘-b’ in head and tail.
+‘break-file’
+‘brief’ ‘-b’ in ptx.
+Used in various programs to make output shorter.
+‘bytes’ ‘-c’ in head, split, and tail.
+‘c++’ ‘-C’ in etags.
+‘catenate’
+‘cd’ ‘-A’ in tar.
+Used in various programs to specify the directory to use.
+‘changes’ ‘-c’ in chgrp and chown.

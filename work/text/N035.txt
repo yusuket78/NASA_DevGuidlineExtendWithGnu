@@ -1,0 +1,46 @@
+NPR
+7150.2
+Section
+4.2.4 4.3 4.3.2 4.4 4.4.2 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+2. Analyze the software architecture to assess
+whether software safety and mission assurance
+requirements are met.
+143 The project manager shall perform a software
+architecture review on the following categories of
+projects:
+a. Category 1 Projects as defined in NPR 7120.5.
+b. Category 2 Projects as defined in NPR 7120.5
+that have Class A or Class B payload risk
+classification per NPR 8705.4.
+1. Assess the results of or participate in software
+architecture review activities held by the project.
+Software Design
+058 The project manager shall develop, record, and
+maintain a software design based on the software
+architectural design that describes the lower-level
+units so that they can be coded, compiled, and
+tested.
+1. Assess the software design against the hardware
+and software requirements and identify any gaps.
+2. Assess the software design to verify that the design
+is consistent with the software architectural design
+concepts and that the software design describes the
+lower-level units to be coded, compiled, and tested.
+3. Assess that the design does not introduce
+undesirable behaviors or unnecessary capabilities.
+4. Confirm that the software design implements all of
+the required safety-critical functions and
+requirements.
+5. Perform a software assurance design analysis.
+Software Implementation
+060 The project manager shall implement the
+software design into software code.
+1. Confirm that the software code implements the
+software designs.
+2. Confirm that the code does not contain
+functionality not defined in the design or
+requirements.
+35 of 65

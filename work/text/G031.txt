@@ -1,0 +1,39 @@
+Chapter 4: Program Behavior for All Programs 27
+‘recon’ ‘-n’ in make.
+‘record-number’
+‘-R’ in tar.
+‘recursive’
+Used in chgrp, chown, cp, ls, diff, and rm.
+‘reference’
+‘-r’ in touch.
+‘references’
+‘-r’ in ptx.
+‘regex’ ‘-r’ in tac and etags.
+‘release’ ‘-r’ in uname.
+‘reload-state’
+‘-R’ in m4.
+‘relocation’
+‘-r’ in objdump.
+‘rename’ ‘-r’ in cpio.
+‘replace’ ‘-i’ in xargs.
+‘report-identical-files’
+‘-s’ in diff.
+‘reset-access-time’
+‘-a’ in cpio.
+‘reverse’ ‘-r’ in ls and nm.
+‘reversed-ed’
+‘-f’ in diff.
+‘right-side-defs’
+‘-R’ in ptx.
+‘same-order’
+‘-s’ in tar.
+‘same-permissions’
+‘-p’ in tar.
+‘save’ ‘-g’ in stty.
+‘se’ Used in GDB.
+‘sentence-regexp’
+‘-S’ in ptx.
+‘separate-dirs’
+‘-S’ in du.
+‘separator’
+‘-s’ in tac.

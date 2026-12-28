@@ -1,0 +1,52 @@
+NPR
+7150.2
+Section
+5.1.9 5.2 5.2.1 5.3 5.3.2 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+045 The project manager shall participate in any joint
+NASA/developer audits.
+1. Participate in or assess the results from any joint
+NASA/developer audits. Track any findings to
+closure.
+Software Risk Management
+086 The project manager shall record, analyze, plan,
+track, control, and communicate all of the
+software risks and mitigation plans.
+1. Confirm and assess that a risk management process
+includes recording, analyzing, planning, tracking,
+controlling, and communicating all software risks and
+mitigation plans.
+2. Perform audits on the risk management process for
+the software activities.
+Software Peer Reviews/Inspections
+087 The project manager shall perform and report the
+results of software peer reviews or software
+inspections for:
+a. Software requirements.
+b. Software plans, including cybersecurity.
+c. Any design items that the project identified for
+software peer review or software inspections
+according to the software development plans.
+d. Software code as defined in the software and
+or project plans.
+e. Software test procedures.
+1. Confirm that software peer reviews are performed
+and reported on for project activities.
+2. Confirm that the project addresses the accepted
+software peer review findings.
+3. Perform peer reviews on software assurance and
+software safety plans.
+4. Confirm that the source code satisfies the
+conditions in the NPR 7150.2 requirement SWE-134,
+"a" through "l," based upon the software functionality
+for the applicable safety-critical requirements at each
+code inspection/review.
+5. For code peer reviews, confirm that all identified
+software safety-critical components have a
+cyclomatic complexity value of 15 or lower or
+develop a risk for the software safety-critical
+components with a cyclomatic complexity value over
+15.
+44 of 65

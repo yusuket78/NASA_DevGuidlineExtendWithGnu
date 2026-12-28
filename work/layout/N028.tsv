@@ -1,0 +1,54 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	317.8	101.4	13.3	3.7.4 
+77.4	234.5	101.4	13.3	3.7.5 
+77.4	137.2	92.4	13.3	3.8 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+168.4	483.9	396.5	13.3	inputs and outputs to/from the software system.
+168.4	470.1	384.9	13.3	h. The software performs prerequisite checks
+168.4	456.3	397.6	13.3	prior to the execution of safety-critical software
+168.4	442.5	223.3	13.3	commands.
+168.4	428.7	406.8	13.3	i. No single software event or action is allowed to
+168.4	414.8	303.0	13.3	initiate an identified hazard.
+168.4	401.0	373.2	13.3	j. The software responds to an off-nominal
+168.4	387.2	385.8	13.3	condition within the time needed to prevent a
+168.4	373.4	248.9	13.3	hazardous event.
+168.4	359.6	361.9	13.3	k. The software provides error handling.
+168.4	345.8	394.9	13.3	l. The software can place the system into a safe
+168.4	332.0	193.3	13.3	state.
+419.5	483.9	661.0	13.3	5. Participate in software reviews affecting safety-
+419.5	470.1	544.3	13.3	critical software products.
+131.2	317.8	149.2	13.3	219 
+168.4	317.8	374.0	13.3	If a project has safety-critical software, the
+168.4	304.0	395.9	13.3	project manager shall ensure that there is 100%
+168.4	290.2	351.2	13.3	code test coverage using the Modified
+168.4	276.3	404.5	13.3	Condition/Decision Coverage (MC/DC) criterion
+168.4	262.5	359.6	13.3	for all identified safety-critical software
+168.4	248.7	229.3	13.3	components.
+419.5	317.8	677.1	13.3	1. Confirm that 100% code test coverage is addressed
+419.5	304.0	655.0	13.3	for all identified software safety-critical software
+419.5	290.2	658.6	13.3	components or that software developers provide a
+419.5	276.3	665.8	13.3	risk assessment explaining why the test coverage is
+419.5	262.5	665.7	13.3	not possible for the safety-critical code component.
+131.2	234.5	149.2	13.3	220 
+168.4	234.5	374.0	13.3	If a project has safety-critical software, the
+168.4	220.7	405.6	13.3	project manager shall ensure all identified safety-
+168.4	206.9	396.5	13.3	critical software components have a cyclomatic
+168.4	193.1	407.5	13.3	complexity value of 15 or lower. Any exceedance
+168.4	179.3	394.5	13.3	shall be reviewed and waived with rationale by
+168.4	165.5	367.9	13.3	the project manager or technical approval
+168.4	151.6	214.7	13.3	authority.
+419.5	234.5	670.5	13.3	1. Confirm that all identified safety-critical software
+419.5	220.7	666.0	13.3	components have a cyclomatic complexity value of
+419.5	206.9	663.4	13.3	15 or lower. If not, assure that software developers
+419.5	193.1	636.7	13.3	provide a risk assessment explaining why the
+419.5	179.3	672.4	13.3	cyclomatic complexity value needs to be higher than
+419.5	165.5	642.9	13.3	15 and why the software component cannot be
+419.5	151.6	566.1	13.3	structured to be lower than 15.
+168.4	137.2	399.2	13.3	Automatic Generation of Software Source Code
+376.0	26.6	416.0	13.3	28 of 65

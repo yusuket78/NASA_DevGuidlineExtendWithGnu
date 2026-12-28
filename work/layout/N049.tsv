@@ -1,0 +1,43 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+81.4	706.2	484.2	13.3	4.4.1.4 The IV&V Provider performs two primary activities, often concurrently:
+81.4	692.4	502.1	13.3	verification and validation. Each of the activities provides a different perspective on the
+81.4	678.6	532.6	13.3	system/software. Verification is the process of evaluating a system and its software to provide
+81.4	664.8	522.5	13.3	objective evidence as to whether or not a product conforms to the build-to requirements and
+81.4	651.0	522.5	13.3	design specifications. Verification holds from the requirements through the design and code
+81.4	637.2	515.0	13.3	and into testing. Verification demonstrates that the products of a given development phase
+81.4	623.4	494.0	13.3	satisfy the conditions imposed at the start of or during that phase. Validation develops
+81.4	609.6	538.9	13.3	objective evidence that shows that the content of the engineering artifact is the right content for
+81.4	595.8	523.4	13.3	the developed system/software. The content is accurate and correct if the objective evidence
+81.4	582.0	538.7	13.3	demonstrates that it satisfies the system requirements (e.g., user needs, stakeholder needs, etc.),
+81.4	568.2	510.0	13.3	fully describes the required capability/functionality needed, and solves the right problem.
+81.4	542.4	528.6	13.3	4.4.1.5 The center of the IV&V effort is on identifying and generating objective evidence
+81.4	528.6	533.2	13.3	that supports the correct operation of the system or refutes the correct operation of the system.
+81.4	514.8	523.9	13.3	The IV&V Provider typically works with the development team to understand this objective
+81.4	501.0	484.2	13.3	evidence, which provides artifacts such as concept studies, operations concepts, and
+81.4	487.2	501.5	13.3	requirements that define the overall project. The IV&V Provider uses these materials to
+81.4	473.4	537.7	13.3	develop an independent understanding of the project’s commitment to NASA, which forms the
+81.4	459.6	321.8	13.3	basis for validating lower-level technical artifacts.
+81.4	433.8	491.4	13.3	4.4.1.6 Two principles help guide the development and use of objective evidence.
+99.4	408.0	514.5	13.3	a. Performing IV&V throughout the entire development lifetime is the first principle;
+99.4	394.2	522.9	13.3	potential problems should be detected as early as possible in the development life-cycle.
+99.4	380.4	518.6	13.3	Performing IV&V throughout the entire development lifetime provides the IV&V team
+99.4	366.6	523.6	13.3	with sufficient information to establish a basis for the analysis results and provides early
+99.4	352.8	527.3	13.3	objective evidence to the development and program management groups to help keep the
+99.4	339.0	341.2	13.3	development effort on track early in the life-cycle.
+99.4	313.2	536.6	13.3	b. The second principle is “appropriate assurance.” Given that it is not possible to provide
+99.4	299.4	538.2	13.3	IV&V on all aspects of a project’s software, the IV&V Provider and project should balance
+99.4	285.6	534.2	13.3	risks against available resources to define an IV&V program for each project that provides
+99.4	271.8	531.6	13.3	IV&V so that the software will operate correctly, safely, reliably, and securely throughout
+99.4	258.0	494.2	13.3	its operational lifetime. The IV&V Project Execution Plan documents this tailored
+99.4	244.2	491.5	13.3	approach and summarizes the cost/benefit trade-offs made in the scoping process.
+81.4	218.4	509.0	13.3	4.4.1.7 The IV&V requirements are analyzed and partitioned according to the type of
+81.4	204.5	536.0	13.3	artifact. The requirements do not imply or require the use of any specific life-cycle model. It is
+81.4	190.7	519.6	13.3	also important to understand that IV&V applies to any life-cycle development process. The
+81.4	176.9	539.3	13.3	IV&V requirements document the potential scope of analysis performed by the IV&V Provider
+81.4	163.1	536.3	13.3	and the key responsibility of the software project to provide the information needed to perform
+81.4	149.3	522.3	13.3	that analysis. Additionally, scoping the IV&V analysis is according to the application of the
+81.4	135.5	517.6	13.3	risk assessment to determine the prioritization of activities and the level of rigor associated
+81.4	121.7	538.6	13.3	with performing those activities. The scoping exercise results are captured in the IV&V Project
+81.4	107.9	267.2	13.3	Execution Plan, as documented below.
+108.4	82.2	208.6	13.3	IV&V Requirements
+281.7	26.6	321.7	13.3	49 of 65

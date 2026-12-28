@@ -1,0 +1,33 @@
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+77.4	525.7	100.7	13.3	NPR
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+77.4	511.9	110.4	13.3	7150.2
+141.4	511.9	147.4	13.3	#
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	3.2.1 
+131.2	483.9	149.2	13.3	015 
+168.4	483.9	393.6	13.3	To better estimate the cost of development, the
+168.4	470.1	393.2	13.3	project manager shall establish, document, and
+168.4	456.3	213.7	13.3	maintain:
+168.4	442.5	399.5	13.3	a. Two cost estimate models and associated cost
+168.4	428.7	369.2	13.3	parameters for all Class A and B software
+168.4	414.8	402.8	13.3	projects that have an estimated project cost of $2
+168.4	401.0	246.7	13.3	million or more.
+168.4	387.2	363.2	13.3	b. One software cost estimate model and
+168.4	373.4	396.5	13.3	associated cost parameter(s) for all Class A and
+168.4	359.6	400.5	13.3	Class B software projects that have an estimated
+168.4	345.8	337.4	13.3	project cost of less than $2 million.
+168.4	332.0	362.5	13.3	c. One software cost estimate model and
+168.4	318.2	396.0	13.3	associated cost parameter(s) for all Class C and
+168.4	304.4	294.3	13.3	Class D software projects.
+168.4	290.6	363.2	13.3	d. One software cost estimate model and
+168.4	276.8	374.3	13.3	associated cost parameter(s) for all Class F
+168.4	263.0	253.5	13.3	software projects.
+419.5	483.9	673.0	13.3	1. Confirm that the required number of software cost
+419.5	470.1	631.7	13.3	estimates are complete and include software
+419.5	456.3	674.8	13.3	assurance cost estimate(s) for the project, including a
+419.5	442.5	672.3	13.3	cost estimate associated with handling safety-critical
+419.5	428.7	576.0	13.3	software and safety-critical data.
+376.0	26.6	416.0	13.3	22 of 65

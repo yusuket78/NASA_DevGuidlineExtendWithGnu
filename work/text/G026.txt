@@ -1,0 +1,39 @@
+Chapter 4: Program Behavior for All Programs 22
+‘kilobytes’
+‘-k’ in du and ls.
+‘language’
+‘-l’ in etags.
+‘less-mode’
+‘-l’ in wdiff.
+‘level-for-gzip’
+‘-g’ in shar.
+‘line-bytes’
+‘-C’ in split.
+‘lines’ Used in split, head, and tail.
+‘link’ ‘-l’ in cpio.
+‘lint’
+‘lint-old’
+Used in gawk.
+‘list’ ‘-t’ in cpio; ‘-l’ in recode.
+‘list’ ‘-t’ in tar.
+‘literal’ ‘-N’ in ls.
+‘load-average’
+‘-l’ in make.
+‘login’ Used in su.
+‘machine’ Used in uname.
+‘macro-name’
+‘-M’ in ptx.
+‘mail’ ‘-m’ in hello and uname.
+‘make-directories’
+‘-d’ in cpio.
+‘makefile’
+‘-f’ in make.
+‘mapped’ Used in GDB.
+‘max-args’
+‘-n’ in xargs.
+‘max-chars’
+‘-n’ in xargs.
+‘max-lines’
+‘-l’ in xargs.
+‘max-load’
+‘-l’ in make.

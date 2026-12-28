@@ -1,0 +1,43 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	19
+90.0	681.7	218.9	10.0	‘exit-0’ ‘-e’ in unshar.
+90.0	662.3	159.1	10.0	‘expand-tabs’
+147.6	649.1	207.4	10.0	‘-t’ in diff.
+90.0	629.7	153.3	10.0	‘expression’
+147.6	616.6	201.7	10.0	‘-e’ in sed.
+90.0	597.2	159.1	10.0	‘extern-only’
+147.6	584.0	196.0	10.0	‘-g’ in nm.
+90.0	564.6	136.2	10.0	‘extract’ 
+147.6	564.6	265.1	10.0	‘-i’ in cpio; ‘-x’ in tar.
+90.0	545.2	218.9	10.0	‘faces’ ‘-f’ in finger.
+90.0	525.8	196.0	10.0	‘fast’ ‘-f’ in su.
+90.0	506.4	176.2	10.0	‘fatal-warnings’
+147.6	493.2	196.0	10.0	‘-E’ in m4.
+90.0	473.8	119.0	10.0	‘file’ 
+147.6	473.8	353.6	10.0	‘-f’ in gawk, info, make, mt, sed, and tar.
+90.0	454.4	182.0	10.0	‘field-separator’
+147.6	441.2	207.4	10.0	‘-F’ in gawk.
+90.0	421.8	159.1	10.0	‘file-prefix’
+147.6	408.7	211.1	10.0	‘-b’ in Bison.
+90.0	389.3	147.6	10.0	‘file-type’
+147.6	376.1	196.0	10.0	‘-F’ in ls.
+90.0	356.7	153.3	10.0	‘files-from’
+147.6	343.6	201.7	10.0	‘-T’ in tar.
+90.0	324.1	159.1	10.0	‘fill-column’
+147.6	311.0	236.2	10.0	Used in makeinfo.
+90.0	291.6	182.0	10.0	‘flag-truncation’
+147.6	278.4	201.7	10.0	‘-F’ in ptx.
+90.0	259.0	199.2	10.0	‘fixed-output-files’
+147.6	245.9	211.1	10.0	‘-y’ in Bison.
+90.0	226.4	207.4	10.0	‘follow’ ‘-f’ in tail.
+90.0	207.0	176.2	10.0	‘footnote-style’
+147.6	193.9	236.2	10.0	Used in makeinfo.
+90.0	174.5	124.7	10.0	‘force’ 
+147.6	174.5	271.5	10.0	‘-f’ in cp, ln, mv, and rm.
+90.0	155.1	164.8	10.0	‘force-prefix’
+147.6	141.9	207.4	10.0	‘-F’ in shar.
+90.0	122.5	153.3	10.0	‘foreground’
+90.0	76.8	130.4	10.0	‘format’ 
+147.6	109.7	522.0	9.7	For server programs, run in the foreground; in other words, don’t do anything
+147.6	96.5	356.6	9.7	special to run the server in the background.
+147.6	76.8	276.5	10.0	Used in ls, time, and ptx.

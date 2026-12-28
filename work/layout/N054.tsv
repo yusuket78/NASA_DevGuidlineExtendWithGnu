@@ -1,0 +1,37 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+81.4	706.2	519.5	13.3	4.4.2.29 The IV&V Provider shall verify and validate the interfaces between the detailed
+81.4	692.4	539.2	13.3	design components and the hardware, users, operators, other software, and external systems are
+81.4	678.6	330.6	13.3	correct, consistent, complete, accurate, and testable.
+81.4	652.8	532.8	13.3	Note: While the architecture defines the interactions between the architectural elements, each
+81.4	639.0	529.0	13.3	element is generally composed of lower-level components defined by the detailed design. The
+81.4	625.2	530.7	13.3	interfaces between these components are important in ensuring that the architectural element
+81.4	611.4	247.4	13.3	meets its assigned responsibilities.
+81.4	585.6	532.9	13.3	4.4.2.30 The IV&V Provider shall verify and validate the relationship between the software
+81.4	571.8	495.5	13.3	requirements and the associated detailed design components is correct, consistent, and
+81.4	558.0	128.3	13.3	complete.
+81.4	532.2	514.9	13.3	Note: The detailed design components capture the approach to implementing the software
+81.4	518.4	514.7	13.3	requirements, including the requirements associated with fault management, security, and
+81.4	504.6	532.3	13.3	safety. Analysis of the relationship between the detailed design and the software requirements
+81.4	490.8	399.3	13.3	provides evidence that all requirements are in the detailed design.
+81.4	465.0	521.2	13.3	4.4.2.31 The IV&V Provider shall verify and validate that the software code products are
+81.4	451.2	468.4	13.3	consistent with architecture, complete with respect to requirements, and testable.
+81.4	425.4	507.9	13.3	4.4.2.32 The IV&V Provider shall verify and validate that the software code meets the
+81.4	411.6	340.4	13.3	industry best practices and software coding standards.
+81.4	385.8	530.2	13.3	4.4.2.33 The IV&V Provider shall verify and validate that the security risks in the software
+81.4	372.0	242.3	13.3	code are identified and mitigated.
+81.4	346.2	511.8	13.3	Note: This includes software developed by NASA, software developed for NASA, software
+81.4	332.4	521.5	13.3	maintained by or for NASA, COTS, GOTS, MOTS, OSS, reused software components, auto-
+81.4	318.6	497.7	13.3	generated code, embedded software, the software executed on processors embedded in
+81.4	304.8	512.4	13.3	programmable logic devices, legacy, heritage, applications, freeware, shareware, trial or
+81.4	291.0	388.8	13.3	demonstration software, and open-source software components.
+81.4	265.2	503.3	13.3	4.4.2.34 The IV&V Provider shall verify and validate appropriate use of off-the-shelf
+81.4	251.4	530.6	13.3	software, including ensuring that the project has identified all open-source software used, and
+81.4	237.6	510.2	13.3	that the security risks are identified and mitigated by the use of the open-source software.
+81.4	211.8	529.9	13.3	4.4.2.35 The IV&V Provider shall verify and validate that the project assesses the software
+81.4	197.9	373.6	13.3	systems for possible security vulnerabilities and weaknesses.
+81.4	172.1	524.2	13.3	4.4.2.36 The IV&V Provider shall verify and validate the project implements the required
+81.4	158.3	526.9	13.3	software security risk mitigations to ensure that security objectives for software are satisfied.
+81.4	132.5	518.3	13.3	4.4.2.37 The IV&V Provider shall verify and validate the source code through the use of
+81.4	118.7	525.6	13.3	analysis tools (including but not limited to static, dynamic, composition, and formal analysis
+81.4	104.9	111.8	13.3	tools).
+281.7	26.6	321.7	13.3	54 of 65

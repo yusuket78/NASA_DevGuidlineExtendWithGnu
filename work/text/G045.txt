@@ -1,0 +1,42 @@
+Chapter 5: Making The Best Use of C 41
+Hence, there is little reason to support old C or non-POSIX systems, and you may
+want to take advantage of standard C and POSIX to write clearer, more portable, or faster
+code. You should use standard interfaces where possible; but if GNU extensions make your
+program more maintainable, powerful, or otherwise better, don’t hesitate to use them. In
+any case, don’t make your own declaration of system functions; that’s a recipe for conflict.
+Despite the standards, nearly every library function has some sort of portability issue
+on some system or another. Here are some examples:
+open printf Names with trailing /’s are mishandled on many platforms.
+long doublemay be unimplemented; floating values Infinity and NaN are often
+mishandled; output for large precisions may be incorrect.
+readlink May return int instead of ssize_t.
+scanf On Windows, errno is not set on failure.
+Gnulib (https://www.gnu.org/software/gnulib/) is a big help in this regard. Gnulib
+provides implementations of standard interfaces on many of the systems that lack them,
+including portable implementations of enhanced GNU interfaces, thereby making their use
+portable, and of POSIX interfaces, some of which are missing even on up-to-date GNU
+systems.
+Gnulib also provides many useful non-standard interfaces; for example, C implementa-
+tions of standard data structures (hash tables, binary trees), error-checking wrappers for
+memory allocation functions (xmalloc, xrealloc), and output of error messages.
+Gnulib integrates with GNU Autoconf and Automake to remove much of the burden of
+writing portable code from the programmer: Gnulib makes your configure script automat-
+ically determine what features are missing and use the Gnulib code to supply the missing
+pieces.
+The Gnulib and Autoconf manuals have extensive sections on portability: Section “In-
+troduction” in Gnulib and see Section “Portable C and C++” in Autoconf . Please consult
+them for many more details.
+5.8 Internationalization
+GNU has a library called GNU gettext that makes it easy to translate the messages in a
+program into various languages. You should use this library in every program. Use English
+for the messages as they appear in the program, and let gettext provide the way to translate
+them into other languages.
+Using GNU gettext involves putting a call to the gettext macro around each string that
+might need translation—like this:
+printf (gettext ("Processing file '%s'..."), file);
+This permits GNU gettext to replace the string "Processing file '%s'..." with a trans-
+lated version.
+Once a program uses gettext, please make a point of writing calls to gettext when you
+add new strings that call for translation.
+Using GNU gettext in a package involves specifying a text domain name for the pack-
+age. The text domain name is used to separate the translations for this package from the

@@ -1,0 +1,46 @@
+90.0	731.8	392.6	9.7	Chapter 8: References to Nonfree Software and Documentation 
+511.1	731.8	522.0	9.7	75
+90.0	682.0	522.0	9.7	we were careful about listing Java programs in the Free Software Directory: we wanted to
+90.0	668.9	295.2	9.7	avoid promoting the nonfree Java libraries.
+104.9	652.1	522.0	9.7	Java no longer has this problem, but the general principle will remain the same: don’t
+90.0	639.0	522.0	9.7	recommend, promote or legitimize programs or services whose use depends on running some
+90.0	625.8	236.7	9.7	nonfree software or dis-service.
+104.9	609.1	522.0	9.7	Some free programs strongly encourage the use of nonfree software. A typical example
+90.0	595.6	522.0	10.0	is mplayer. It is free software in itself, and the free code can handle some kinds of files.
+90.0	582.5	522.0	10.0	However, mplayer recommends use of nonfree codecs for other kinds of files, and users that
+90.0	569.3	522.0	10.0	install mplayer are very likely to install those codecs along with it. To recommend mplayer
+90.0	556.5	327.2	9.7	is, in effect, to promote use of the nonfree codecs.
+104.9	539.8	522.0	9.7	Thus, you should not recommend programs that strongly encourage the use of nonfree
+90.0	526.3	455.6	10.0	software. This is why we do not list mplayer in the Free Software Directory.
+104.9	509.9	522.0	9.7	A GNU package should not refer the user to any nonfree documentation for free software.
+90.0	496.7	522.0	9.7	Free documentation that can be included in free operating systems is essential for completing
+90.0	483.6	522.0	9.7	the GNU system, or any free operating system, so encouraging it is a priority; to recommend
+90.0	470.4	522.0	9.7	use of documentation that we are not allowed to include undermines the impetus for the
+90.0	457.3	522.0	9.7	community to produce documentation that we can include. So GNU packages should never
+90.0	444.1	260.7	9.7	recommend nonfree documentation.
+104.9	427.4	522.0	9.7	By contrast, it is ok to refer to journal articles and textbooks in the comments of a
+90.0	414.2	522.0	9.7	program for explanation of how it functions, even though they are nonfree. This is because
+90.0	401.1	522.0	9.7	we don’t include such things in the GNU system even if they are free—they are outside the
+90.0	387.9	350.6	9.7	scope of what a software distribution needs to include.
+104.9	371.2	522.0	9.7	Referring to a web site that describes or recommends a nonfree program is promoting
+90.0	358.0	522.0	9.7	that program, so please do not make links to (or mention by name) web sites that contain
+90.0	344.9	512.0	9.7	such material. This policy is relevant particularly for the web pages for a GNU package.
+104.9	328.1	522.0	9.7	What about chains of links? Following links from nearly any web site can lead eventually
+90.0	315.0	522.0	9.7	to promotion of nonfree software; this is inherent in the nature of the web. Here’s how we
+90.0	301.8	139.7	9.7	treat that.
+104.9	285.1	522.0	9.7	You should not refer to AT&T’s web site if that use recommends AT&T’s nonfree soft-
+90.0	272.0	522.0	9.7	ware packages; you should not refer to a page p that links to AT&T’s site presenting it as a
+90.0	258.8	522.0	9.7	place to get some nonfree program, because that part of the page p itself recommends and
+90.0	245.7	243.8	9.7	legitimizes the nonfree program.
+104.9	228.9	522.0	9.7	However, if p contains a link to AT&T’s web site for some other purpose (such as long-
+90.0	215.8	426.7	9.7	distance telephone service), that is no reason you should not link to p.
+104.9	199.0	522.0	9.7	A web page recommends a program in an implicit but particularly strong way if it
+90.0	185.9	522.0	9.7	requires users to run that program in order to use the page. Many pages contain JavaScript
+90.0	172.7	522.0	9.7	code which they hyper-recommend in this way. This JavaScript code may be free or nonfree,
+90.0	159.6	229.3	9.7	but nonfree is the usual case.
+104.9	142.8	522.0	9.7	If the purpose for which you would refer to the page cannot be carried out without
+90.0	129.7	522.0	9.7	running nonfree JavaScript code, then you should not refer to it. Thus, if the purpose of
+90.0	116.5	522.0	9.7	referring to the page is for people to view a video, or subscribe to a mailing list, and the
+90.0	103.4	522.0	9.7	viewing or subscribing fail to work if the user’s browser blocks the nonfree JavaScript code,
+90.0	89.9	522.0	10.0	then don’t refer to that page. References to ‘github.com’ usually have this problem, since
+90.0	77.1	420.1	9.7	it requires the user to run nonfree software even to make an account.

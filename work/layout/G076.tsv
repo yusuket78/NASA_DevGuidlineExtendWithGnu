@@ -1,0 +1,47 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	72
+104.9	682.0	522.0	9.7	Typically, a pre-uninstall command would be used for deleting entries from the Info
+90.0	668.9	134.9	9.7	directory.
+104.9	653.1	522.0	10.0	If the install or uninstall target has any dependencies which act as subroutines of
+90.0	640.3	522.0	9.7	installation, then you should start each dependency’s commands with a category line, and
+90.0	627.1	522.0	9.7	start the main target’s commands with a category line also. This way, you can ensure
+90.0	614.0	522.0	9.7	that each command is placed in the right category regardless of which of the dependencies
+90.0	600.8	150.9	9.7	actually run.
+104.9	585.4	522.0	9.7	Pre-installation and post-installation commands should not run any programs except for
+90.0	572.2	117.3	9.7	these:
+118.8	556.5	445.3	9.1	[ basename bash cat chgrp chmod chown cmp cp dd diff echo
+118.8	543.3	382.3	9.1	expand expr false find getopt grep gunzip gzip
+118.8	530.2	439.5	9.1	hostname install install-info kill ldconfig ln ls md5sum
+118.8	517.0	439.5	9.1	mkdir mkfifo mknod mv printenv pwd rm rmdir sed sort tee
+118.8	503.9	296.3	9.1	test touch true uname xargs yes
+104.9	488.7	522.0	9.7	The reason for distinguishing the commands in this way is for the sake of making binary
+90.0	475.6	522.0	9.7	packages. Typically a binary package contains all the executables and other files that need
+90.0	462.4	522.0	9.7	to be installed, and has its own method of installing them—so it does not need to run the
+90.0	449.3	522.0	9.7	normal installation commands. But installing the binary package does need to execute the
+90.0	436.1	321.5	9.7	pre-installation and post-installation commands.
+104.9	420.7	522.0	9.7	Programs to build binary packages work by extracting the pre-installation and post-
+90.0	407.5	522.0	9.7	installation commands. Here is one way of extracting the pre-installation commands (the
+90.0	394.1	467.0	10.0	-s option to make is needed to silence messages about entering subdirectories):
+118.8	381.8	245.9	7.5	make -s -n install -o all \
+147.0	371.3	264.7	7.5	PRE_INSTALL=pre-install \
+147.0	360.8	274.1	7.5	POST_INSTALL=post-install \
+147.0	350.4	293.0	7.5	NORMAL_INSTALL=normal-install \
+128.2	339.9	245.9	7.5	| gawk -f pre-install.awk
+90.0	324.1	335.7	10.0	where the file pre-install.awk could contain this:
+118.8	311.7	368.3	7.5	$0 ~ /^(normal-install|post-install)[ \t]*$/ {on = 0}
+118.8	301.3	180.0	7.5	on {print $0}
+118.8	290.8	283.6	7.5	$0 ~ /^pre-install[ \t]*$/ {on = 1}
+90.0	262.5	236.4	12.7	7.3 Making Releases
+90.0	244.1	522.0	9.7	You should identify each release with a pair of version numbers, a major version and a
+90.0	230.9	522.0	9.7	minor. We have no objection to using more than two numbers, but it is very unlikely that
+90.0	217.8	193.4	9.7	you really need them.
+104.9	202.0	522.0	10.0	Package the distribution of Foo version 69.96 up in a gzipped tar file with the name
+90.0	188.9	457.6	10.0	foo-69.96.tar.gz. It should unpack into a subdirectory named foo-69.96.
+104.9	173.7	522.0	9.7	Building and installing the program should never modify any of the files contained in the
+90.0	160.6	522.0	9.7	distribution. This means that all the files that form part of the program in any way must
+90.0	147.4	522.0	9.7	be classified into source files and non-source files. Source files are written by humans and
+90.0	134.3	522.0	9.7	never changed automatically; non-source files are produced from source files by programs
+90.0	121.1	250.4	9.7	under the control of the Makefile.
+104.9	105.4	522.0	10.0	The distribution should contain a file named README with a general overview of the
+90.0	92.5	130.0	9.7	package:
+98.9	77.1	230.7	10.3	• the name of the package;

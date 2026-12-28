@@ -1,0 +1,38 @@
+Chapter 4: Program Behavior for All Programs 30
+‘trace’ ‘-t’ in m4.
+‘traditional’
+‘-t’ in hello; ‘-W traditional’ in gawk; ‘-G’ in ed, m4, and ptx.
+‘tty’ Used in GDB.
+‘typedefs’
+‘-t’ in ctags.
+‘typedefs-and-c++’
+‘-T’ in ctags.
+‘typeset-mode’
+‘-t’ in ptx.
+‘uncompress’
+‘-z’ in tar.
+‘unconditional’
+‘-u’ in cpio.
+‘undefine’
+‘-U’ in m4.
+‘undefined-only’
+‘-u’ in nm.
+‘update’ ‘usage’ ‘uuencode’
+‘-u’ in cp, ctags, mv, tar.
+Used in gawk; same as ‘--help’.
+‘-B’ in shar.
+‘vanilla-operation’
+‘-V’ in shar.
+‘verbose’ Print more information about progress. Many programs support this.
+‘verify’ ‘-W’ in tar.
+‘version’ Print the version number.
+‘version-control’
+‘-V’ in cp, ln, mv.
+‘vgrind’ ‘-v’ in ctags.
+‘volume’ ‘-V’ in tar.
+‘what-if’ ‘-W’ in make.
+‘whole-size-limit’
+‘-l’ in shar.
+‘width’ ‘word-regexp’
+‘-w’ in ls and ptx.
+‘-W’ in ptx.

@@ -1,0 +1,44 @@
+244.7	739.9	367.3	15.5	NASA-STD-8739.8B
+213.1	703.9	399.1	15.5	DOCUMENT HISTORY LOG
+82.2	664.7	114.2	20.2	Status 
+137.8	664.7	190.5	20.2	Document
+142.1	657.9	186.1	20.1	Revision 
+208.4	657.9	284.0	20.1	Approval Date 
+389.1	657.9	448.3	20.1	Description
+77.7	631.6	119.0	19.3	Baseline 
+149.8	631.6	178.3	19.3	Initial 
+218.2	631.6	274.1	19.3	2004-07-28 
+298.5	631.6	367.4	19.3	Initial Release
+161.2	605.2	274.1	19.3	1 2005-05-05 
+298.5	605.2	484.3	19.3	Administrative changes to the Preface;
+298.5	591.4	525.7	13.3	Paragraphs 1.1, 1.4, 1.5, 2.1.1, 2.2.2, 3, 5.1.2.3,
+298.5	577.6	523.2	13.3	5.4.1.1; 5.6.2, 5.8.1.2, 6.7.1.a, 7.3.2, 7.3.3, 7.5,
+298.5	563.8	507.5	13.3	7.5.1; Table 1; Appendix A; Appendix C to
+298.5	550.0	538.4	13.3	reflect NASA Transformation changes, reflect the
+298.5	536.2	505.0	13.3	release of NASA Procedural Requirements
+298.5	522.4	512.4	13.3	(NPR) 7150.2, NASA Software Engineering
+298.5	508.6	525.7	13.3	Requirements to make minor editorial changes.
+298.5	494.8	531.3	13.3	Note: Some paragraphs have changed pages as a
+298.5	481.0	505.7	13.3	result of these changes. Change indications
+298.5	467.2	525.9	13.3	identify only pages where content has changed.
+159.9	446.9	274.1	13.3	A 2020-06-10 
+298.5	446.9	521.4	13.3	The revised document addresses the following
+298.5	433.1	534.1	13.3	significant issues: combined the NASA Software
+298.5	419.3	525.8	13.3	Assurance Standard (NASA-STD-8739.8) with
+298.5	405.5	518.1	13.3	the NASA Software Safety Standard (NASA-
+298.5	391.7	529.4	13.3	STD-8719.13), reduction of requirements, bring
+298.5	377.9	509.9	13.3	into alignment with updates to NPR 7150.2,
+298.5	364.1	499.0	13.3	added a section on IV&V requirements to
+298.5	350.3	523.8	13.3	perform IV&V, and moved guidance text to an
+298.5	336.5	531.7	13.3	Electronic Handbook. This change combines the
+298.5	322.7	536.0	13.3	updates to NASA-STD-8739.8 and the content of
+298.5	308.9	521.0	13.3	NASA-STD-8719.13. The update includes the
+298.5	295.1	531.3	13.3	NASA software safety requirements and cancels
+298.5	281.3	465.1	13.3	the NASA-STD-8719.13 standard.
+160.1	267.0	274.1	13.3	B 2022-09-08 
+298.5	267.0	518.7	13.3	Brings into alignment with the update to NPR
+298.5	253.2	486.7	13.3	7150.2D. Update the Appendix A table
+298.5	239.4	502.4	13.3	containing the additional considerations to
+298.5	225.6	514.5	13.3	consider when identifying software causes in
+298.5	211.8	375.1	13.3	hazard analysis.
+289.0	26.6	323.0	13.3	2 of 65

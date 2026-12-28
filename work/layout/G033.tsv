@@ -1,0 +1,44 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	29
+90.0	681.7	182.0	10.0	‘stdin-file-list’
+147.6	668.6	207.4	10.0	‘-S’ in shar.
+90.0	649.4	207.4	10.0	‘stop’ ‘-S’ in make.
+90.0	630.2	218.9	10.0	‘strict’ ‘-s’ in recode.
+90.0	611.0	224.6	10.0	‘strip’ ‘-s’ in install.
+90.0	591.9	147.6	10.0	‘strip-all’
+90.0	559.5	159.1	10.0	‘strip-debug’
+147.6	578.7	213.1	10.0	‘-s’ in strip.
+147.6	546.4	213.1	10.0	‘-S’ in strip.
+90.0	527.2	147.6	10.0	‘submitter’
+147.6	514.0	207.4	10.0	‘-s’ in shar.
+90.0	494.9	130.4	10.0	‘suffix’ 
+147.6	494.9	232.2	10.0	‘-S’ in cp, ln, mv.
+90.0	475.7	170.5	10.0	‘suffix-format’
+147.6	462.5	218.9	10.0	‘-b’ in csplit.
+90.0	443.4	213.1	10.0	‘sum’ ‘-s’ in gprof.
+90.0	424.2	147.6	10.0	‘summarize’
+147.6	411.0	196.0	10.0	‘-s’ in du.
+90.0	391.8	141.9	10.0	‘symbolic’
+147.6	378.7	196.0	10.0	‘-s’ in ln.
+147.6	359.5	279.9	10.0	Used in GDB and objdump.
+90.0	359.5	136.2	10.0	‘symbols’ 
+90.0	340.3	147.6	10.0	‘synclines’
+147.6	327.2	196.0	10.0	‘-s’ in m4.
+90.0	308.0	213.1	10.0	‘sysname’ ‘-s’ in uname.
+90.0	288.8	119.0	10.0	‘tabs’ 
+147.6	288.8	289.5	10.0	‘-t’ in expand and unexpand.
+90.0	269.7	196.0	10.0	‘tabsize’ ‘-T’ in ls.
+90.0	250.5	141.9	10.0	‘terminal’
+147.6	237.3	314.1	10.0	‘-T’ in tput and ul. ‘-t’ in wdiff.
+90.0	218.2	207.4	10.0	‘text’ ‘-a’ in diff.
+90.0	199.0	153.3	10.0	‘text-files’
+90.0	166.6	119.0	10.0	‘time’ 
+90.0	147.5	136.2	10.0	‘timeout’ 
+90.0	128.3	147.6	10.0	‘to-stdout’
+147.6	185.8	207.4	10.0	‘-T’ in shar.
+147.6	166.6	255.3	10.0	Used in ls and touch.
+147.6	147.5	440.8	10.0	Specify how long to wait before giving up on some operation.
+147.6	115.1	201.7	10.0	‘-O’ in tar.
+90.0	96.0	196.0	10.0	‘total’ ‘-c’ in du.
+90.0	76.8	124.7	10.0	‘touch’ 
+147.6	76.8	310.7	10.0	‘-t’ in make, ranlib, and recode.

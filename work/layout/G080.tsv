@@ -1,0 +1,44 @@
+90.0	731.8	318.8	9.7	Appendix A: GNU Free Documentation License 
+511.1	731.8	522.0	9.7	76
+104.9	682.0	522.0	9.7	The extreme case is that of web sites which depend on nonfree JavaScript code even to
+90.0	668.6	522.0	10.0	see the contents of the pages. Any site hosted on ‘wix.com’ has this problem, and so do
+90.0	655.7	522.0	9.7	some other sites. Referring people to such pages to read their contents is, in effect, urging
+90.0	642.6	522.0	9.7	them to run those nonfree programs—so please don’t refer to those pages. (Such pages also
+90.0	629.4	392.5	9.7	break the Web, so they deserve condemnation for two reasons.)
+104.9	613.9	522.0	9.7	Instead, please quote excerpts from the page to make your point, or find another place
+90.0	600.7	224.0	9.7	to refer to that information.
+90.0	566.9	495.8	15.3	Appendix A GNU Free Documentation License
+235.0	545.5	377.0	9.7	Version 1.3, 3 November 2008
+118.8	530.0	471.0	10.3	Copyright c ⃝ 2000, 2001, 2002, 2007, 2008 Free Software Foundation, Inc.
+118.8	516.5	210.4	9.1	https://fsf.org/
+118.8	490.5	412.3	9.7	Everyone is permitted to copy and distribute verbatim copies
+118.8	477.4	385.6	9.7	of this license document, but changing it is not allowed.
+95.9	461.9	174.6	9.7	0. PREAMBLE
+111.6	446.4	522.0	9.7	The purpose of this License is to make a manual, textbook, or other functional and
+111.6	433.2	522.0	9.7	useful document free in the sense of freedom: to assure everyone the effective freedom
+111.6	420.1	522.0	9.7	to copy and redistribute it, with or without modifying it, either commercially or non-
+111.6	406.9	522.0	9.7	commercially. Secondarily, this License preserves for the author and publisher a way
+111.6	393.7	522.0	9.7	to get credit for their work, while not being considered responsible for modifications
+111.6	380.6	188.1	9.7	made by others.
+111.6	365.1	522.0	9.7	This License is a kind of “copyleft”, which means that derivative works of the document
+111.6	351.9	522.0	9.7	must themselves be free in the same sense. It complements the GNU General Public
+111.6	338.8	404.0	9.7	License, which is a copyleft license designed for free software.
+111.6	323.3	522.0	9.7	We have designed this License in order to use it for manuals for free software, because
+111.6	310.1	522.0	9.7	free software needs free documentation: a free program should come with manuals
+111.6	297.0	522.0	9.7	providing the same freedoms that the software does. But this License is not limited to
+111.6	283.8	522.0	9.7	software manuals; it can be used for any textual work, regardless of subject matter or
+111.6	270.7	522.0	9.7	whether it is published as a printed book. We recommend this License principally for
+111.6	257.5	340.6	9.7	works whose purpose is instruction or reference.
+95.9	242.0	305.4	9.7	1. APPLICABILITY AND DEFINITIONS
+111.6	226.5	522.0	9.7	This License applies to any manual or other work, in any medium, that contains a
+111.6	213.3	522.0	9.7	notice placed by the copyright holder saying it can be distributed under the terms
+111.6	200.2	522.0	9.7	of this License. Such a notice grants a world-wide, royalty-free license, unlimited in
+111.6	187.0	522.0	9.7	duration, to use that work under the conditions stated herein. The “Document”,
+111.6	173.9	522.0	9.7	below, refers to any such manual or work. Any member of the public is a licensee, and
+111.6	160.7	522.0	9.7	is addressed as “you”. You accept the license if you copy, modify or distribute the work
+111.6	147.6	354.6	9.7	in a way requiring permission under copyright law.
+111.6	132.1	522.0	9.7	A “Modified Version” of the Document means any work containing the Document or
+111.6	118.9	522.0	9.7	a portion of it, either copied verbatim, or with modifications and/or translated into
+111.6	105.8	196.5	9.7	another language.
+111.6	90.2	522.0	9.7	A “Secondary Section” is a named appendix or a front-matter section of the Document
+111.6	77.1	522.0	9.7	that deals exclusively with the relationship of the publishers or authors of the Document

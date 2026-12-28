@@ -1,0 +1,46 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	56
+104.9	681.7	522.0	10.0	In addition, the ‘configure’ script should take options corresponding to most of the
+90.0	668.9	522.0	9.7	standard directory variables (see Section 7.2.5 [Directory Variables], page 61). Here is the
+90.0	655.7	107.6	9.7	list:
+118.8	639.8	502.5	9.1	--prefix --exec-prefix --bindir --sbindir --libexecdir --sysconfdir
+118.8	626.6	382.3	9.1	--sharedstatedir --localstatedir --runstatedir
+118.8	613.5	330.7	9.1	--libdir --includedir --oldincludedir
+118.8	600.3	479.6	9.1	--datarootdir --datadir --infodir --localedir --mandir --docdir
+118.8	587.2	267.7	9.1	--htmldir --pdfdir --psdir
+104.9	571.6	522.0	10.0	The configure script should also take an argument which specifies the type of system
+90.0	558.7	387.3	9.7	to build the program for. This argument should look like this:
+118.8	542.8	221.9	9.1	cpu-company-system
+104.9	527.2	502.3	10.0	For example, an Athlon-based GNU/Linux system might be ‘i686-pc-linux-gnu’.
+104.9	511.6	522.0	10.0	The configure script needs to be able to decode all plausible alternatives for how
+90.0	498.4	522.0	10.0	to describe a machine. Thus, ‘athlon-pc-gnu/linux’ would be a valid alias. There
+90.0	485.3	522.0	10.0	is a shell script called config.sub (https://git.savannah.gnu.org/cgit/config.git/
+90.0	472.1	522.0	10.0	plain/config.sub) that you can use as a subroutine to validate system types and canoni-
+90.0	459.3	153.2	9.7	calize aliases.
+104.9	443.4	522.0	10.0	The configure script should also take the option --build=buildtype, which
+90.0	430.2	522.0	10.0	should be equivalent to a plain buildtype argument. For example, ‘configure
+90.0	417.1	522.0	10.0	--build=i686-pc-linux-gnu’ is equivalent to ‘configure i686-pc-linux-gnu’. When
+90.0	403.9	522.0	10.0	the build type is not specified by an option or argument, the configure script should
+90.0	390.8	522.0	10.0	normally guess it using the shell script config.guess (https://git.savannah.gnu.org/
+90.0	377.6	292.0	10.0	cgit/config.git/plain/config.guess).
+104.9	362.3	522.0	9.7	Other options are permitted to specify in more detail the software or hardware present
+90.0	349.1	522.0	9.7	on the machine, to include or exclude optional parts of the package, or to adjust the name
+90.0	336.0	263.3	9.7	of some tools or arguments to them:
+90.0	317.6	251.0	10.0	‘--enable-feature[=parameter]’
+147.6	304.8	522.0	9.7	Configure the package to build and install an optional user-level facility called
+147.6	291.6	522.0	9.7	feature. This allows users to choose which optional features to include. Giving
+147.6	278.2	500.7	10.0	an optional parameter of ‘no’ should omit feature, if it is built by default.
+147.6	262.5	522.0	10.0	No ‘--enable’ option should ever cause one feature to replace another. No
+147.6	249.4	522.0	10.0	‘--enable’ option should ever substitute one useful behavior for another useful
+147.6	236.2	522.0	10.0	behavior. The only proper use for ‘--enable’ is for questions of whether to
+147.6	223.4	336.8	9.7	build part of the program or exclude it.
+90.0	205.0	176.2	10.0	‘--with-package’
+147.6	192.2	522.0	9.7	The package package will be installed, so configure this package to work with
+147.6	179.0	187.6	9.7	package.
+147.6	163.1	522.0	10.0	Possible values of package include ‘gnu-as’ (or ‘gas’), ‘gnu-ld’, ‘gnu-libc’,
+147.6	149.9	277.8	10.0	‘gdb’, ‘x’, and ‘x-toolkit’.
+147.6	134.3	522.0	10.0	Do not use a ‘--with’ option to specify the file name to use to find certain files.
+147.6	121.2	428.0	10.0	That is outside the scope of what ‘--with’ options are for.
+90.0	103.1	176.2	10.0	‘variable=value’
+147.6	90.2	522.0	9.7	Set the value of the variable variable to value. This is used to override the
+147.6	77.1	522.0	9.7	default values of commands or arguments in the build process. For example, the

@@ -1,0 +1,61 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	5.1.9 
+77.4	438.9	92.4	13.3	5.2 
+77.4	423.4	101.4	13.3	5.2.1 
+77.4	340.0	92.4	13.3	5.3 
+77.4	324.5	101.4	13.3	5.3.2 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	045 
+168.4	483.9	404.6	13.3	The project manager shall participate in any joint
+168.4	470.1	286.3	13.3	NASA/developer audits.
+419.5	483.9	664.1	13.3	1. Participate in or assess the results from any joint
+419.5	470.1	643.3	13.3	NASA/developer audits. Track any findings to
+419.5	456.3	457.0	13.3	closure.
+168.4	438.9	302.3	13.3	Software Risk Management
+131.2	423.4	149.2	13.3	086 
+168.4	423.4	399.2	13.3	The project manager shall record, analyze, plan,
+168.4	409.6	368.9	13.3	track, control, and communicate all of the
+168.4	395.8	339.3	13.3	software risks and mitigation plans.
+419.5	423.4	678.3	13.3	1. Confirm and assess that a risk management process
+419.5	409.6	657.2	13.3	includes recording, analyzing, planning, tracking,
+419.5	395.8	678.2	13.3	controlling, and communicating all software risks and
+419.5	382.0	500.2	13.3	mitigation plans.
+419.5	368.2	676.4	13.3	2. Perform audits on the risk management process for
+419.5	354.4	527.7	13.3	the software activities.
+168.4	340.0	338.2	13.3	Software Peer Reviews/Inspections
+131.2	324.5	149.2	13.3	087 
+168.4	324.5	404.5	13.3	The project manager shall perform and report the
+168.4	310.7	378.2	13.3	results of software peer reviews or software
+168.4	296.9	242.6	13.3	inspections for:
+168.4	283.1	291.6	13.3	a. Software requirements.
+168.4	269.3	374.0	13.3	b. Software plans, including cybersecurity.
+168.4	255.5	404.6	13.3	c. Any design items that the project identified for
+168.4	241.7	383.2	13.3	software peer review or software inspections
+168.4	227.9	386.2	13.3	according to the software development plans.
+168.4	214.1	395.8	13.3	d. Software code as defined in the software and
+168.4	200.3	245.9	13.3	or project plans.
+168.4	186.5	301.3	13.3	e. Software test procedures.
+419.5	324.5	671.9	13.3	1. Confirm that software peer reviews are performed
+419.5	310.7	597.5	13.3	and reported on for project activities.
+419.5	296.9	658.7	13.3	2. Confirm that the project addresses the accepted
+419.5	283.1	565.5	13.3	software peer review findings.
+419.5	269.3	664.0	13.3	3. Perform peer reviews on software assurance and
+419.5	255.5	523.6	13.3	software safety plans.
+419.5	241.7	630.1	13.3	4. Confirm that the source code satisfies the
+419.5	227.9	676.2	13.3	conditions in the NPR 7150.2 requirement SWE-134,
+419.5	214.1	677.6	13.3	"a" through "l," based upon the software functionality
+419.5	200.3	674.6	13.3	for the applicable safety-critical requirements at each
+419.5	186.5	533.3	13.3	code inspection/review.
+419.5	172.7	666.7	13.3	5. For code peer reviews, confirm that all identified
+419.5	158.8	624.6	13.3	software safety-critical components have a
+419.5	145.0	642.4	13.3	cyclomatic complexity value of 15 or lower or
+419.5	131.2	634.6	13.3	develop a risk for the software safety-critical
+419.5	117.4	676.0	13.3	components with a cyclomatic complexity value over
+419.5	103.6	434.5	13.3	15.
+376.0	26.6	416.0	13.3	44 of 65

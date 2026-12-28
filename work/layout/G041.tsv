@@ -1,0 +1,45 @@
+90.0	731.8	273.6	9.7	Chapter 5: Making The Best Use of C 
+511.1	731.8	522.0	9.7	37
+90.0	682.0	169.5	9.7	write either this:
+118.8	665.1	193.3	9.1	int foo, bar;
+90.0	648.7	124.0	9.7	or this:
+118.8	631.7	164.6	9.1	int foo;
+118.8	618.6	164.6	9.1	int bar;
+90.0	602.2	470.5	9.7	(If they are global variables, each should have a comment preceding it anyway.)
+104.9	585.3	522.0	10.0	When you have an if-else statement nested in another if statement, always put braces
+90.0	572.1	320.0	10.0	around the if-else. Thus, never write like this:
+118.8	555.5	164.6	9.1	if (foo)
+130.3	542.3	176.1	9.1	if (bar)
+141.7	529.2	181.8	9.1	win ();
+130.3	516.0	153.2	9.1	else
+141.7	502.9	187.5	9.1	lose ();
+90.0	486.5	165.6	9.7	always like this:
+118.8	469.5	164.6	9.1	if (foo)
+130.3	456.4	136.0	9.1	{
+141.7	443.2	187.5	9.1	if (bar)
+153.2	430.1	193.3	9.1	win ();
+141.7	416.9	164.6	9.1	else
+153.2	403.8	199.0	9.1	lose ();
+130.3	390.6	136.0	9.1	}
+104.9	374.0	522.0	10.0	If you have an if statement nested inside of an else statement, either write else if on
+90.0	361.1	174.3	9.7	one line, like this,
+118.8	344.2	164.6	9.1	if (foo)
+130.3	331.0	147.4	9.1	...
+118.8	317.9	193.3	9.1	else if (bar)
+130.3	304.7	147.4	9.1	...
+90.0	288.1	522.0	10.0	with its then-part indented like the preceding then-part, or write the nested if within
+90.0	275.2	164.1	9.7	braces like this:
+118.8	258.3	164.6	9.1	if (foo)
+130.3	245.1	147.4	9.1	...
+118.8	232.0	141.7	9.1	else
+130.3	218.8	136.0	9.1	{
+141.7	205.7	187.5	9.1	if (bar)
+153.2	192.5	170.3	9.1	...
+130.3	179.4	136.0	9.1	}
+104.9	163.0	522.0	9.7	Don’t declare both a structure tag and variables or typedefs in the same declaration.
+90.0	149.9	522.0	9.7	Instead, declare the structure tag separately and then use it to declare the variables or
+90.0	136.7	132.5	9.7	typedefs.
+104.9	119.7	522.0	10.0	Try to avoid assignments inside if-conditions (assignments inside while-conditions are
+90.0	106.9	255.7	9.7	ok). For example, don’t write this:
+118.8	89.9	405.2	9.1	if ((foo = (char *) malloc (sizeof *foo)) == NULL)
+130.3	76.8	330.7	9.1	fatal ("virtual memory exhausted");

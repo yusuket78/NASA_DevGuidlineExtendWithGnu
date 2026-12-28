@@ -1,0 +1,62 @@
+NASA-STD-8739.8B
+Software Cause Areas
+Potential Software Causes
+to Consider
+10. Loss or incorrect time sync across flight system components
+11. Loss or incorrect time Synchronization between ground and spacecraft Interfaces
+12. Unclear software timing requirements
+13. Asynchronous systems or components
+Coding, logic, and
+algorithm failures,
+algorithm specification
+errors
+1. Auto-Coding errors as a cause
+2. Bad configuration data/no checks on external input files and data
+3. Division by zero,
+4. Wrong sign,
+5. Syntax errors,
+6. Error coding software algorithm,
+7. Error in positioning algorithm,
+8. Case/type/conversion error/unit mismatch
+9. Buffer overflows
+10. High Cyclomatic Complexity levels (above 15), the complexity of software
+components (preventing thorough testing and increasing likelihood of coding
+errors)
+11. Dead code or used code
+12. Endless do loops
+13. Erroneous Outputs
+14. Failure of Flight Computer Software to Transition to or Operate in a Correct Mode
+or State
+15. Failure to check safety-critical outputs for reasonableness and hazardous values
+and correct timing.
+16. Failure to generate a process error upon detection of arithmetic error (such as
+divide-by-zero).
+17. Failure to open a software problem report when an unexpected event occurs
+18. Inadvertent memory modification
+19. Incorrect "if-then" and incorrect "else."
+20. Missing default case in a switch statement
+21. Incorrect implementation of a software change, software defect, or software non-
+conformance
+22. Incorrect passes (too many or too few or not at the correct time)
+23. Incorrect software operation if no commands are received or if a loss of
+commanding capability exists (Inability to issue commands)
+24. Insufficient or poor coding reviews, inadequate software peer reviews
+25. Insufficient use of coding standards
+26. Interface errors
+27. Missing or inadequate static analysis checks on code
+28. Missing or incorrect parameter range & boundary checking
+29. Non-functional loops
+30. Overflow or underflow in the calculation
+31. Precision mismatch
+32. Resource contention (e.g., thrashing: two or more processes accessing a shared
+resource)
+33. Rounding or truncation fault
+34. Sequencing error (Failure to issue commands in the correct sequence)
+35. Software is initialized to an unknown state; failure to properly initialize all system
+and local variables are upon startup, including clocks.
+36. Too many or too few parameters for the called function
+37. Undefined or non-initialized data
+38. Unfound defects in the software
+39. Untested COTS, MOTS, or reused code
+40. Incomplete end-to-end testing
+61 of 65

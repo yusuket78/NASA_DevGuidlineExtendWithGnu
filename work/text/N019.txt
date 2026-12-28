@@ -1,0 +1,51 @@
+NPR
+7150.2
+Section
+3.1.9 3.1.10 3.1.11 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+b. Review the verification activities to ensure
+adequacy.
+c. Review trade studies and source data.
+d. Audit the software development processes and
+practices.
+e. Participate in software reviews and technical
+interchange meetings.
+4. Assess trade studies, source data, software reviews,
+and technical interchange meetings.
+5. Perform audits on software development processes
+and practices at least once every two years.
+6. Develop and provide status reports.
+7. Develop and maintain a list of all software
+assurance review discrepancies, risks, issues,
+findings, and concerns.
+8. Confirm that the project manager provides
+responses to software assurance and software safety
+submitted issues, findings, and risks and that the
+project manager tracks software assurance and
+software safety issues, findings, and risks to closure.
+040 The project manager shall require the software
+developer(s) to provide NASA with software
+products, traceability, software change tracking
+information and nonconformances, in electronic
+format, including software development and
+management metrics.
+1. Confirm that software artifacts are available in
+electronic format to NASA.
+042 The project manager shall require the software
+developer(s) to provide NASA with electronic
+access to the source code developed for the
+project in a modifiable format.
+1. Confirm that software developers provide NASA
+with electronic access to the source code generated
+for the project in a modifiable form.
+139 The project manager shall comply with the
+requirements in this NPR that are marked with an
+”X” in Appendix C consistent with their software
+classification.
+1. Assess that the project's software requirements,
+products, procedures, and processes are compliant
+with the NPR 7150.2 requirements per the software
+classification and safety criticality for software.
+19 of 65

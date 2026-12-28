@@ -1,0 +1,38 @@
+NASA-STD-8739.8B
+Perform. Software assurance does the action specified. Perform may include making
+comparisons of independent results with similar activities performed by engineering, performing
+audits, and reporting results to engineering.
+Product. A result of a physical, analytical, or another process. The item delivered to the
+customer (e.g., hardware, software, test reports, data) and the processes (e.g., system
+engineering, design, test, logistics) that make the product possible. (Source: NASA-HDBK-
+8709.22)
+Program. A strategic investment by a Mission Directorate or Mission Support Office that has a
+defined architecture and technical approach, requirements, funding level, and management
+structure that initiates and directs one or more projects. A program implements a strategic
+direction that the Agency has identified as needed to accomplish Agency goals and objectives.
+(Source: NPR 7120.5)
+Project. A specific investment having defined goals, objectives, requirements, life-cycle cost, a
+beginning, and an end. A project yields new or revised products or services that directly address
+NASA’s strategic needs. (Source: NPR 7150.2)
+Project Manager. The entity or individual who accepts the resulting software products. Project
+managers are responsible and accountable for the safe conduct and successful outcome of their
+program or project in conformance with governing Programmatic requirements. The project
+manager is usually NASA but can also refer to the Prime contractor-subcontractor relationship as
+well.
+Provider. A Provider is a NASA or contractor organization that is tasked by an accountable
+organization (i.e., the Acquirer) to produce a product or service. (Source NASA-HDBK-8709.22)
+Risk Posture. A characterization of risk based on conditions (e.g., criticality, complexity,
+environments, performance, cost, schedule) and a set of identified risks, taken as a whole which
+allows an understanding of the overall risk or provides a target risk range or level, which can
+then be used to support decisions being made.
+Safe State. A system state in which hazards are inhibited, and all hazardous actuators are in a
+non-hazardous state. The system can have more than one Safe State.
+Safety-Critical. A term describing any condition, event, operation, process, equipment, or
+system that could cause or lead to severe injury, major damage, or mission failure if performed
+or built improperly or allowed to remain uncorrected. (Source NPR 8715.3)
+Safety-Critical Software. Software is classified as safety-critical if it meets at least one of the
+following criteria:
+a. Causes or contributes to a system hazardous condition/event,
+b. Provides control or mitigation for a system hazardous condition/event,
+c. Controls safety-critical functions,
+12 of 65

@@ -1,0 +1,57 @@
+NPR
+7150.2
+Section
+5.3.3 5.3.4 5.4 5.4.2 5.4.3 5.4.4 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+088 The project manager shall, for each planned
+software peer review or software inspection:
+a. Use a checklist or formal reading technique
+(e.g., perspective based reading) to evaluate the
+work products.
+b. Use established readiness and completion
+criteria.
+c. Track actions identified in the reviews until
+they are resolved.
+d. Identify the required participants.
+1. Confirm that the project meets the NPR 7150.2
+criteria in "a" through "d" for each software peer
+review.
+2. Confirm that the project resolves the actions
+identified from the software peer reviews.
+3. Perform audits on the peer-review process.
+089 The project manager shall, for each planned
+software peer review or software inspection,
+record necessary measurements.
+1. Confirm that the project records the software peer
+reviews or software inspection results measurements.
+Software Measurements
+090 The project manager shall establish, record,
+maintain, report, and utilize software
+management and technical measurements.
+1. Confirm that a measurement program establishes,
+records, maintains, reports, and uses software
+assurance, management, and technical measures.
+2. Perform trending and analyses on metrics (quality
+metrics, defect metrics) and report.
+3. Collect any identified Center/organizational
+metrics and submit them to the Center/organizational
+repository.
+093 The project manager shall analyze software
+measurement data collected using documented
+project-specified and Center/organizational
+analysis procedures.
+1. Confirm software measurement data analysis
+conforms to documented analysis procedures.
+2. Analyze software assurance measurement data
+collected.
+094 The project manager shall provide access to the
+software measurement data, measurement
+analyses, and software development status as
+requested to the sponsoring Mission Directorate,
+1. Confirm access to software measurement data,
+analysis, and status as requested to the following
+entities:
+- Sponsoring Mission Directorate
+45 of 65

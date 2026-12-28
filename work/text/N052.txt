@@ -1,0 +1,38 @@
+NASA-STD-8739.8B
+4.4.2.10 The IV&V Provider shall track and evaluate changes to software products to
+evaluate for possible changes in the IV&V Provider’s risk analysis and potential adverse
+impacts to the software system and the development effort.
+4.4.2.11 The IV&V Provider shall assess the software development lifecycle for suitability
+for the problem to be solved and identify and communicate any risks associated with the
+chosen life cycle to the responsible organizations’ project management, engineering, and
+software assurance personnel.
+4.4.2.12 The IV&V Provider shall identify, analyze, track, communicate, and record risks to
+the software and development project in accordance with NPR 8000.4, Agency Risk
+Management Procedural Requirements to the responsible organizations’ project management,
+engineering, and software assurance personnel.
+4.4.2.13 The IV&V Provider shall verify the project implements the requirements for
+software listed in NPR 7150.2 and communicate any risks to the responsible organizations’
+project management, engineering, and software assurance personnel.
+4.4.2.14 The IV&V Provider shall track, record, and communicate defects/issues and other
+results found during the execution of IV&V analysis and independent IV&V testing to the
+responsible organizations’ project management, engineering, and software assurance
+personnel.
+4.4.2.15 The IV&V Provider shall ensure that the identified defects and issues are addressed
+by the project.
+4.4.2.16 The IV&V Provider shall ensure that software planned for reuse meets the fit, form,
+and function as a component within the new application.
+4.4.2.17 The IV&V Provider shall ensure that the system architecture contains the
+computing-related items (subsystems, components, etc.) to carry out the system's mission and
+satisfy user needs and operational scenarios or use cases.
+4.4.2.18 The IV&V Provider shall ensure that a basis for the engineering and planning of
+computing-related functions is the operations, mission objectives (including mission
+retirement), and the system.
+4.4.2.19 The IV&V Provider shall ensure that feasibility and trade studies provide the results
+to confidently support the critical decisions that drove the need for the study.
+4.4.2.20 The IV&V Provider shall ensure that known software-based hazard causes,
+contributors, and controls are identified, documented, and trace to the project requirements.
+4.4.2.21 The IV&V Provider shall ensure that known security threats and risks are
+identified, appropriately documented, and updated throughout the mission lifecycle and
+communicated to the responsible organizations’ project management, engineering, and
+software assurance personnel.
+52 of 65

@@ -1,0 +1,46 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 45
+104.9	682.0	522.0	9.7	Instead, the right way to structure documentation is according to the concepts and
+90.0	668.9	522.0	9.7	questions that a user will have in mind when reading it. This principle applies at every
+90.0	655.7	522.0	9.7	level, from the lowest (ordering sentences in a paragraph) to the highest (ordering of chapter
+90.0	642.6	522.0	9.7	topics within the manual). Sometimes this structure of ideas matches the structure of
+90.0	629.4	522.0	9.7	the implementation of the software being documented—but often they are different. An
+90.0	616.3	522.0	9.7	important part of learning to write good documentation is to learn to notice when you have
+90.0	603.1	522.0	9.7	unthinkingly structured the documentation like the implementation, stop yourself, and look
+90.0	590.0	197.4	9.7	for better alternatives.
+104.9	573.5	522.0	9.7	For example, each program in the GNU system probably ought to be documented in one
+90.0	560.4	522.0	9.7	manual; but this does not mean each program should have its own manual. That would be
+90.0	547.2	522.0	9.7	following the structure of the implementation, rather than the structure that helps the user
+90.0	534.1	146.5	9.7	understand.
+104.9	517.6	522.0	9.7	Instead, each manual should cover a coherent topic. For example, instead of a manual
+90.0	504.2	522.0	10.0	for diff and a manual for diff3, we have one manual for “comparison of files” which covers
+90.0	491.0	522.0	10.0	both of those programs, as well as cmp. By documenting these programs together, we can
+90.0	478.2	240.7	9.7	make the whole subject clearer.
+104.9	461.7	522.0	9.7	The manual which discusses a program should certainly document all of the program’s
+90.0	448.6	522.0	9.7	command-line options and all of its commands. It should give examples of their use. But
+90.0	435.4	522.0	9.7	don’t organize the manual as a list of features. Instead, organize it logically, by subtopics.
+90.0	422.3	522.0	9.7	Address the questions that a user will ask when thinking about the job that the program
+90.0	409.1	522.0	9.7	does. Don’t just tell the reader what each feature can do—say what jobs it is good for, and
+90.0	396.0	522.0	9.7	show how to use it for those jobs. Explain what is recommended usage, and what kinds of
+90.0	382.8	210.0	9.7	usage users should avoid.
+104.9	366.4	522.0	9.7	In general, a GNU manual should serve both as tutorial and reference. It should be
+90.0	353.3	522.0	9.7	set up for convenient access to each topic through Info, and for reading straight through
+90.0	340.1	522.0	9.7	(appendixes aside). A GNU manual should give a good introduction to a beginner reading
+90.0	326.9	522.0	9.7	through from the start, and should also provide all the details that hackers want. The Bison
+90.0	313.8	474.5	9.7	manual is a good example of this—please take a look at it to see what we mean.
+104.9	297.4	522.0	9.7	That is not as hard as it first sounds. Arrange each chapter as a logical breakdown of
+90.0	284.2	522.0	9.7	its topic, but order the sections, and write their text, so that reading the chapter straight
+90.0	271.1	522.0	9.7	through makes sense. Do likewise when structuring the book into chapters, and when
+90.0	257.9	522.0	9.7	structuring a section into paragraphs. The watchword is, at each point, address the most
+90.0	244.8	382.3	9.7	fundamental and important issue raised by the preceding text.
+104.9	228.3	522.0	9.7	If necessary, add extra chapters at the beginning of the manual which are purely tuto-
+90.0	215.2	522.0	9.7	rial and cover the basics of the subject. These provide the framework for a beginner to
+90.0	202.0	522.0	9.7	understand the rest of the manual. The Bison manual provides a good example of how to
+90.0	188.9	125.8	9.7	do this.
+104.9	172.4	522.0	9.7	To serve as a reference, a manual should have an Index that lists all the functions,
+90.0	159.3	522.0	9.7	variables, options, and important concepts that are part of the program. One combined
+90.0	146.1	522.0	9.7	Index should do for a short manual, but sometimes for a complex package it is better to use
+90.0	133.0	522.0	9.7	multiple indices. The Texinfo manual includes advice on preparing good index entries, see
+90.0	119.8	522.0	9.7	Section “Making Index Entries” in GNU Texinfo, and see Section “Defining the Entries of
+90.0	106.7	221.2	9.7	an Index” in GNU Texinfo.
+104.9	90.2	522.0	9.7	Don’t use Unix man pages as a model for how to write GNU documentation; most
+90.0	77.1	522.0	9.7	of them are terse, badly structured, and give inadequate explanation of the underlying

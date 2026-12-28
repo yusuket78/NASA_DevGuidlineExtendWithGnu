@@ -1,0 +1,43 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 46
+90.0	682.0	522.0	9.7	concepts. (There are, of course, some exceptions.) Also, Unix man pages use a particular
+90.0	668.9	382.2	9.7	format which is different from what we use in GNU manuals.
+104.9	653.3	522.0	9.7	Please include an email address in the manual for where to report bugs in the text of the
+90.0	640.1	127.9	9.7	manual.
+104.9	624.5	522.0	9.7	Please do not use the term “pathname” that is used in Unix documentation; use “file
+90.0	611.4	522.0	9.7	name” (two words) instead. We use the term “path” only for search paths, which are lists
+90.0	598.2	181.6	9.7	of directory names.
+104.9	582.6	522.0	9.7	Please do not use the term “illegal” to refer to erroneous input to a computer program.
+90.0	569.5	522.0	9.7	Please use “invalid” for this, and reserve the term “illegal” for activities prohibited by law.
+104.9	553.6	522.0	10.0	Please do not write ‘()’ after a function name just to indicate it is a function. foo () is
+90.0	540.7	350.5	9.7	not a function, it is a function call with no arguments.
+104.9	525.1	522.0	9.7	Whenever possible, please stick to the active voice, avoiding the passive, and use the
+90.0	511.7	522.0	10.0	present tense, not the future tense. For instance, write “The function foo returns a list
+90.0	498.8	522.0	9.7	containing a and b” rather than “A list containing a and b will be returned.” One advantage
+90.0	485.7	522.0	9.7	of the active voice is it requires you to state the subject of the sentence; with the passive
+90.0	472.5	378.7	9.7	voice, you might omit the subject, which leads to vagueness.
+104.9	456.6	522.0	10.0	It is proper to use the future tense when grammar demands it, as in, “If you type x, the
+90.0	443.8	292.4	9.7	computer will self-destruct in 10 seconds.”
+90.0	415.3	297.7	12.7	6.2 Doc Strings and Manuals
+90.0	396.8	522.0	9.7	Some programming systems, such as Emacs, provide a documentation string for each func-
+90.0	383.7	522.0	9.7	tion, command or variable. You may be tempted to write a reference manual by compiling
+90.0	370.5	522.0	9.7	the documentation strings and writing a little additional text to go around them—but
+90.0	357.4	522.0	9.7	you must not do it. That approach is a fundamental mistake. The text of well-written
+90.0	344.2	371.1	9.7	documentation strings will be entirely wrong for a manual.
+104.9	328.6	522.0	9.7	A documentation string needs to stand alone—when it appears on the screen, there will
+90.0	315.5	516.6	9.7	be no other text to introduce or explain it. Meanwhile, it can be rather informal in style.
+104.9	299.9	522.0	9.7	The text describing a function or variable in a manual must not stand alone; it appears
+90.0	286.7	522.0	9.7	in the context of a section or subsection. Other text at the beginning of the section should
+90.0	273.6	522.0	9.7	explain some of the concepts, and should often make some general points that apply to
+90.0	260.4	522.0	9.7	several functions or variables. The previous descriptions of functions and variables in the
+90.0	247.3	522.0	9.7	section will also have given information about the topic. A description written to stand
+90.0	234.1	522.0	9.7	alone would repeat some of that information; this redundancy looks bad. Meanwhile, the
+90.0	221.0	522.0	9.7	informality that is acceptable in a documentation string is totally unacceptable in a manual.
+104.9	205.4	522.0	9.7	The only good way to use documentation strings in writing a good manual is to use
+90.0	192.2	348.4	9.7	them as a source of information for writing good text.
+90.0	163.7	298.8	12.7	6.3 Manual Structure Details
+90.0	145.3	522.0	9.7	The title page of the manual should state the version of the programs or packages docu-
+90.0	132.1	522.0	9.7	mented in the manual. The Top node of the manual should also contain this information.
+90.0	119.0	522.0	9.7	If the manual is changing more frequently than or independent of the program, also state a
+90.0	105.8	351.2	9.7	version number for the manual in both of these places.
+104.9	89.9	522.0	10.0	Each program documented in the manual should have a node named ‘program
+90.0	76.8	522.0	10.0	Invocation’ or ‘Invoking program’. This node (together with its subnodes, if any) should

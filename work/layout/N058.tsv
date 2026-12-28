@@ -1,0 +1,41 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+182.5	703.9	513.9	15.5	GUIDELINES FOR THE HAZARD DEVELOPMENT
+218.6	687.8	384.7	15.5	INVOLVING SOFTWARE
+63.4	662.1	288.5	13.3	A.1 Software Contributions to Hazards
+63.4	634.1	538.4	13.3	A.1.1 Hazard Analysis should consider software’s ability, by design, to cause or control a given
+63.4	620.3	531.0	13.3	hazard. It is a best practice to include the software within the system hazard analysis. The general
+63.4	606.5	517.3	13.3	hazard analysis should consider software common-mode failures that can occur in instances of
+63.4	592.7	326.1	13.3	redundant flight computers running the same software.
+63.4	566.9	504.4	13.3	A.1.2 Software Safety Analysis supplements the system hazard analysis by assessing the
+63.4	553.2	517.6	13.3	software performing critical functions serving as a hazard cause or control. The review assures
+63.4	539.4	525.4	13.3	compliance with the levied functional software requirements, including SWE-134. The software
+63.4	525.6	515.1	13.3	should not violate the independence of hazard inhibits, and the software should not violate the
+63.4	511.8	521.7	13.3	independence of hardware redundancy. The Software Safety Analysis should follow the phased
+63.4	498.0	530.0	13.3	hazard analysis process. A typical Software Safety Analysis process identifies the must work and
+63.4	484.2	537.6	13.3	must not work functions in Phase 1 hazard reports. The system hazard analysis and software safety
+63.4	470.4	488.1	13.3	analysis process should assess each function, between Phase 1 and 2 hazard analysis, for
+63.4	456.6	525.6	13.3	compliance with the levied functional software requirements, including SWE-134. For example,
+63.4	442.8	526.4	13.3	Solar Array deployment (must work function) software should place deployment effectors in the
+63.4	429.0	537.2	13.3	powered-off state when it boots up and requires arm and fire commands in the correct order within
+63.4	415.2	535.2	13.3	4 CPU cycles before removing a deployment inhibit. The analysis also assesses the channelization
+63.4	401.4	509.8	13.3	of the communication paths between the inputs/sensors and the effectors to assure there is no
+63.4	387.6	484.5	13.3	violation of fault tolerance by routing a redundant communication path through a single
+63.4	373.8	524.1	13.3	component. The system hazard analysis and software safety analysis also assure the redundancy
+63.4	360.0	504.9	13.3	management performed by the software supports fault tolerance requirements. For example,
+63.4	346.2	517.9	13.3	software can’t trigger a critical sequence in a single fault-tolerant manner using a single sensor
+63.4	332.4	518.0	13.3	input. Considering how software can trigger a critical sequence is required to design triggering
+63.4	318.6	506.4	13.3	events such as payload separation, tripping FDIR responses that turn off critical subsystems,
+63.4	304.8	528.9	13.3	failover to redundant components, and providing closed-loop control of critical functions such as
+63.4	291.0	209.0	13.3	propellant tank pressurization.
+63.4	265.2	519.5	13.3	A.1.3 Phase 2 safety reviews should complete the design analysis portion of software safety
+63.4	251.4	537.9	13.3	analysis. The software safety analysis supports a requirements gap analysis to identify gaps (SWE-
+63.4	237.6	526.2	13.3	184) and ensure the risk and control strategy documented in hazard reports are correct, as stated.
+63.4	223.8	523.0	13.3	Between Phase 2 and 3 safety reviews, the system hazards analysis and software safety analysis
+63.4	210.0	538.1	13.3	support test plans' analysis to assure adequate off-nominal scenarios (SWE-62, SWE-65a). Finally,
+63.4	196.1	513.0	13.3	in Phase 3, the system hazards analysis should verify the final implementation and uphold the
+63.4	182.3	500.2	13.3	analysis by ensuring test results permit closure of hazard verifications (SWE-68). The final
+63.4	168.5	534.9	13.3	hazardous commands supported the single command and multi-step command needs and finalized
+63.4	154.7	220.8	13.3	pre-requisite checks are in place.
+63.4	128.9	503.2	13.3	A.1.4 Considerations when identifying software causes in a general software-centric hazard
+63.4	115.1	237.7	13.3	analysis are found in Table 2 below.
+281.7	26.6	321.7	13.3	58 of 65

@@ -1,0 +1,36 @@
+NASA-STD-8739.8B
+4.4.2.5 The IV&V Provider shall participate in project reviews of software activities.
+Participation includes providing status and results of software IV&V activities including, but
+not limited to, upcoming analysis activities, artifacts needed from the project, the results of the
+current or completed analysis, defects, and risks to stakeholders, customers, and development
+project personnel.
+Note: The most significant positive impact of IV&V analysis is when the analysis results are in
+phase with the development effort. Communicating defects after development artifacts are
+baselined increases the cost to make the changes. Additionally, the inclusion of the IV&V
+Provider in ongoing technical meetings keeps the IV&V Provider informed of possible changes
+that may affect future IV&V tasking. Supporting the ongoing technical meetings allows the
+IV&V Provider an opportunity to provide real-time feedback on these changes.
+4.4.2.6 The IV&V Provider shall provide the responsible organizations’ project
+management, engineering, and software assurance personnel shall insight into the software
+IV&V and IV&V test activities. At a minimum, the IV&V Provider will be required to allow
+the responsible organizations’ project management, engineering, and software assurance
+personnel to:
+a. Monitor the IV&V activities and plans.
+b. Review the verification activities to ensure adequacy.
+c. Review IV&V studies and source data.
+d. Audit the software IV&V processes and practices.
+e. Participate in IV&V software reviews and technical interchange meetings
+4.4.2.7 The IV&V Provider shall participate in planned software peer reviews or software
+inspections guided by the planning and scoping risk analysis documented in the IV&V Project
+Execution Plan and NASA-HDBK-2203.
+Note: The IV&V Provider should be involved in the review/inspection process for all
+system/software items within the scope of their analysis.
+4.4.2.8 The IV&V Provider shall establish, record, maintain, report, and utilize IV&V
+management and technical measurements.
+Note: The IV&V Provider gathers and analyzes metrics on a periodic basis to perform
+continuous improvement of IV&V processes and identify indicators of IV&V and project risks.
+4.4.2.9 The IV&V Provider shall assess and track software activities' actual results and
+performance against the software plans and identify and report any risks or findings to the
+responsible organizations’ project management, engineering, and software assurance
+personnel.
+51 of 65

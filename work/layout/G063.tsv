@@ -1,0 +1,43 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	59
+90.0	681.6	261.4	11.6	7.2.2 Utilities in Makefiles
+90.0	664.1	522.0	10.0	Write the Makefile commands (and any shell scripts, such as configure) to run under sh
+90.0	650.6	522.0	10.3	(both the traditional Bourne shell and the posix shell), not csh. Don’t use any special
+90.0	637.5	517.4	10.3	features of ksh or bash, or posix features not widely supported in traditional Bourne sh.
+104.9	621.0	522.0	10.0	The configure script and the Makefile rules for building and installation should not use
+90.0	608.1	251.4	9.7	any utilities directly except these:
+118.8	591.0	456.7	9.1	awk cat cmp cp diff echo expr false grep install-info ln ls
+118.8	577.9	496.8	9.1	mkdir mv printf pwd rm rmdir sed sleep sort tar test touch tr true
+104.9	561.1	420.9	10.0	Compression programs such as gzip can be used in the dist rule.
+104.9	543.9	522.0	10.3	Generally, stick to the widely-supported (usually posix-specified) options and features
+90.0	531.1	522.0	10.0	of these programs. For example, don’t use ‘mkdir -p’, convenient as it may be, because a
+90.0	518.2	522.0	9.7	few systems don’t support it at all and with others, it is not safe for parallel execution. For
+90.0	505.1	449.1	9.7	a list of known incompatibilities, see Section “Portable Shell” in Autoconf.
+104.9	488.3	522.0	9.7	It is a good idea to avoid creating symbolic links in makefiles, since a few file systems
+90.0	475.1	186.1	9.7	don’t support them.
+104.9	458.3	522.0	9.7	The Makefile rules for building and installation can also use compilers and related pro-
+90.0	444.9	522.0	10.0	grams, but should do so via make variables so that the user can substitute alternatives.
+90.0	432.0	285.1	9.7	Here are some of the programs we mean:
+118.8	414.9	347.9	9.1	ar bison cc flex install ld ldconfig lex
+118.8	401.8	313.5	9.1	make makeinfo ranlib texi2pdf yacc
+104.9	385.0	371.9	10.0	Use the following make variables to run those programs:
+118.8	368.2	485.3	9.1	$(AR) $(BISON) $(CC) $(FLEX) $(INSTALL) $(LD) $(LDCONFIG) $(LEX)
+118.8	355.0	399.4	9.1	$(MAKE) $(MAKEINFO) $(RANLIB) $(TEXI2PDF) $(YACC)
+104.9	338.2	522.0	10.0	When you use ranlib or ldconfig, you should make sure nothing bad happens if the
+90.0	325.3	522.0	9.7	system does not have the program in question. Arrange to ignore an error from that
+90.0	312.2	522.0	9.7	command, and print a message before the command to tell the user that failure of this
+90.0	298.7	522.0	10.0	command does not mean a problem. (The Autoconf ‘AC_PROG_RANLIB’ macro can help
+90.0	285.9	139.8	9.7	with this.)
+104.9	269.1	522.0	9.7	If you use symbolic links, you should implement a fallback for systems that don’t have
+90.0	255.9	160.4	9.7	symbolic links.
+104.9	239.1	392.2	9.7	Additional utilities that can be used via Make variables are:
+118.8	222.0	250.5	9.1	chgrp chmod chown mknod
+104.9	205.5	522.0	9.7	It is ok to use other utilities in Makefile portions (or scripts) intended only for particular
+90.0	192.4	304.3	9.7	systems where you know those utilities exist.
+90.0	167.4	357.3	11.6	7.2.3 Variables for Specifying Commands
+90.0	150.2	508.1	9.7	Makefiles should provide variables for overriding certain commands, options, and so on.
+104.9	133.3	522.0	9.7	In particular, you should run most utility programs via variables. Thus, if you use Bison,
+90.0	119.9	522.0	10.0	have a variable named BISON whose default value is set with ‘BISON = bison’, and refer to
+90.0	106.7	331.0	10.0	it with $(BISON) whenever you need to use Bison.
+104.9	89.9	522.0	10.0	File management utilities such as ln, rm, mv, and so on, need not be referred to through
+90.0	77.1	480.6	9.7	variables in this way, since users don’t need to replace them with other programs.

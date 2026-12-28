@@ -1,0 +1,45 @@
+Chapter 8: References to Nonfree Software and Documentation 75
+we were careful about listing Java programs in the Free Software Directory: we wanted to
+avoid promoting the nonfree Java libraries.
+Java no longer has this problem, but the general principle will remain the same: don’t
+recommend, promote or legitimize programs or services whose use depends on running some
+nonfree software or dis-service.
+Some free programs strongly encourage the use of nonfree software. A typical example
+is mplayer. It is free software in itself, and the free code can handle some kinds of files.
+However, mplayer recommends use of nonfree codecs for other kinds of files, and users that
+install mplayer are very likely to install those codecs along with it. To recommend mplayer
+is, in effect, to promote use of the nonfree codecs.
+Thus, you should not recommend programs that strongly encourage the use of nonfree
+software. This is why we do not list mplayer in the Free Software Directory.
+A GNU package should not refer the user to any nonfree documentation for free software.
+Free documentation that can be included in free operating systems is essential for completing
+the GNU system, or any free operating system, so encouraging it is a priority; to recommend
+use of documentation that we are not allowed to include undermines the impetus for the
+community to produce documentation that we can include. So GNU packages should never
+recommend nonfree documentation.
+By contrast, it is ok to refer to journal articles and textbooks in the comments of a
+program for explanation of how it functions, even though they are nonfree. This is because
+we don’t include such things in the GNU system even if they are free—they are outside the
+scope of what a software distribution needs to include.
+Referring to a web site that describes or recommends a nonfree program is promoting
+that program, so please do not make links to (or mention by name) web sites that contain
+such material. This policy is relevant particularly for the web pages for a GNU package.
+What about chains of links? Following links from nearly any web site can lead eventually
+to promotion of nonfree software; this is inherent in the nature of the web. Here’s how we
+treat that.
+You should not refer to AT&T’s web site if that use recommends AT&T’s nonfree soft-
+ware packages; you should not refer to a page p that links to AT&T’s site presenting it as a
+place to get some nonfree program, because that part of the page p itself recommends and
+legitimizes the nonfree program.
+However, if p contains a link to AT&T’s web site for some other purpose (such as long-
+distance telephone service), that is no reason you should not link to p.
+A web page recommends a program in an implicit but particularly strong way if it
+requires users to run that program in order to use the page. Many pages contain JavaScript
+code which they hyper-recommend in this way. This JavaScript code may be free or nonfree,
+but nonfree is the usual case.
+If the purpose for which you would refer to the page cannot be carried out without
+running nonfree JavaScript code, then you should not refer to it. Thus, if the purpose of
+referring to the page is for people to view a video, or subscribe to a mailing list, and the
+viewing or subscribing fail to work if the user’s browser blocks the nonfree JavaScript code,
+then don’t refer to that page. References to ‘github.com’ usually have this problem, since
+it requires the user to run nonfree software even to make an account.

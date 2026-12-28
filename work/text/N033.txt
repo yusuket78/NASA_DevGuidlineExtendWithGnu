@@ -1,0 +1,56 @@
+NASA-STD-8739.8B
+NPR
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+7150.2
+#
+Section
+3.11.8 210 The project manager shall identify software
+requirements for the collection, reporting, and
+storage of data relating to the detection of
+adversarial actions.
+1. Confirm that the software requirements exist for
+collecting, reporting, and storing data relating to the
+detection of adversarial actions.
+3.12 Software Bi-Directional Traceability
+3.12.1 052 The project manager shall perform, record, and
+maintain bi-directional traceability between the
+following software elements:
+1. Confirm that bi-directional traceability has been
+completed, recorded, and maintained.
+2. Confirm that the software traceability includes
+traceability to any hazard that includes software.
+Bi-directional Traceability
+Class
+A, B,
+and C
+Class
+D
+Class
+F
+Higher-level requirements to the
+software requirements
+X X
+Software requirements to the
+system hazards
+X X
+Software requirements to the
+software design components
+X
+Software design components to the
+software code
+X
+Software requirements to the
+software verification(s)
+X X X
+Software requirements to the
+software non-conformances X X X
+4 Software Engineering (Life-Cycle) Requirements
+4.1 Software Requirements
+4.1.2 050 The project manager shall establish, capture,
+record, approve, and maintain software
+requirements, including requirements for COTS,
+1. Confirm that all software requirements are
+established, captured, and documented as part of the
+technical specification, including requirements for
+33 of 65

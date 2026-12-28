@@ -1,0 +1,44 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	60
+104.9	682.0	522.0	9.7	Each program-name variable should come with an options variable that is used to supply
+90.0	668.6	522.0	10.0	options to the program. Append ‘FLAGS’ to the program-name variable name to get the
+90.0	655.4	522.0	10.0	options variable name—for example, BISONFLAGS. (The names CFLAGS for the C compiler,
+90.0	642.3	522.0	10.0	YFLAGS for yacc, and LFLAGS for lex, are exceptions to this rule, but we keep them because
+90.0	629.1	522.0	10.0	they are standard.) Use CPPFLAGS in any compilation command that runs the preprocessor,
+90.0	616.0	522.0	10.0	and use LDFLAGS in any compilation command that does linking as well as in any direct use
+90.0	602.8	116.9	10.0	of ld.
+104.9	585.0	522.0	9.7	If there are C compiler options that must be used for proper compilation of certain files,
+90.0	571.6	522.0	10.0	do not include them in CFLAGS. Users expect to be able to specify CFLAGS freely themselves.
+90.0	558.4	522.0	10.0	Instead, arrange to pass the necessary options to the C compiler independently of CFLAGS,
+90.0	545.6	522.0	9.7	by writing them explicitly in the compilation commands or by defining an implicit rule, like
+90.0	532.4	110.7	9.7	this:
+118.8	517.1	170.6	7.5	CFLAGS = -g
+118.8	506.7	241.2	7.5	ALL_CFLAGS = -I. $(CFLAGS)
+118.8	496.2	142.3	7.5	.c.o:
+156.5	485.8	330.6	7.5	$(CC) -c $(CPPFLAGS) $(ALL_CFLAGS) $<
+104.9	467.2	522.0	10.0	Do include the ‘-g’ option in CFLAGS, because that is not required for proper compilation.
+90.0	454.4	522.0	9.7	You can consider it a default that is only recommended. If the package is set up so that it
+90.0	440.9	522.0	10.0	is compiled with GCC by default, then you might as well include ‘-O’ in the default value
+90.0	427.8	175.3	10.0	of CFLAGS as well.
+104.9	409.7	522.0	10.0	Put CFLAGS last in the compilation command, after other variables containing compiler
+90.0	396.5	369.3	10.0	options, so the user can use CFLAGS to override the others.
+104.9	378.4	522.0	10.0	CFLAGS should be used in every invocation of the C compiler, both those which do
+90.0	365.6	281.0	9.7	compilation and those which do linking.
+104.9	347.2	522.0	10.0	Every Makefile should define the variable INSTALL, which is the basic command for
+90.0	334.4	240.5	9.7	installing a file into the system.
+104.9	316.0	522.0	10.0	Every Makefile should also define the variables INSTALL_PROGRAM and INSTALL_DATA.
+90.0	302.8	522.0	10.0	(The default for INSTALL_PROGRAM should be $(INSTALL); the default for INSTALL_DATA
+90.0	289.7	522.0	10.0	should be ${INSTALL} -m 644.) Then it should use those variables as the commands for
+90.0	276.8	522.0	9.7	actual installation, for executables and non-executables respectively. Minimal use of these
+90.0	263.7	194.8	9.7	variables is as follows:
+118.8	245.3	325.0	9.1	$(INSTALL_PROGRAM) foo $(bindir)/foo
+118.8	232.1	365.1	9.1	$(INSTALL_DATA) libfoo.a $(libdir)/libfoo.a
+104.9	214.0	522.0	10.0	However, it is preferable to support a DESTDIR prefix on the target files, as explained in
+90.0	201.2	169.2	9.7	the next section.
+104.9	183.1	522.0	9.7	It is acceptable, but not required, to install multiple files in one command, with the final
+90.0	169.9	251.4	9.7	argument being a directory, as in:
+118.8	151.5	347.9	9.1	$(INSTALL_PROGRAM) foo bar baz $(bindir)
+90.0	125.2	360.8	12.0	7.2.4 DESTDIR: Support for Staged Installs
+90.0	108.0	422.8	10.0	DESTDIR is a variable prepended to each installed target file, like this:
+118.8	89.9	382.3	9.1	$(INSTALL_PROGRAM) foo $(DESTDIR)$(bindir)/foo
+118.8	76.8	422.3	9.1	$(INSTALL_DATA) libfoo.a $(DESTDIR)$(libdir)/libfoo.a

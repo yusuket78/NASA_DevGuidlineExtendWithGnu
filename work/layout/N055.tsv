@@ -1,0 +1,40 @@
+240.4	739.9	363.0	15.5	NASA-STD-8739.8B
+81.4	706.2	538.1	13.3	Note: The use of analysis tools may include the verification and validation of the analysis tools
+81.4	692.4	531.9	13.3	used by the development project in the process of developing the software. The results may be
+81.4	678.6	524.7	13.3	from static code analysis, software composition analysis, dynamic code analysis, cyclomatic
+81.4	664.8	312.0	13.3	complexity, or other code quality analysis tools.
+81.4	639.0	532.8	13.3	4.4.2.38 The IV&V Provider shall verify and validate the relationship between the software
+81.4	625.2	493.9	13.3	design elements and the associated software units is correct, consistent, and complete.
+81.4	599.4	536.2	13.3	4.4.2.39 The IV&V Provider shall verify and validate that the relationship between software
+81.4	585.6	497.2	13.3	code components and corresponding requirements is correct, complete, and consistent.
+81.4	559.8	507.1	13.3	Note: For all of the implementation requirements, it is with code that the development of
+81.4	546.0	489.6	13.3	software reaches its lowest level of abstraction and that the software capabilities are
+81.4	532.2	533.9	13.3	implemented. Evaluating the relationship between the source code and the design components
+81.4	518.4	530.3	13.3	and requirements provides evidence that only the specified requirements and components are
+81.4	504.6	534.4	13.3	in the system. Evaluating the relationship between the source code and the design components
+81.4	490.8	520.6	13.3	and requirements helps minimize one aspect of the emergence of unexpected behaviors: the
+81.4	477.0	518.5	13.3	inclusion of behaviors not specified in the requirements. The overall analysis of the code is
+81.4	463.2	521.4	13.3	essential in assuring that the code does implement the required software behaviors. From a
+81.4	449.4	527.2	13.3	safety perspective, it is important to evaluate the code and assure that known software safety
+81.4	435.6	535.9	13.3	and security issues such as buffer overflows and type mismatches, among many others, are not
+81.4	421.8	301.0	13.3	used in safety-critical aspects of the software.
+81.4	396.0	520.6	13.3	4.4.2.40 The IV&V Provider shall verify and validate that test plans, test procedures, test
+81.4	382.2	519.2	13.3	cases, test environment (including simulations), and test design at all levels of testing (unit,
+81.4	368.4	531.9	13.3	integration, system, acceptance, etc.) are correct, complete, and consistent for verification and
+81.4	354.6	448.0	13.3	validation of the source code and system functions allocated to the software.
+81.4	328.8	534.0	13.3	4.4.2.41 The IV&V Provider shall verify and validate that the relationships between the test
+81.4	315.0	539.1	13.3	plans, test procedures, test cases, test design, and source code and system functions allocated to
+81.4	301.2	321.4	13.3	the software are correct, complete, and consistent.
+81.4	275.4	527.0	13.3	4.4.2.42 The IV&V Provider shall verify that the test plans, test cases, test design, and test
+81.4	261.6	530.7	13.3	procedures contain objective acceptance criteria that support the verification of the associated
+81.4	247.8	364.4	13.3	requirements for both nominal and off-nominal conditions.
+81.4	222.0	522.5	13.3	4.4.2.43 The IV&V Provider shall verify that the software test results meet the associated
+81.4	208.1	475.2	13.3	acceptance criteria to ensure that the software correctly implements the associated
+81.4	194.3	146.9	13.3	requirements.
+81.4	168.5	483.3	13.3	Note: The IV&V Provider assesses the testing artifacts within the system’s meaning
+81.4	154.7	497.4	13.3	concerning the desired capabilities and expected operational system environment. The
+81.4	140.9	502.3	13.3	assessment includes an examination of testing at system boundary conditions to include
+81.4	127.1	532.4	13.3	unexpected conditions. The testing analysis assures that the project tests all requirements and
+81.4	113.3	497.7	13.3	that the system does what the requirements state it should do. The testing analysis also
+81.4	99.5	503.9	13.3	includes analysis of the traceability information between the tests and the requirements.
+281.7	26.6	321.7	13.3	55 of 65

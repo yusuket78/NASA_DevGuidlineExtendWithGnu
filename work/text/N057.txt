@@ -1,0 +1,41 @@
+NASA-STD-8739.8B
+b. The second level of tailoring is the project’s Software Requirements Mapping Matrix, see
+NPR 7150.2.
+c. The third level of tailoring is the tailoring by the Software Assurance TA of the Software
+Assurance and Software Safety Standard requirements that correspond to the project’s
+Software Requirements Mapping Matrix requirements.
+The Software Assurance and Software Safety Standard establishes a baseline set of
+requirements for software assurance, software safety, and IV&V to reduce risks on NASA projects
+and programs. Each project has unique circumstances, and tailoring can modify the requirements
+set for software assurance, software safety, and IV&V effort. Determining the tailoring of
+requirements is a joint software engineering effort and SMA effort, including acceptable technical
+and programmatic risk posture, Agency priorities, size, and complexity. Requirements can be
+tailored more broadly across a group of similar projects, programs, organizations, or other
+collections of similar software development efforts.
+Per SWE-121, the software assurance organization maintains a requirement mapping
+matrix or multiple requirements mapping matrices against requirements in the Software Assurance
+and Software Safety Standard, including those delegated to other parties or accomplished by
+contract vehicles. Per SWE-013 and SWE-039, the software assurance organization conducts risk
+assessment efforts to determine the software assurance, software safety, and IV&V tasks to be
+performed and the rigor of each task. The software assurance organization develops, maintains,
+and executes plans and procedures that cover the entire software life-cycle and, as a minimum,
+address the Software Assurance and Safety Standard requirements with approved tailoring.
+The SMA management determines the approval of the Software Assurance and Software
+Safety Standard tailoring at the Center Level in conjunction with the project. The request for relief
+from a requirement includes the rationale, a risk evaluation, and reference to all material that
+justifies supporting acceptance. The organization submitting the tailoring request informs the next
+higher level of involved management of the tailoring request in a timely manner. The
+dispositioning organization reviews the request with the other organizations that could be impacted
+or have a potential risk (i.e., to safety, quality, cybersecurity, health) with the proposed changes;
+and obtains the concurrence of those organizations.
+If a system or subsystem development evolves to meet a higher or lower software
+classification defined in NPR 7150.2, the software assurance, software safety, and IV&V
+organizations shall update their plan(s) to fulfill the applicable requirements per the Requirements
+Mapping Matrix and any approved changes and initiate adjustments to applicable contracts to meet
+the modified requirements.
+The responsibilities for approving changes to the software engineering requirements are
+in the NPR 7150.2. When the requirement and software class are applicable, the projects record the
+risk and rationale for any requirement not completely implemented by the project. The projects can
+document their related mitigations and risk acceptance in the approved Requirements Mapping
+Matrix.
+57 of 65

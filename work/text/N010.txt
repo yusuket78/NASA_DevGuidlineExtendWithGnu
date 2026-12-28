@@ -1,0 +1,40 @@
+NASA-STD-8739.8B
+analysis may include identifying missing, incomplete, or inaccurate products, relationships,
+deliverables, activities, required actions, etc.
+Approve. When the responsible originating official, or designated decision authority, of a
+document, report, condition, etc., has agreed, via their signature, to the content and indicates the
+document is ready for release, baselining, distribution, etc. Usually, there are one “approver” and
+several stakeholders who would need to “concur” for official acceptance of a document, report,
+etc. (for example, the project manager would approve the Software Development Plan, but SMA
+would concur on it.)
+Assess. Judge results against plans or work product requirements. Assess includes judging for
+practicality, timeliness, correctness, completeness, compliance, evaluation of rationale, etc.,
+reviewing activities performed, and independently tracking corrective actions to closure.
+Assure. When software assurance personnel make certain that others have performed the
+specified software assurance, management, and engineering activities.
+Audit. (1) systematic, independent, and documented process for obtaining audit evidence and
+evaluating it objectively to determine the extent to which audit criteria are fulfilled (2)
+independent examination of a work product or set of work products to assess compliance with
+specifications, standards, contractual agreements, or other criteria (3) independent examination
+of a software product, software process, or set of software processes to assess compliance with
+specifications, standards, contractual agreements, or other criteria (4) systematic, independent,
+documented process for obtaining records, statements of fact, or other relevant information and
+assessing them objectively, to determine the extent to which specified requirements are fulfilled.
+Note: An audit can be an internal audit (first-party) or an external audit (second party or a third
+party), and it can be a combined or integrated audit (combining two or more disciplines). Audit
+results are a clear indication of whether the audit criteria have been met. (IEEE Definition)
+Concur. A documented agreement that a proposed course of action is acceptable.
+Condition. (1) measurable qualitative or quantitative attribute that is stipulated for a
+requirement and that indicates a circumstance or event under which a requirement applies (2)
+description of a contingency to be considered in the representation of a problem, or a reference to
+other procedures to be considered as part of the condition (3) true or false logical predicate (4)
+logical predicate involving one or more behavior model elements (5) Boolean expression
+containing no Boolean operators.
+Configuration Item. An aggregation of hardware, software, or both established and baselined,
+with any modifications tracked and managed. Examples include requirements document, data
+block, Use Case, or unit of code.
+Confirm. Checks to see that activities specified in the software engineering requirements are
+adequately done and evidence of the activities exists as proof. Confirm includes ensuring
+activities are done completely and correctly and have expected content according to approved
+tailoring.
+10 of 65

@@ -1,0 +1,36 @@
+NASA-STD-8739.8B
+4. SOFTWARE ASSURANCE AND SOFTWARE SAFETY
+REQUIREMENTS
+4.1 Software Assurance Description
+Software assurance is the level of confidence that software is free from vulnerabilities,
+either intentionally designed into the software or accidentally inserted at any time during its life-
+cycle, and that the software functions in an intended manner and that the software does not
+function in an unintended manner. The objectives of the Software Assurance and Software
+Safety Standard include:
+a. Ensuring that the processes, procedures, and products used to produce and sustain the
+software conform to all specified requirements and standards that govern those processes,
+procedures, and products.
+b. Ensuring that the software systems are safe and that the software safety-critical requirements
+and processes are followed.
+c. Ensuring that the software systems are secure.
+Project and SMA Management support of the software assurance function is essential
+for software assurance processes to be effective. The software assurance support minimally
+includes:
+a. Management is familiar with and understands the software assurance function’s purposes,
+concepts, practices, and needs.
+b. Management provides the software assurance activities with skilled resources (people,
+equipment, knowledge, methods, facilities, and tools) to accomplish their project
+responsibilities.
+c. Management receives and acts upon information provided by the software assurance function
+throughout a project.
+The Software Assurance and Software Safety Standard’s requirements apply to
+organizations in their roles as both Acquirers and Providers. A single organization can use the
+standard in a self-imposed mode or in a multi-party situation. The same organization or different
+organizations can implement the Software Assurance and Software Safety Standard’s
+requirements, and the job can originate from a Memorandum of Agreement, Memorandum of
+Understanding, or a contract.
+4.2 Safety-Critical Software Determination
+Software is classified as safety-critical if it meets at least one of the following criteria:
+a. Causes or contributes to a system hazardous condition/event,
+b. Provides control or mitigation for a system hazardous condition/event,
+15 of 65

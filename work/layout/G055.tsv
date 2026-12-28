@@ -1,0 +1,37 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 51
+118.8	681.7	325.0	9.1	(term-undecodable-input): New tests.
+118.8	655.4	376.5	9.1	2019-06-15 Paul Eggert <eggert@cs.ucla.edu>
+118.8	629.1	376.5	9.1	Port to platforms where tputs is in libtinfow
+118.8	602.8	519.7	9.1	* configure.ac (tputs_library): Also try tinfow, ncursesw (Bug#33977).
+118.8	576.5	353.6	9.1	2019-02-08 Eli Zaretskii <eliz@gnu.org>
+118.8	550.2	479.6	9.1	Improve documentation of ’date-to-time’ and ’parse-time-string’
+118.8	523.9	382.3	9.1	* doc/lispref/os.texi (Time Parsing): Document
+118.8	510.8	456.7	9.1	’parse-time-string’, and refer to it for the description of
+118.8	497.6	296.3	9.1	the argument of ’date-to-time’.
+118.8	471.3	468.2	9.1	* lisp/calendar/time-date.el (date-to-time): Refer in the doc
+118.8	458.2	462.4	9.1	string to ’parse-time-string’ for more information about the
+118.8	445.0	353.6	9.1	format of the DATE argument. (Bug#34303)
+104.9	427.2	522.0	9.7	If you mention the names of the modified functions or variables, it’s important to name
+90.0	414.1	522.0	9.7	them in full. Don’t abbreviate function or variable names, and don’t combine them. Sub-
+90.0	400.9	522.0	9.7	sequent maintainers will often search for a function name to find all the change log entries
+90.0	387.8	486.8	9.7	that pertain to it; if you abbreviate the name, they won’t find it when they search.
+104.9	369.7	522.0	9.7	For example, some people are tempted to abbreviate groups of function names by writing
+90.0	356.2	522.0	10.0	‘* register.el ({insert,jump-to}-register)’; this is not a good idea, since searching
+90.0	343.1	428.5	10.0	for jump-to-register or insert-register would not find that entry.
+104.9	325.3	522.0	9.7	Separate unrelated change log entries with blank lines. Don’t put blank lines between
+90.0	312.2	522.0	9.7	individual changes of an entry. You can omit the file name and the asterisk when successive
+90.0	299.0	275.6	9.7	individual changes are in the same file.
+104.9	280.6	522.0	10.0	Break long lists of function names by closing continued lines with ‘)’, rather than ‘,’,
+90.0	267.5	522.0	10.0	and opening the continuation with ‘(’. This makes highlighting in Emacs work better. Here
+90.0	254.6	158.2	9.7	is an example:
+118.8	236.2	399.4	9.1	* src/keyboard.c (menu_bar_items, tool_bar_items)
+118.8	223.1	445.3	9.1	(Fexecute_extended_command): Deal with ’keymap’ property.
+104.9	205.0	522.0	10.0	The easiest way to add an entry to ChangeLog is with the Emacs command M-x
+90.0	191.8	522.0	10.0	add-change-log-entry, or its variant C-x 4 a (add-change-log-entry-other-window).
+90.0	179.0	522.0	9.7	This automatically collects the name of the changed file and the changed function or
+90.0	165.9	522.0	9.7	variable, and formats a change log entry according to the conventions described above,
+90.0	152.7	485.4	9.7	leaving it up to you to describe the changes you made to that function or variable.
+104.9	134.6	522.0	9.7	When you install someone else’s changes, put the contributor’s name in the change log
+90.0	121.5	419.1	9.7	entry rather than in the text of the entry. In other words, write this:
+118.8	103.1	325.0	9.1	2002-07-14 John Doe <jdoe@gnu.org>
+164.6	76.8	302.1	9.1	* sewing.c: Make it sew.

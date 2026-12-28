@@ -1,0 +1,199 @@
+﻿SWE,作業連番,PDF頁,保証安全作業
+033,1,17,1. Confirm that the options for software acquisition versus development have been evaluated. 
+033,2,17,"2. Confirm the flow down of applicable software engineering, software assurance, and software safety requirements on all acquisition activities. (NPR 7150.2 and NASA-STD-8739.8). "
+033,3,17,3. Assess any risks with acquisition versus development decision(s).
+013,4,17,"1. Confirm that all plans, including security plans, are in place and have expected content for the life-cycle events, with proper tailoring for the classification of the software. "
+013,5,17,"2. Develop and maintain a Software Assurance Plan following the content defined in NASA-HDBK-2203 for a software assurance plan, including software safety."
+024,6,17,"1. Assess plans for compliance with NPR 7150.2 requirements, NASA-STD-8739.8, including changes to commitments. "
+024,7,17,"2. Confirm that closure of corrective actions associated with the performance of software activities against the software plans, including closure rationale."
+034,8,18,"1. Confirm software acceptance criteria are defined and assess the criteria based on guidance in the NASA Software Engineering Handbook, NASA- HDBK-2203."
+036,9,18,"1. Confirm the following are approved, implemented, and updated per requirements: a. Software processes, including software assurance, software safety, and IV&V processes. b. Software documentation plans, c. List of developed electronic products, deliverables, and d. List of tasks required or needed for the project’s software development. "
+036,10,18,"2. Confirm that any required government actions are established and maintained upon receipt of deliverables (e.g., approvals, reviews)."
+037,11,18,1. Confirm that milestones for reviewing and auditing software developer progress are defined and documented. 
+037,12,18,2. Participate in project milestones reviews.
+039,13,"18,19",1. Confirm that software developer(s) periodically report status and provide insight to the project manager. 
+039,14,"18,19",2. Monitor product integration. 
+039,15,"18,19",3. Analyze the verification activities to ensure adequacy. 
+039,16,"18,19","4. Assess trade studies, source data, software reviews, and technical interchange meetings. "
+039,17,"18,19",5. Perform audits on software development processes and practices at least once every two years. 
+039,18,"18,19",6. Develop and provide status reports. 
+039,19,"18,19","7. Develop and maintain a list of all software assurance review discrepancies, risks, issues, findings, and concerns. "
+039,20,"18,19","8. Confirm that the project manager provides responses to software assurance and software safety submitted issues, findings, and risks and that the project manager tracks software assurance and software safety issues, findings, and risks to closure."
+040,21,19,1. Confirm that software artifacts are available in electronic format to NASA.
+042,22,19,1. Confirm that software developers provide NASA with electronic access to the source code generated for the project in a modifiable form.
+139,23,19,"1. Assess that the project's software requirements, products, procedures, and processes are compliant with the NPR 7150.2 requirements per the software classification and safety criticality for software."
+121,24,20,1. Confirm that any requirement tailoring in the Requirements Mapping Matrix has the required approvals. 
+121,25,20,2. Develop a tailoring matrix of software assurance and software safety requirements.
+125,26,20,1. Confirm that the project maintains a requirements mapping matrix (matrices) for all requirements in NPR 7150.2. 
+125,27,20,2. Maintain the requirements mapping matrix (matrices) for requirements in NASA-STD-8739.8.
+027,28,20,"1. Confirm that the conditions listed in ""a"" through ""f"" are complete for any COTS, GOTS, MOTS, OSS, or reused software that is acquired or used."
+015,29,22,"1. Confirm that the required number of software cost estimates are complete and include software assurance cost estimate(s) for the project, including a cost estimate associated with handling safety-critical software and safety-critical data."
+151,30,23,"1. Assess the project's software cost estimate(s) to determine if the stated criteria listed in ""a"" through ""f"" are satisfied."
+174,31,23,"1. Confirm that all the software planning parameters, including size and effort estimates, milestones, and characteristics, are submitted to a Center repository. "
+174,32,23,2. Confirm that all software assurance and software safety software estimates and planning parameters are submitted to an organizational repository.
+016,33,24,1. Assess that the software schedule satisfies the conditions in the requirement. 
+016,34,24,"2. Develop a software assurance schedule, including software assurance products, audits, reporting, and reviews."
+018,35,24,"1. Confirm the generation and distribution of periodic reports on software schedule activities, metrics, and status, including reports of software assurance and software safety schedule activities, metrics, and status. "
+018,36,24,2. Confirm closure of any project software schedule issues.
+046,37,24,1. Confirm the project's schedules including the software assurance’s/software safety’s schedules are updated.
+017,38,24,"1. Confirm that any project-specific software training has been planned, tracked, and completed for project personnel, including software assurance and software safety personnel. "
+017,39,24,2. Confirm that software assurance and software safety personnel have completed the basic software assurance and/or software safety training.
+020,40,25,1. Perform a software classification or concur with the engineering software classification of software per the descriptions in NPR 7150.2.
+176,41,25,1. Confirm that records of the software Requirements Mapping Matrix and each software classification are maintained and updated for the life of the project.
+022,42,25,"1. Perform software assurance, software safety and IV&V (if required) according to the software assurance and software safety standard requirements in NASA-STD-8739.8, Software Assurance and Software Safety Standard and the Project’s software assurance plan."
+141,43,25,1. Confirm that IV&V requirements (section 4.4) are complete on projects required to have IV&V.
+131,44,26,1. Confirm that the IV&V Project Execution Plan (IPEP) exists.
+178,45,26,"1. Confirm that IV&V has access to the software development artifacts, products, source code, and data required to perform the IV&V analysis efficiently and effectively."
+179,46,26,"1. Confirm that the project manager responds to IV&V submitted issues, findings, and risks and that the project manager tracks IV&V issues, findings, and risks to closure."
+205,47,"26,27","1. Confirm that the hazard reports or safety data packages contain all known software contributions or events where software, either by its action, inaction, or incorrect action, leads to a hazard. "
+205,48,"26,27","2. Assess that the hazard reports identify the software components associated with the system hazards per the criteria defined in NASA-STD- 8739.8, Appendix A. "
+205,49,"26,27","3. Assess that hazard analyses (including hazard reports) identify the software components associated with the system hazards per the criteria defined in NASA-STD- 8739.8, Appendix A. "
+205,50,"26,27",4. Confirm that the traceability between software requirements and hazards with software contributions exists. 
+205,51,"26,27",5. Develop and maintain a software safety analysis throughout the software development life-cycle.
+023,52,27,1. Confirm that the identified safety-critical software components and data have implemented the safety- critical software assurance requirements listed in this standard.
+134,53,"27,28","1. Analyze the software requirements and the software design and work with the project to implement NPR 7150.2 requirement items ""a"" through ""l."" "
+134,54,"27,28","2. Assess that the source code satisfies the conditions in the NPR 7150.2 requirement ""a"" through ""l"" for safety-critical and mission-critical software at each code inspection, test review, safety review, and project review milestone. "
+134,55,"27,28","3. Confirm that the values of the safety-critical loaded data, uplinked data, rules, and scripts that affect hazardous system behavior have been tested. "
+134,56,"27,28","4. Analyze the software design to ensure: a. Use of partitioning or isolation methods in the design and code, b. That the design logically isolates the safety-critical design elements and data from those that are non- safety-critical. "
+134,57,"27,28",5. Participate in software reviews affecting safety- critical software products.
+219,58,28,1. Confirm that 100% code test coverage is addressed for all identified software safety-critical software components or that software developers provide a risk assessment explaining why the test coverage is not possible for the safety-critical code component.
+220,59,28,"1. Confirm that all identified safety-critical software components have a cyclomatic complexity value of 15 or lower. If not, assure that software developers provide a risk assessment explaining why the cyclomatic complexity value needs to be higher than 15 and why the software component cannot be structured to be lower than 15."
+146,60,29,"1. Assess that the approach for the auto-generation software source code is defined, and the approach satisfies at least the conditions “a” through “g.”"
+206,61,29,"1. Confirm that NASA, engineering, project, software assurance, and IV&V have electronic access to the models, simulations, and associated data used as inputs for auto-generation of software."
+032,62,30,"1. Confirm that Class A and B software acquired, developed, and maintained by NASA is performed by an organization with a non-expired CMMI-DEV rating, as per the NPR 7150.2 requirement. "
+032,63,30,"2. Assess potential process-related issues, findings, or risks identified from the CMMI assessment findings. "
+032,64,30,3. Perform audits on the software development and software assurances processes.
+147,65,30,1. Confirm that the project has considered reusability for its software development activities.
+148,66,31,1. Confirm that any project software contributed as a reuse candidate has the identified information in items “a” through “e.”
+156,67,32,"1. Confirm the project has performed a software cybersecurity assessment on the software components per the Agency security policies and the project requirements, including risks posed by the use of COTS, GOTS, MOTS, OSS, or reused software components."
+154,68,32,"1. Confirm that cybersecurity risks, along with their mitigations, are identified and managed."
+157,69,32,"1. For software products with communications capabilities, confirm that the software requirements and software design documentation and software implementation address unauthorized access per the requirements contained in the Space System Protection Standard, NASA-STD-1006."
+159,70,32,1. Confirm that testing is complete for the cybersecurity mitigation. 
+159,71,32,2. Assess the quality of the cybersecurity mitigation implementation testing and the test results.
+207,72,32,"1. Assess that the software coding guidelines (e.g., coding standards) includes secure coding practices."
+185,73,32,1. Analyze the engineering data or perform independent static code analysis to verify that the code meets the project’s secure coding standard requirements.
+210,74,33,"1. Confirm that the software requirements exist for collecting, reporting, and storing data relating to the detection of adversarial actions."
+052,75,33,"1. Confirm that bi-directional traceability has been completed, recorded, and maintained. "
+052,76,33,2. Confirm that the software traceability includes traceability to any hazard that includes software.
+050,77,"33,34","1. Confirm that all software requirements are established, captured, and documented as part of the technical specification, including requirements for COTS, GOTS, MOTS, OSS, or reused software components."
+051,78,34,"1. Perform a software assurance analysis on the detailed software requirements to analyze the software requirement sources and identify any incorrect, missing, or incomplete requirements."
+184,79,34,"1. Analyze that the software requirements documentation contains the software related safety constraints, controls, mitigations, and assumptions between the hardware, operator, and the software."
+053,80,34,"1. Confirm the software requirements changes are documented, tracked, approved, and maintained throughout the project life-cycle."
+054,81,34,"1. Monitor identified differences among requirements, project plans, and software products to confirm they are addressed."
+055,82,34,1. Confirm that the project software testing has shown that software functions as expected in the customer environment.
+057,83,"34,35","1. Assess that the software architecture addresses or contains the software structure, qualities, interfaces, and external/internal components. "
+057,84,"34,35",2. Analyze the software architecture to assess whether software safety and mission assurance requirements are met.
+143,85,35,1. Assess the results of or participate in software architecture review activities held by the project.
+058,86,35,1. Assess the software design against the hardware and software requirements and identify any gaps. 
+058,87,35,"2. Assess the software design to verify that the design is consistent with the software architectural design concepts and that the software design describes the lower-level units to be coded, compiled, and tested. "
+058,88,35,3. Assess that the design does not introduce undesirable behaviors or unnecessary capabilities. 
+058,89,35,4. Confirm that the software design implements all of the required safety-critical functions and requirements. 
+058,90,35,5. Perform a software assurance design analysis.
+060,91,35,1. Confirm that the software code implements the software designs. 
+060,92,35,2. Confirm that the code does not contain functionality not defined in the design or requirements.
+061,93,36,"1. Analyze that the software code conforms to all required software coding methods, rules, and principles."
+135,94,36,1. Confirm the static analysis tool(s) are used with checkers to identify security and coding errors and defects. 
+135,95,36,"2. Assess that the project addresses the results from the static analysis tools used by software assurance, software safety, engineering, or the project. "
+135,96,36,3. Confirm that the software code has been scanned for security defects and confirm the result. 
+135,97,36,"4. Confirm the code coverage data, per SWE-219. "
+135,98,36,"5. Confirm the software complexity data, per SWE- 220."
+062,99,36,"1. Confirm that the project successfully executes the required unit tests, particularly those testing safety- critical functions. "
+062,100,36,"2. Confirm that the project addresses or otherwise tracks to closure errors, defects, or problem reports found during unit tests."
+186,101,36,"1. Confirm that the project maintains the procedures, scripts, results, and data needed to repeat the unit testing (e.g., as-run scripts, test procedures, results)."
+063,102,36,1. Confirm that the project creates a correct software version description for each software release. 
+063,103,36,"2. For each software release, confirm that the software has been scanned for security defects and coding standard compliance and confirm the results."
+136,104,37,1. Confirm that the software tool(s) needed to create and maintain software is validated and accredited.
+065a,105,37,"1. Confirm that software test plans have been established, contain correct content, and are maintained. "
+065a,106,37,"2. Confirm that the software test plan addresses the verification of safety-critical software, specifically the off-nominal scenarios."
+065b,107,37,1. Confirm that the test procedures have been established and are updated when changes to tests or requirements occur. 
+065b,108,37,"2. Analyze the software test procedures for: a. Coverage of the software requirements. b. Acceptance or pass/fail criteria, c. The inclusion of operational and off-nominal conditions, including boundary conditions, d. Requirements coverage and hazards per SWE-066 and SWE-192, respectively. e. Requirements coverage for cybersecurity per SWE-157 and SWE-210."
+065c,109,"37,38",1. Confirm that the project creates and maintains any code specifically written to perform test procedures in a software configuration management system. 
+065c,110,"37,38",2. Confirm that the project records all issues and discrepancies in code specifically written to perform test procedures. 
+065c,111,"37,38",3. Confirm that the project tracks closure errors and defects found in code specifically written to perform test procedures.
+065d,112,38,1. Confirm that the project creates and maintains the test reports throughout software integration and test. 
+065d,113,38,"2. Confirm that the project records the test report data and contains the as-run test data, the test results, and required approvals. "
+065d,114,38,3. Confirm that the project records all issues and discrepancies found during each test. 
+065d,115,38,4. Confirm that the project tracks to closure errors and defects found during testing.
+066,116,38,1. Confirm test coverage of the requirements through the execution of the test procedures. 
+066,117,38,2. Perform test witnessing for safety-criticality software. 
+066,118,38,"3. Confirm that any newly identified software contributions to hazards, events, or conditions found during testing are in the system safety data package."
+187,119,38,1. Confirm that software items to be tested are under configuration management before the start of testing. 
+187,120,38,2. Confirm the project maintains the software items under configuration management through the completion of testing.
+068,121,38,1. Confirm that test results are assessed and recorded. 
+068,122,38,2. Confirm that the project documents software non- conformances in a tracking system. 
+068,123,38,3. Confirm that test results are sufficient verification artifacts for the hazard reports.
+070,124,39,"1. Confirm that the software models, simulations, and analysis tools used to achieve the qualification of flight software or flight equipment have been validated and accredited."
+071,125,39,"1. Analyze that software test plans and software test procedures cover the software requirements and provide adequate verification of hazard controls, specifically the off-nominal scenarios."
+073,126,39,1. Confirm that the project validates the software components on the targeted platform or a high- fidelity simulation.
+189,127,39,"1. Confirm that code coverage measurements have been selected, performed, tracked, recorded, and communicated with each release."
+190,128,39,1. Confirm that the project performs code coverage analysis using the results of the tests or a code coverage tool. 
+190,129,39,2. Analyze the code coverage measurements for uncovered software code. 
+190,130,39,"3. Assess any uncovered software code for potential risk, issues, or findings."
+191,131,"39,40",1. Confirm that the project plans regression testing and that the regression testing is adequate and includes retesting of all safety-critical code components. 
+191,132,"39,40",2. Confirm that the project performs the planned regression testing. 
+191,133,"39,40",3. Identify any risks and issues associated with the regression test set selection and execution. 
+191,134,"39,40",4. Confirm that the regression test procedures are updated to incorporate tests that validate the correction of critical anomalies.
+192,135,40,"1. Confirm that the project verifies the software requirements through testing, which trace to a hazardous event, cause, or mitigation techniques."
+193,136,40,"1. Confirm that the project develops acceptance tests for loaded or uplinked data, rules, and code that affect software and software system behavior. "
+193,137,40,"2. Confirm that the loaded or uplinked data, rules, scripts, or code that affects software and software system behavior are baselined in the software configuration system. "
+193,138,40,"3. Confirm that loaded or uplinked data, rules, scripts are verified as correct during operations, particularly for safety-critical operations."
+211,139,40,"1. Confirm that the project is testing COTS, GOTS, MOTS, OSS, or reused software components to the same level as developed software for its intended use."
+075,140,"40,41","1. Assess the maintenance, operations, and retirement plans for completeness of the required software engineering and software assurance activities. "
+075,141,"40,41","2. Confirm that the project implements software operations, software maintenance, and software retirement plans."
+077,142,41,"1. Confirm that the correct version of the products is provided, including as-built documentation and project records. "
+077,143,41,2. Perform audits for all deliveries on the configuration management processes to verify that all products are being delivered and are the correct versions.
+194,144,41,"1. Confirm that the project has identified the software requirements to be met, the approved changes to be implemented, and defects to be resolved for each delivery. "
+194,145,41,2. Confirm that the project has met all software requirements identified for delivery. 
+194,146,41,3. Confirm that approved changes have been implemented and tested. 
+194,147,41,4. Confirm that the approved changes to be implemented and the defects to be resolved have been resolved. 
+194,148,41,5. Approve or sign-off on the projects delivered products.
+195,149,41,1. Perform audits on the standards and processes used throughout maintenance based on the software classification.
+196,150,42,1. Confirm that the project has identified the records and software tools for archival. 
+196,151,42,2. Confirm the project has an archival location and the procedures for archiving and accessing software retirement or disposal products. 
+196,152,42,3. Confirm that the project archives all software and records as planned.
+079,153,42,1. Assess that a software configuration management plan has been developed and complies with the requirements in NPR 7150.2 and Center/project guidance.
+080,154,42,"1. Analyze proposed software and hardware changes to software products for impacts, particularly safety and security. "
+080,155,42,"2. Confirm: a. that the project tracks the changes, b. that the changes are approved and documented before implementation, c. that the implementation of changes is complete, and d. that the project tests the changes. "
+080,156,42,3. Confirm software changes follow the software change control process.
+081,157,43,1. Confirm that the project has identified the configuration items and their versions to be controlled. 
+081,158,43,"2. Assess that the software safety-critical items are configuration managed, including hazard reports and safety analysis."
+082,159,43,1. Confirm that software assurance has participation in software control activities. 
+082,160,43,2. Perform an audit against the configuration management procedures to confirm that the project follows the established procedures.
+083,161,43,1. Confirm that the project maintains records of the configuration status of the configuration items.
+084,162,43,1. Confirm that the project manager performed software configuration audits to determine the correct version of the software configuration items and verify that the results of the audit conform to the records that define them.
+085,163,43,"1. Confirm that the project establishes procedures for storage, processing, distribution, release, and support of deliverable software products. "
+085,164,43,2. Perform audits on the project to ensure that the project follows defined procedures for deliverable software products.
+045,165,44,1. Participate in or assess the results from any joint NASA/developer audits. Track any findings to closure.
+086,166,44,"1. Confirm and assess that a risk management process includes recording, analyzing, planning, tracking, controlling, and communicating all software risks and mitigation plans. "
+086,167,44,2. Perform audits on the risk management process for the software activities.
+087,168,44,1. Confirm that software peer reviews are performed and reported on for project activities. 
+087,169,44,2. Confirm that the project addresses the accepted software peer review findings. 
+087,170,44,3. Perform peer reviews on software assurance and software safety plans. 
+087,171,44,"4. Confirm that the source code satisfies the conditions in the NPR 7150.2 requirement SWE-134, ""a"" through ""l,"" based upon the software functionality for the applicable safety-critical requirements at each code inspection/review. "
+087,172,44,"5. For code peer reviews, confirm that all identified software safety-critical components have a cyclomatic complexity value of 15 or lower or develop a risk for the software safety-critical components with a cyclomatic complexity value over 15."
+088,173,45,"1. Confirm that the project meets the NPR 7150.2 criteria in ""a"" through ""d"" for each software peer review. "
+088,174,45,2. Confirm that the project resolves the actions identified from the software peer reviews. 
+088,175,45,3. Perform audits on the peer-review process.
+089,176,45,1. Confirm that the project records the software peer reviews or software inspection results measurements.
+090,177,45,"1. Confirm that a measurement program establishes, records, maintains, reports, and uses software assurance, management, and technical measures. "
+090,178,45,"2. Perform trending and analyses on metrics (quality metrics, defect metrics) and report. "
+090,179,45,3. Collect any identified Center/organizational metrics and submit them to the Center/organizational repository.
+093,180,45,1. Confirm software measurement data analysis conforms to documented analysis procedures. 
+093,181,45,2. Analyze software assurance measurement data collected.
+094,182,"45,46","1. Confirm access to software measurement data, analysis, and status as requested to the following entities: - Sponsoring Mission Directorate - NASA Chief Engineer - Center Technical Authorities - Headquarters SMA"
+199,183,46,"1. Confirm that the project monitors and updates planned measurements to ensure the software meets or exceeds performance and functionality requirements, including satisfying constraints. "
+199,184,46,2. Monitor and track any performance or functionality requirements that are not being met or are at risk of not being met.
+200,185,46,"1. Confirm that the project collects, tracks, and reports on the software volatility metrics. "
+200,186,46,2. Analyze software volatility measures to evaluate requirements stability as an early indicator of project problems.
+201,187,46,1. Confirm that all software non-conformances are recorded and tracked to resolution. 
+201,188,46,2. Confirm that accepted non-conformances include the rationale for the non-conformance.
+202,189,"46,47",1. Confirm that all software non-conformances severity levels are defined. 
+202,190,"46,47",2. Assess the application and accuracy of the defined severity levels to software non-conformances. 
+202,191,"46,47","3. Confirm that the project assigns severity levels to non-conformances associated with tools, COTS, GOTS, MOTS, OSS, reused software components, and applicable ground systems. "
+202,192,"46,47",4. Maintain or access the number of software nonconformances at each severity level for each software configuration item.
+203,193,47,"1. Confirm the evaluations of reported non- conformances for all COTS, GOTS, MOTS, OSS, or reused software components are occurring throughout the project life-cycle. "
+203,194,47,"2. Assess the impact of non-conformances on the project software's safety, quality, and reliability."
+204,195,47,"1. Perform or confirm that a root cause analysis has been completed on all identified high severity software nonconformances, the results are recorded, and the results have been assessed for adequacy. "
+204,196,47,2. Confirm that the project analyzed the processes identified in the root cause analysis associated with the high severity software non-conformances. 
+204,197,47,3. Assess opportunities for improvement on the processes identified in the root cause analysis associated with the high severity software non- conformances. 
+204,198,47,4. Perform or confirm tracking of corrective actions to closure on high severity software non- conformances.

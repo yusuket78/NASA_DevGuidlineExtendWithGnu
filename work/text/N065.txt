@@ -1,0 +1,56 @@
+Software Cause Areas
+to Consider
+Security and virus errors Unknown/Unknowns
+errors
+NASA-STD-8739.8B
+Potential Software Causes
+10. Failure of human interface software to check operator inputs
+11. Failure to pass along information or messages
+12. Display refresh rate leads to an incorrect operator response
+13. Lack of ordering scheme for hazardous event queues (such as alerts) in the human-
+computer interface (i.e., priority versus time of arrival, for example, when an abort
+must go to the top of the queue)
+14. Incorrect labeling of operator controls in the human interface software
+15. Failure to check for constraints in algorithms/specifications and valid boundaries
+16. Failure of human interface software to check operator inputs
+17. Failure to pass along information or messages
+18. Stale data
+19. Display refresh rate leads to an incorrect operator response
+20. Lack of ordering scheme for hazardous event queues (such as alerts) in the human-
+computer interface (i.e., priority versus time of arrival, for example, when an abort
+must go to the top of the queue)
+21. No onscreen instructions
+22. Undocumented features
+23. States that appear impossible to exit
+24. No cursor
+25. Failure to acknowledge an input
+26. Failure to advise when a change takes effect
+27. Wrong, misleading, or confusing information
+28. Poor aesthetics in the screen layout
+29. Menu layout errors
+30. Dialog box layout errors
+31. Obscured instructions
+32. Misuse of color
+1. Denial/Interruption of Service
+2. Spoofed/Jammed inputs
+3. Missing capabilities to defect insider threat activities
+4. Inadvertent or intentional memory modification
+5. Inadvertent or unplanned mode transition
+6. Missing software error handling or defect handling
+7. Unsolicited command (Command issued inadvertently, cybersecurity issue or
+without cause)
+8. Stack-based buffer overflows are common and leverage stack memory that only exists during
+the execution time.
+9. Heap-based attacks are harder to carry out and involve flooding the memory space allocated for
+a program beyond memory used for current runtime operations
+10. Cybersecurity vulnerability or computer virus
+o Virus infection in console PC
+11. Inadvertent access to ground system software
+12. Destruct commands incorrectly allowed in a hands-off zone
+1. Undetected software defects
+2. Unknown limitations for COTS (operational, environmental, stress)
+3. COTS extra capabilities
+4. Incomplete or inadequate software safety analysis for COTS components
+5. Compiler behavior errors or undefined compiler behavior
+6. Software defects and investigations that are unresolved before the flight
+65 of 65

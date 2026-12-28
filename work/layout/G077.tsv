@@ -1,0 +1,44 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	73
+98.9	682.0	522.0	10.3	• the version number of the package, or refer to where in the package the version can be
+111.6	668.9	141.6	9.7	found;
+98.9	651.2	337.2	10.3	• a general description of what the package does;
+98.9	633.1	522.0	10.6	• a reference to the file INSTALL, which should in turn contain an explanation of the
+111.6	620.3	218.7	9.7	installation procedure;
+98.9	602.6	522.0	10.3	• a brief explanation of any unusual top-level directories or files, or other hints for readers
+111.6	589.4	283.6	9.7	to find their way around the source;
+98.9	571.7	522.0	10.3	• a reference to the file which contains the copying conditions. The GNU GPL, if used,
+111.6	558.3	522.0	10.0	should be in a file called COPYING. If the GNU LGPL is used, it should be in a file
+111.6	545.1	225.7	10.0	called COPYING.LESSER.
+104.9	521.6	522.0	9.7	Naturally, all the source files must be in the distribution. It is okay to include non-
+90.0	508.4	522.0	9.7	source files in the distribution along with the source files they are generated from, provided
+90.0	495.3	522.0	9.7	they are up-to-date with the source they are made from, and machine-independent, so
+90.0	482.1	522.0	9.7	that normal building of the distribution will never modify them. We commonly include
+90.0	466.6	522.0	12.0	non-source files produced by Autoconf, Automake, Bison, flex, T EX, and makeinfo; this
+90.0	455.8	522.0	9.7	helps avoid unnecessary dependencies between our distributions, so that users can install
+90.0	442.7	522.0	9.7	whichever versions of whichever packages they like. Do not induce new dependencies on
+90.0	429.5	193.8	9.7	other software lightly.
+104.9	410.2	522.0	9.7	Non-source files that might actually be modified by building and installing the program
+90.0	397.1	522.0	9.7	should never be included in the distribution. So if you do distribute non-source files, always
+90.0	383.9	405.7	9.7	make sure they are up to date when you make a new distribution.
+104.9	364.6	522.0	9.7	Make sure that all the files in the distribution are world-readable, and that directories
+90.0	351.5	522.0	9.7	are world-readable and world-searchable (octal mode 755). We used to recommend that
+90.0	338.3	522.0	9.7	all directories in the distribution also be world-writable (octal mode 777), because ancient
+90.0	324.9	522.0	10.0	versions of tar would otherwise not cope when extracting the archive as an unprivileged
+90.0	312.0	522.0	9.7	user. That can easily lead to security issues when creating the archive, however, so now we
+90.0	298.9	208.9	9.7	recommend against that.
+104.9	279.6	522.0	9.7	Don’t include any symbolic links in the distribution itself. If the tar file contains symbolic
+90.0	266.5	522.0	9.7	links, then people cannot even unpack it on systems that don’t support symbolic links. Also,
+90.0	253.3	522.0	9.7	don’t use multiple names for one file in different directories, because certain file systems
+90.0	240.1	400.2	9.7	cannot handle this and that prevents unpacking the distribution.
+104.9	220.9	522.0	9.7	Try to make sure that all the file names will be unique on MS-DOS. A name on
+90.0	207.7	522.0	9.7	MS-DOS consists of up to 8 characters, optionally followed by a period and up to three
+90.0	194.6	522.0	9.7	characters. MS-DOS will truncate extra characters both before and after the period.
+90.0	181.1	522.0	10.0	Thus, foobarhacker.c and foobarhacker.o are not ambiguous; they are truncated to
+90.0	168.0	324.3	10.0	foobarha.c and foobarha.o, which are distinct.
+104.9	148.7	522.0	10.0	Include in your distribution a copy of the texinfo.tex you used to test print any
+90.0	135.5	217.8	10.0	*.texinfo or *.texi files.
+104.9	116.5	522.0	9.7	Likewise, if your program uses small GNU software packages like regex, getopt, obstack,
+90.0	103.4	522.0	9.7	or termcap, include them in the distribution file. Leaving them out would make the distri-
+90.0	90.2	522.0	9.7	bution file a little smaller at the expense of possible inconvenience to a user who doesn’t
+90.0	77.1	227.1	9.7	know what other files to get.

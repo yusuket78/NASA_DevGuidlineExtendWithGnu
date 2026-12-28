@@ -1,0 +1,48 @@
+NPR
+7150.2
+Section
+3.7.4 3.7.5 3.8 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+inputs and outputs to/from the software system.
+h. The software performs prerequisite checks
+prior to the execution of safety-critical software
+commands.
+i. No single software event or action is allowed to
+initiate an identified hazard.
+j. The software responds to an off-nominal
+condition within the time needed to prevent a
+hazardous event.
+k. The software provides error handling.
+l. The software can place the system into a safe
+state.
+5. Participate in software reviews affecting safety-
+critical software products.
+219 If a project has safety-critical software, the
+project manager shall ensure that there is 100%
+code test coverage using the Modified
+Condition/Decision Coverage (MC/DC) criterion
+for all identified safety-critical software
+components.
+1. Confirm that 100% code test coverage is addressed
+for all identified software safety-critical software
+components or that software developers provide a
+risk assessment explaining why the test coverage is
+not possible for the safety-critical code component.
+220 If a project has safety-critical software, the
+project manager shall ensure all identified safety-
+critical software components have a cyclomatic
+complexity value of 15 or lower. Any exceedance
+shall be reviewed and waived with rationale by
+the project manager or technical approval
+authority.
+1. Confirm that all identified safety-critical software
+components have a cyclomatic complexity value of
+15 or lower. If not, assure that software developers
+provide a risk assessment explaining why the
+cyclomatic complexity value needs to be higher than
+15 and why the software component cannot be
+structured to be lower than 15.
+Automatic Generation of Software Source Code
+28 of 65

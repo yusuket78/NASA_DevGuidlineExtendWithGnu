@@ -1,0 +1,43 @@
+Chapter 6: Documenting Programs 44
+The reason this precaution is needed is that the GNU kernel (the HURD) provides a
+user-extensible file system, in which there can be many different kinds of “ordinary files”.
+Many of them support mmap, but some do not. It is important to make programs handle all
+these kinds of files.
+6 Documenting Programs
+A GNU program should ideally come with full free documentation, adequate for both refer-
+ence and tutorial purposes. If the package can be programmed or extended, the documen-
+tation should cover programming or extending it, as well as just using it.
+6.1 GNU Manuals
+The preferred document format for the GNU system is the Texinfo formatting language.
+Every GNU package should (ideally) have documentation in Texinfo both for reference and
+for learners. Texinfo makes it possible to produce a good quality formatted book, using
+T EX, and to generate an Info file. It is also possible to generate HTML output from Texinfo
+source. See the Texinfo manual, either the hardcopy, or the on-line version available through
+info or the Emacs Info subsystem (C-h i).
+Nowadays some other formats such as Docbook and Sgmltexi can be converted auto-
+matically into Texinfo. It is ok to produce the Texinfo documentation by conversion this
+way, as long as it gives good results.
+Make sure your manual is clear to a reader who knows nothing about the topic and reads
+it straight through. This means covering basic topics at the beginning, and advanced topics
+only later. This also means defining every specialized term when it is first used.
+Remember that the audience for a GNU manual (and other GNU documentation) is
+global, and that it will be used for years, maybe decades. This means that the reader could
+have very different cultural reference points. Decades from now, all but old folks will have
+very different cultural reference points; many things that"everyone knows about" today
+may be mostly forgotten.
+For this reason, try to avoid writing in a way that depends on cultural reference points
+for proper understanding, or that refers to them in ways that would impede reading for
+someone that doesn’t recognize them.
+Likewise, be conservative in your choice of words (aside from technical terms), linguistic
+constructs, and spelling: aim to make them intelligible to readers from ten years ago. In
+any contest for trendiness, GNU writing should not even qualify to enter.
+It is ok to refer once in a rare while to spatially or temporally localized reference points
+or facts, if it is directly pertinent or as an aside. Changing these few things (which in any
+case stand out) when they no longer make sense will not be a lot of work.
+By contrast, it is always proper to refer to concepts of GNU and the free software
+movement, when they are pertinent. These are a central part of our message, so we should
+take advantage of opportunities to mention them. They are fundamental moral positions,
+so they will rarely if ever change.
+Programmers tend to carry over the structure of the program as the structure for its
+documentation. But this structure is not necessarily good for explaining how to use the
+program; it may be irrelevant and confusing for a user.

@@ -1,0 +1,41 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	21
+90.0	681.7	199.2	10.0	‘ignore-indentation’
+147.6	668.6	213.1	10.0	‘-I’ in etags.
+90.0	648.8	187.7	10.0	‘ignore-init-file’
+147.6	635.7	206.3	10.0	‘-f’ in Oleo.
+90.0	616.0	193.4	10.0	‘ignore-interrupts’
+147.6	602.8	201.7	10.0	‘-i’ in tee.
+90.0	583.1	216.3	10.0	‘ignore-matching-lines’
+147.6	569.9	207.4	10.0	‘-I’ in diff.
+90.0	550.2	204.9	10.0	‘ignore-space-change’
+147.6	537.1	207.4	10.0	‘-b’ in diff.
+90.0	517.3	164.8	10.0	‘ignore-zeros’
+147.6	504.2	201.7	10.0	‘-i’ in tar.
+90.0	484.5	136.2	10.0	‘include’ 
+147.6	484.5	265.1	10.0	‘-i’ in etags; ‘-I’ in m4.
+90.0	464.7	159.1	10.0	‘include-dir’
+147.6	451.6	207.4	10.0	‘-I’ in make.
+90.0	431.8	159.1	10.0	‘incremental’
+147.6	418.7	201.7	10.0	‘-G’ in tar.
+147.6	399.0	284.9	10.0	‘-i’, ‘-l’, and ‘-m’ in Finger.
+90.0	399.0	119.0	10.0	‘info’ 
+90.0	379.2	147.6	10.0	‘init-file’
+147.6	366.4	509.6	9.7	In some programs, specify the name of the file to read as the user’s init file.
+90.0	346.4	218.9	10.0	‘initial’ ‘-i’ in expand.
+90.0	326.6	159.1	10.0	‘initial-tab’
+147.6	313.5	207.4	10.0	‘-T’ in diff.
+90.0	293.8	196.0	10.0	‘inode’ ‘-i’ in ls.
+90.0	274.0	159.1	10.0	‘interactive’
+147.6	260.9	429.2	10.0	‘-i’ in cp, ln, mv, rm; ‘-e’ in m4; ‘-p’ in xargs; ‘-w’ in tar.
+90.0	241.2	170.5	10.0	‘intermix-type’
+147.6	228.0	207.4	10.0	‘-p’ in shar.
+90.0	208.3	141.9	10.0	‘iso-8601’
+147.6	195.1	210.3	10.0	Used in date
+90.0	175.4	207.4	10.0	‘jobs’ ‘-j’ in make.
+90.0	155.7	153.3	10.0	‘just-print’
+147.6	142.5	207.4	10.0	‘-n’ in make.
+90.0	122.8	153.3	10.0	‘keep-going’
+147.6	109.7	207.4	10.0	‘-k’ in make.
+90.0	89.9	153.3	10.0	‘keep-files’
+147.6	76.8	218.9	10.0	‘-k’ in csplit.

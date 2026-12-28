@@ -1,0 +1,20 @@
+244.7	739.9	367.3	15.5	NASA-STD-8739.8B
+72.0	706.2	251.0	13.3	c. Controls safety-critical functions,
+72.0	680.4	360.8	13.3	d. Mitigates damage if a hazardous condition/event occurs,
+72.0	654.6	517.0	13.3	e. Detects, reports, and takes corrective action if the system reaches a potentially hazardous
+90.0	640.8	115.0	13.3	state.
+90.0	615.0	528.5	13.3	Note: Software is classified as safety-critical if the software is determined by and traceable
+90.0	601.2	516.9	13.3	to hazard analysis. See appendix A for guidelines associated with addressing software in
+90.0	587.4	528.1	13.3	hazard definitions. See SWE-205. Consideration for other independent means of protection
+90.0	573.6	508.9	13.3	(software, hardware, barriers, or administrative) should be a part of the system hazard
+90.0	559.8	178.6	13.3	definition process.
+72.0	534.0	400.6	13.3	4.3 Software Assurance and Software Safety Requirements
+117.0	506.2	517.6	13.3	The responsible project manager shall perform the software assurance and software
+72.0	492.4	504.8	13.3	safety activities defined in Table 1 per the requirements marked applicable in the software
+72.0	478.6	501.0	13.3	engineering requirements mapping matrix for the software component. (SASS-01) In this
+72.0	464.8	534.5	13.3	document, the phrase “Software Assurance and Software Safety Tasks” means that the roles and
+72.0	451.0	537.6	13.3	responsibilities for completing these requirements may be delegated within the project consistent
+72.0	437.2	526.7	13.3	with the scope and scale of the project. The Center SMA Director designates SMA TA(ies) for
+72.0	423.4	526.1	13.3	programs, facilities, and projects, providing direction, functional oversight, and assessment for
+72.0	409.6	363.9	13.3	all Agency software assurance and software safety activities.
+286.0	26.6	326.0	13.3	16 of 65

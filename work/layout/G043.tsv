@@ -1,0 +1,45 @@
+90.0	731.8	273.6	9.7	Chapter 5: Making The Best Use of C 
+511.1	731.8	522.0	9.7	39
+104.9	682.0	522.0	9.7	Making a GNU program operate on operating systems other than the GNU system is
+90.0	668.9	522.0	9.7	not part of the core goal of developing a GNU package. You don’t ever have to do that.
+90.0	655.7	522.0	9.7	However, users will ask you to do that, and cooperating with those requests is useful—as
+90.0	642.6	440.8	9.7	long as you don’t let it dominate the project or impede the primary goal.
+104.9	626.3	522.0	9.7	It is good to support the other free or nearly free operating systems (for instance, *BSD).
+90.0	613.2	522.0	9.7	Supporting a variety of Unix-like systems is desirable, although not paramount. It is usually
+90.0	600.0	522.0	9.7	not too hard, so you may as well do it. But you don’t have to consider it an obligation, if
+90.0	586.9	222.2	9.7	it does turn out to be hard.
+104.9	570.7	522.0	9.7	For the most part it is good to port the program to more platforms, but you should not
+90.0	557.5	522.0	9.7	let take up so much of your time that it hinders you from improving the program in more
+90.0	544.4	522.0	9.7	central ways. If it starts to do that, please tell users that you don’t want to spend any more
+90.0	531.2	522.0	9.7	time on this—someone else must write that code, debug it, document it, etc., and then you
+90.0	518.1	153.1	9.7	can install it.
+104.9	501.8	522.0	9.7	You can reject porting patches for technical reasons too, as with any other patch that
+90.0	488.7	230.0	9.7	users submit. It is up to you.
+104.9	472.5	522.0	9.7	The easiest way to achieve portability to most Unix-like systems is to use Autoconf. It’s
+90.0	459.3	522.0	9.7	unlikely that your program needs to know more information about the host platform than
+90.0	446.2	522.0	9.7	Autoconf can provide, simply because most of the programs that need such knowledge have
+90.0	433.0	191.9	9.7	already been written.
+104.9	416.8	522.0	9.7	Avoid using the format of semi-internal data bases (e.g., directories) when there is a
+90.0	403.3	254.4	10.0	higher-level alternative (readdir).
+104.9	387.4	522.0	9.7	As for systems that are not like Unix, such as MS-DOS, Windows, VMS, MVS, and
+90.0	374.3	522.0	9.7	older Macintosh systems, supporting them is often a lot of work. When that is the case, it
+90.0	361.1	522.0	9.7	is better to spend your time adding features that will be useful on GNU and GNU/Linux,
+90.0	347.9	351.6	9.7	rather than on supporting other incompatible systems.
+104.9	331.7	522.0	9.7	If you do support Windows, please do not abbreviate it as “win”. See Section 2.3
+90.0	318.6	193.1	9.7	[Trademarks], page 3.
+104.9	302.3	522.0	9.7	Usually we write the name “Windows” in full, but when brevity is very important (as in
+90.0	289.2	522.0	9.7	file names and some symbol names), we abbreviate it to “w”. In GNU Emacs, for instance,
+90.0	275.7	522.0	10.0	we use ‘w32’ in file names of Windows-specific files, but the macro for Windows conditionals
+90.0	262.6	369.8	10.0	is called WINDOWSNT. In principle there could also be ‘w64’.
+104.9	246.4	522.0	10.0	It is a good idea to define the “feature test macro” _GNU_SOURCE when compiling your
+90.0	233.5	522.0	9.7	C files. When you compile on GNU or GNU/Linux, this will enable the declarations of
+90.0	220.4	522.0	9.7	GNU library extension functions, and that will usually give you a compiler error message if
+90.0	207.2	522.0	9.7	you define the same function names in some other way in your program. (You don’t have
+90.0	194.1	522.0	9.7	to actually use these functions, if you prefer to make the program more portable to other
+90.0	180.9	134.1	9.7	systems.)
+104.9	164.7	522.0	9.7	But whether or not you use these GNU extensions, you should avoid using their names
+90.0	151.5	522.0	9.7	for any other meanings. Doing so would make it hard to move your code into other GNU
+90.0	138.4	137.4	9.7	programs.
+90.0	108.7	304.5	12.7	5.6 Portability between CPUs
+90.0	90.2	522.0	9.7	Even GNU systems will differ because of differences among CPU types—for example, dif-
+90.0	77.1	522.0	9.7	ference in byte ordering and alignment requirements. It is absolutely essential to handle

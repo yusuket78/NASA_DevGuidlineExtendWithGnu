@@ -1,0 +1,43 @@
+90.0	731.8	522.0	9.7	Chapter 6: Documenting Programs 44
+104.9	682.0	522.0	9.7	The reason this precaution is needed is that the GNU kernel (the HURD) provides a
+90.0	668.9	522.0	9.7	user-extensible file system, in which there can be many different kinds of “ordinary files”.
+90.0	655.4	522.0	10.0	Many of them support mmap, but some do not. It is important to make programs handle all
+90.0	642.6	180.5	9.7	these kinds of files.
+90.0	609.3	310.4	15.3	6 Documenting Programs
+90.0	587.0	522.0	9.7	A GNU program should ideally come with full free documentation, adequate for both refer-
+90.0	573.8	522.0	9.7	ence and tutorial purposes. If the package can be programmed or extended, the documen-
+90.0	560.7	438.9	9.7	tation should cover programming or extending it, as well as just using it.
+90.0	533.0	221.1	12.7	6.1 GNU Manuals
+90.0	514.5	522.0	9.7	The preferred document format for the GNU system is the Texinfo formatting language.
+90.0	501.4	522.0	9.7	Every GNU package should (ideally) have documentation in Texinfo both for reference and
+90.0	488.2	522.0	9.7	for learners. Texinfo makes it possible to produce a good quality formatted book, using
+90.0	472.7	522.0	12.0	T EX, and to generate an Info file. It is also possible to generate HTML output from Texinfo
+90.0	461.9	522.0	9.7	source. See the Texinfo manual, either the hardcopy, or the on-line version available through
+90.0	448.4	296.5	10.0	info or the Emacs Info subsystem (C-h i).
+104.9	433.5	522.0	9.7	Nowadays some other formats such as Docbook and Sgmltexi can be converted auto-
+90.0	420.4	522.0	9.7	matically into Texinfo. It is ok to produce the Texinfo documentation by conversion this
+90.0	407.2	263.1	9.7	way, as long as it gives good results.
+104.9	392.0	522.0	9.7	Make sure your manual is clear to a reader who knows nothing about the topic and reads
+90.0	378.8	522.0	9.7	it straight through. This means covering basic topics at the beginning, and advanced topics
+90.0	365.7	471.5	9.7	only later. This also means defining every specialized term when it is first used.
+104.9	350.5	522.0	9.7	Remember that the audience for a GNU manual (and other GNU documentation) is
+90.0	337.3	522.0	9.7	global, and that it will be used for years, maybe decades. This means that the reader could
+90.0	324.2	522.0	9.7	have very different cultural reference points. Decades from now, all but old folks will have
+90.0	310.7	522.0	10.0	very different cultural reference points; many things that"everyone knows about" today
+90.0	297.9	210.4	9.7	may be mostly forgotten.
+104.9	282.6	522.0	9.7	For this reason, try to avoid writing in a way that depends on cultural reference points
+90.0	269.5	522.0	9.7	for proper understanding, or that refers to them in ways that would impede reading for
+90.0	256.3	269.8	9.7	someone that doesn’t recognize them.
+104.9	241.1	522.0	9.7	Likewise, be conservative in your choice of words (aside from technical terms), linguistic
+90.0	228.0	522.0	9.7	constructs, and spelling: aim to make them intelligible to readers from ten years ago. In
+90.0	214.8	440.7	9.7	any contest for trendiness, GNU writing should not even qualify to enter.
+104.9	199.6	522.0	9.7	It is ok to refer once in a rare while to spatially or temporally localized reference points
+90.0	186.4	522.0	9.7	or facts, if it is directly pertinent or as an aside. Changing these few things (which in any
+90.0	173.3	442.7	9.7	case stand out) when they no longer make sense will not be a lot of work.
+104.9	158.1	522.0	9.7	By contrast, it is always proper to refer to concepts of GNU and the free software
+90.0	144.9	522.0	9.7	movement, when they are pertinent. These are a central part of our message, so we should
+90.0	131.8	522.0	9.7	take advantage of opportunities to mention them. They are fundamental moral positions,
+90.0	118.6	248.3	9.7	so they will rarely if ever change.
+104.9	103.4	522.0	9.7	Programmers tend to carry over the structure of the program as the structure for its
+90.0	90.2	522.0	9.7	documentation. But this structure is not necessarily good for explaining how to use the
+90.0	77.1	352.4	9.7	program; it may be irrelevant and confusing for a user.

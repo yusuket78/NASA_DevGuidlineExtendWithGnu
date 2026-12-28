@@ -1,0 +1,70 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	107.4	13.3	3.11.2 
+77.4	378.4	107.4	13.3	3.11.3 
+77.4	321.1	107.4	13.3	3.11.4 
+77.4	237.8	107.4	13.3	3.11.5 
+77.4	165.8	107.4	13.3	3.11.6 
+77.4	137.7	107.4	13.3	3.11.7 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	156 
+168.4	483.9	387.6	13.3	The project manager shall perform a software
+168.4	470.1	366.3	13.3	cybersecurity assessment on the software
+168.4	456.3	404.1	13.3	components per the Agency security policies and
+168.4	442.5	408.0	13.3	the project requirements, including risks posed by
+168.4	428.7	403.6	13.3	the use of COTS, GOTS, MOTS, OSS, or reused
+168.4	414.8	273.6	13.3	software components.
+419.5	483.9	650.6	13.3	1. Confirm the project has performed a software
+419.5	470.1	678.3	13.3	cybersecurity assessment on the software components
+419.5	456.3	648.2	13.3	per the Agency security policies and the project
+419.5	442.5	654.7	13.3	requirements, including risks posed by the use of
+419.5	428.7	649.4	13.3	COTS, GOTS, MOTS, OSS, or reused software
+419.5	414.8	480.4	13.3	components.
+131.2	378.4	149.2	13.3	154 
+168.4	378.4	401.2	13.3	The project manager shall identify cybersecurity
+168.4	364.6	394.7	13.3	risks, along with their mitigations, in flight and
+168.4	350.8	352.2	13.3	ground software systems, and plan the
+168.4	337.0	311.0	13.3	mitigations for these systems.
+419.5	378.4	668.5	13.3	1. Confirm that cybersecurity risks, along with their
+419.5	364.6	612.6	13.3	mitigations, are identified and managed.
+131.2	321.1	149.2	13.3	157 
+168.4	321.1	404.0	13.3	The project manager shall implement protections
+168.4	307.3	374.2	13.3	for software systems with communications
+168.4	293.5	395.2	13.3	capabilities against unauthorized access per the
+168.4	279.7	404.0	13.3	requirements contained in the NASA-STD-1006,
+168.4	265.9	336.3	13.3	Space System Protection Standard.
+419.5	321.1	646.4	13.3	1. For software products with communications
+419.5	307.3	666.8	13.3	capabilities, confirm that the software requirements
+419.5	293.5	654.4	13.3	and software design documentation and software
+419.5	279.7	669.1	13.3	implementation address unauthorized access per the
+419.5	265.9	631.8	13.3	requirements contained in the Space System
+419.5	252.1	610.8	13.3	Protection Standard, NASA-STD-1006.
+131.2	237.8	149.2	13.3	159 
+168.4	237.8	395.2	13.3	The project manager shall test the software and
+168.4	224.0	374.8	13.3	record test results for the required software
+168.4	210.2	368.3	13.3	cybersecurity mitigation implementations
+168.4	196.4	391.3	13.3	identified from the security vulnerabilities and
+168.4	182.6	310.1	13.3	security weaknesses analysis.
+419.5	237.8	620.6	13.3	1. Confirm that testing is complete for the
+419.5	224.0	539.4	13.3	cybersecurity mitigation.
+419.5	210.2	668.7	13.3	2. Assess the quality of the cybersecurity mitigation
+419.5	196.4	624.8	13.3	implementation testing and the test results.
+131.2	165.8	149.2	13.3	207 
+168.4	165.8	393.5	13.3	The project manager shall identify, record, and
+168.4	152.0	337.4	13.3	implement secure coding practices.
+419.5	165.8	662.2	13.3	1. Assess that the software coding guidelines (e.g.,
+419.5	152.0	665.3	13.3	coding standards) includes secure coding practices.
+131.2	137.7	149.2	13.3	185 
+168.4	137.7	407.9	13.3	The project manager shall verify that the software
+168.4	123.9	397.5	13.3	code meets the project’s secure coding standard
+168.4	110.1	394.9	13.3	by using the results from static analysis tool(s).
+419.5	137.7	626.3	13.3	1. Analyze the engineering data or perform
+419.5	123.9	656.4	13.3	independent static code analysis to verify that the
+419.5	110.1	648.6	13.3	code meets the project’s secure coding standard
+419.5	96.3	485.0	13.3	requirements.
+376.0	26.6	416.0	13.3	32 of 65

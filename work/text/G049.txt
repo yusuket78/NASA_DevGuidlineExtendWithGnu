@@ -1,0 +1,46 @@
+Chapter 6: Documenting Programs 45
+Instead, the right way to structure documentation is according to the concepts and
+questions that a user will have in mind when reading it. This principle applies at every
+level, from the lowest (ordering sentences in a paragraph) to the highest (ordering of chapter
+topics within the manual). Sometimes this structure of ideas matches the structure of
+the implementation of the software being documented—but often they are different. An
+important part of learning to write good documentation is to learn to notice when you have
+unthinkingly structured the documentation like the implementation, stop yourself, and look
+for better alternatives.
+For example, each program in the GNU system probably ought to be documented in one
+manual; but this does not mean each program should have its own manual. That would be
+following the structure of the implementation, rather than the structure that helps the user
+understand.
+Instead, each manual should cover a coherent topic. For example, instead of a manual
+for diff and a manual for diff3, we have one manual for “comparison of files” which covers
+both of those programs, as well as cmp. By documenting these programs together, we can
+make the whole subject clearer.
+The manual which discusses a program should certainly document all of the program’s
+command-line options and all of its commands. It should give examples of their use. But
+don’t organize the manual as a list of features. Instead, organize it logically, by subtopics.
+Address the questions that a user will ask when thinking about the job that the program
+does. Don’t just tell the reader what each feature can do—say what jobs it is good for, and
+show how to use it for those jobs. Explain what is recommended usage, and what kinds of
+usage users should avoid.
+In general, a GNU manual should serve both as tutorial and reference. It should be
+set up for convenient access to each topic through Info, and for reading straight through
+(appendixes aside). A GNU manual should give a good introduction to a beginner reading
+through from the start, and should also provide all the details that hackers want. The Bison
+manual is a good example of this—please take a look at it to see what we mean.
+That is not as hard as it first sounds. Arrange each chapter as a logical breakdown of
+its topic, but order the sections, and write their text, so that reading the chapter straight
+through makes sense. Do likewise when structuring the book into chapters, and when
+structuring a section into paragraphs. The watchword is, at each point, address the most
+fundamental and important issue raised by the preceding text.
+If necessary, add extra chapters at the beginning of the manual which are purely tuto-
+rial and cover the basics of the subject. These provide the framework for a beginner to
+understand the rest of the manual. The Bison manual provides a good example of how to
+do this.
+To serve as a reference, a manual should have an Index that lists all the functions,
+variables, options, and important concepts that are part of the program. One combined
+Index should do for a short manual, but sometimes for a complex package it is better to use
+multiple indices. The Texinfo manual includes advice on preparing good index entries, see
+Section “Making Index Entries” in GNU Texinfo, and see Section “Defining the Entries of
+an Index” in GNU Texinfo.
+Don’t use Unix man pages as a model for how to write GNU documentation; most
+of them are terse, badly structured, and give inadequate explanation of the underlying

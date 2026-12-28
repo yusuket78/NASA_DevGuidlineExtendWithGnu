@@ -1,0 +1,41 @@
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+77.4	525.7	100.7	13.3	NPR
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+77.4	511.9	110.4	13.3	7150.2
+141.4	511.9	147.4	13.3	#
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	107.4	13.3	3.10.2 
+131.2	483.9	149.2	13.3	148 
+168.4	483.9	397.6	13.3	The project manager shall evaluate software for
+168.4	470.1	390.8	13.3	potential reuse by other projects across NASA
+168.4	456.3	407.0	13.3	and contribute reuse candidates to the appropriate
+168.4	442.5	372.0	13.3	NASA internal sharing and reuse software
+168.4	428.7	405.7	13.3	systems. However, if the project manager is not a
+168.4	414.8	406.9	13.3	civil servant, then a civil servant will pre-approve
+168.4	401.0	378.6	13.3	all such software contributions; all software
+168.4	387.2	398.3	13.3	contributions should include, at a minimum, the
+168.4	373.4	278.0	13.3	following information:
+168.4	359.6	251.5	13.3	a. Software Title.
+168.4	345.8	285.6	13.3	b. Software Description.
+168.4	332.0	402.9	13.3	c. The Civil Servant Software Technical Point of
+168.4	318.2	327.3	13.3	Contact for the software product.
+168.4	304.4	405.3	13.3	d. The language or languages used to develop the
+168.4	290.6	212.5	13.3	software.
+168.4	276.8	407.2	13.3	e. Any third-party code contained therein, and the
+168.4	263.0	378.9	13.3	record of the requisite license or permission
+168.4	249.2	376.9	13.3	received from the third party permitting the
+168.4	235.4	387.2	13.3	Government’s use and any required markings
+168.4	221.6	376.4	13.3	(e.g., required copyright, author, applicable
+168.4	207.8	400.9	13.3	license notices within the software code, and the
+168.4	194.0	392.5	13.3	source of each third-party software component
+168.4	180.2	360.9	13.3	(e.g., software URL & license URL)), if
+168.4	166.4	220.6	13.3	applicable.
+168.4	152.6	246.9	13.3	f. Release notes.
+419.5	483.9	673.1	13.3	1. Confirm that any project software contributed as a
+419.5	470.1	651.3	13.3	reuse candidate has the identified information in
+419.5	456.3	526.7	13.3	items “a” through “e.”
+77.4	138.3	98.4	13.3	3.11 
+168.4	138.3	281.9	13.3	Software Cybersecurity
+376.0	26.6	416.0	13.3	31 of 65

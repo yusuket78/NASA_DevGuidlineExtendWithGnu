@@ -1,0 +1,43 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	57
+147.6	681.7	522.0	10.0	user could issue ‘configure CFLAGS=-g CXXFLAGS=-g’ to build with debugging
+147.6	668.9	387.0	9.7	information and without the default optimization.
+147.6	652.7	424.0	10.0	Specifying variables as arguments to configure, like this:
+176.4	636.9	279.5	9.1	./configure CC=gcc
+147.6	621.3	406.4	9.7	is preferable to setting them in environment variables:
+176.4	605.2	279.5	9.1	CC=gcc ./configure
+147.6	589.3	522.0	10.0	as it helps to recreate the same configuration later with config.status. How-
+147.6	576.5	343.6	9.7	ever, both methods should be supported.
+104.9	557.6	522.0	10.0	All configure scripts should accept all of the “detail” options and the variable settings,
+90.0	544.8	522.0	9.7	whether or not they make any difference to the particular package at hand. In particular,
+90.0	531.3	522.0	10.0	they should accept any option that starts with ‘--with-’ or ‘--enable-’. This is so users
+90.0	518.5	507.7	9.7	will be able to configure an entire GNU source tree at once with a single set of options.
+104.9	502.3	522.0	10.0	You will note that the categories ‘--with-’ and ‘--enable-’ are narrow: they do not
+90.0	489.5	522.0	9.7	provide a place for any sort of option you might think of. That is deliberate. We want to
+90.0	476.3	522.0	9.7	limit the possible configuration options in GNU software. We do not want GNU programs
+90.0	463.2	296.2	9.7	to have idiosyncratic configuration options.
+104.9	447.4	522.0	9.7	Packages that perform part of the compilation process may support cross-compilation.
+90.0	434.2	466.5	9.7	In such a case, the host and target machines for the program may be different.
+104.9	418.1	522.0	10.0	The configure script should normally treat the specified type of system as both the
+90.0	405.2	522.0	9.7	host and the target, thus producing a program which works for the same type of machine
+90.0	392.1	163.4	9.7	that it runs on.
+104.9	376.2	522.0	9.7	To compile a program to run on a host type that differs from the build type, use the
+90.0	362.8	522.0	10.0	configure option --host=hosttype, where hosttype uses the same syntax as buildtype. The
+90.0	349.9	308.9	9.7	host type normally defaults to the build type.
+104.9	334.1	522.0	9.7	To configure a cross-compiler, cross-assembler, or what have you, you should specify
+90.0	320.6	522.0	10.0	a target different from the host, using the configure option ‘--target=targettype’. The
+90.0	307.8	522.0	9.7	syntax for targettype is the same as for the host type. So the command would look like
+90.0	294.6	110.7	9.7	this:
+118.8	278.5	388.0	9.1	./configure --host=hosttype --target=targettype
+104.9	262.9	522.0	9.7	The target type normally defaults to the host type. Programs for which cross-operation
+90.0	249.5	522.0	10.0	is not meaningful need not accept the ‘--target’ option, because configuring an entire
+90.0	236.6	411.1	9.7	operating system for cross-operation is not a meaningful operation.
+104.9	220.8	522.0	9.7	Some programs have ways of configuring themselves automatically. If your program is
+90.0	207.3	480.6	10.0	set up to do this, your configure script can simply ignore most of its arguments.
+90.0	178.7	269.8	12.7	7.2 Makefile Conventions
+90.0	160.2	522.0	9.7	This section describes conventions for writing the Makefiles for GNU programs. Using Au-
+90.0	147.0	522.0	9.7	tomake will help you write a Makefile that follows these conventions. For more information
+90.0	133.3	454.1	10.3	on portable Makefiles, see posix and Section “Portable Make” in Autoconf.
+90.0	110.1	349.5	11.6	7.2.1 General Conventions for Makefiles
+90.0	92.9	279.1	9.7	Every Makefile should contain this line:
+118.8	76.8	204.7	9.1	SHELL = /bin/sh

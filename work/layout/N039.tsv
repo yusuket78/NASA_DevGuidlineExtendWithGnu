@@ -1,0 +1,70 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	4.5.6 
+77.4	423.4	101.4	13.3	4.5.7 
+77.4	362.2	101.4	13.3	4.5.8 
+77.4	316.6	101.4	13.3	4.5.9 
+77.4	260.9	107.4	13.3	4.5.10 
+77.4	163.8	107.4	13.3	4.5.11 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	070 
+168.4	483.9	379.5	13.3	The project manager shall use validated and
+168.4	470.1	384.3	13.3	accredited software models, simulations, and
+168.4	456.3	406.9	13.3	analysis tools required to perform qualification of
+168.4	442.5	337.3	13.3	flight software or flight equipment.
+419.5	483.9	677.3	13.3	1. Confirm that the software models, simulations, and
+419.5	470.1	655.8	13.3	analysis tools used to achieve the qualification of
+419.5	456.3	636.5	13.3	flight software or flight equipment have been
+419.5	442.5	538.9	13.3	validated and accredited.
+131.2	423.4	149.2	13.3	071 
+168.4	423.4	390.2	13.3	The project manager shall update the software
+168.4	409.6	396.1	13.3	test and verification plan(s) and procedure(s) to
+168.4	395.8	367.9	13.3	be consistent with software requirements.
+419.5	423.4	669.0	13.3	1. Analyze that software test plans and software test
+419.5	409.6	649.6	13.3	procedures cover the software requirements and
+419.5	395.8	652.5	13.3	provide adequate verification of hazard controls,
+419.5	382.0	603.4	13.3	specifically the off-nominal scenarios.
+131.2	362.2	149.2	13.3	073 
+168.4	362.2	396.2	13.3	The project manager shall validate the software
+168.4	348.4	396.3	13.3	system on the targeted platform or high-fidelity
+168.4	334.6	222.1	13.3	simulation.
+419.5	362.2	654.7	13.3	1. Confirm that the project validates the software
+419.5	348.4	645.7	13.3	components on the targeted platform or a high-
+419.5	334.6	510.9	13.3	fidelity simulation.
+131.2	316.6	149.2	13.3	189 
+168.4	316.6	391.9	13.3	The project manager shall ensure that the code
+168.4	302.8	379.8	13.3	coverage measurements for the software are
+168.4	288.9	388.1	13.3	selected, implemented, tracked, recorded, and
+168.4	275.1	211.2	13.3	reported.
+419.5	316.6	662.3	13.3	1. Confirm that code coverage measurements have
+419.5	302.8	652.1	13.3	been selected, performed, tracked, recorded, and
+419.5	288.9	578.7	13.3	communicated with each release.
+131.2	260.9	149.2	13.3	190 
+168.4	260.9	407.8	13.3	The project manager shall verify code coverage is
+168.4	247.1	366.5	13.3	measured by analysis of the results of the
+168.4	233.3	255.2	13.3	execution of tests.
+419.5	260.9	665.4	13.3	1. Confirm that the project performs code coverage
+419.5	247.1	641.0	13.3	analysis using the results of the tests or a code
+419.5	233.3	487.4	13.3	coverage tool.
+419.5	219.5	649.6	13.3	2. Analyze the code coverage measurements for
+419.5	205.7	542.4	13.3	uncovered software code.
+419.5	191.9	669.2	13.3	3. Assess any uncovered software code for potential
+419.5	178.1	533.4	13.3	risk, issues, or findings.
+131.2	163.8	149.2	13.3	191 
+168.4	163.8	378.2	13.3	The project manager shall plan and conduct
+168.4	149.9	391.9	13.3	software regression testing to demonstrate that
+168.4	136.1	401.5	13.3	defects have not been introduced into previously
+168.4	122.3	368.8	13.3	integrated or tested software and have not
+168.4	108.5	329.6	13.3	produced a security vulnerability.
+419.5	163.8	662.7	13.3	1. Confirm that the project plans regression testing
+419.5	149.9	639.7	13.3	and that the regression testing is adequate and
+419.5	136.1	626.4	13.3	includes retesting of all safety-critical code
+419.5	122.3	480.4	13.3	components.
+419.5	108.5	652.0	13.3	2. Confirm that the project performs the planned
+419.5	94.8	506.7	13.3	regression testing.
+376.0	26.6	416.0	13.3	39 of 65

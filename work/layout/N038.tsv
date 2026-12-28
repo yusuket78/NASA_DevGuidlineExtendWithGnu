@@ -1,0 +1,55 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	426.6	101.4	13.3	4.5.2 
+77.4	301.9	101.4	13.3	4.5.3 
+77.4	204.8	101.4	13.3	4.5.4 
+77.4	135.3	101.4	13.3	4.5.5 
+131.7	525.7	157.0	13.3	SWE
+141.4	511.9	147.4	13.3	#
+131.2	426.6	155.2	13.3	065d 
+131.2	301.9	149.2	13.3	066 
+131.2	204.8	149.2	13.3	187 
+131.2	135.3	149.2	13.3	068 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+419.5	483.9	667.7	13.3	3. Confirm that the project tracks closure errors and
+419.5	470.1	671.6	13.3	defects found in code specifically written to perform
+419.5	456.3	494.7	13.3	test procedures.
+168.4	426.6	407.0	13.3	The project manager shall establish and maintain:
+168.4	412.8	177.4	13.3	...
+168.4	399.0	290.5	13.3	d. Software test report(s).
+419.5	426.6	671.1	13.3	1. Confirm that the project creates and maintains the
+419.5	412.8	670.3	13.3	test reports throughout software integration and test.
+419.5	399.0	677.3	13.3	2. Confirm that the project records the test report data
+419.5	385.2	671.1	13.3	and contains the as-run test data, the test results, and
+419.5	371.4	511.9	13.3	required approvals.
+419.5	357.7	652.3	13.3	3. Confirm that the project records all issues and
+419.5	343.9	596.9	13.3	discrepancies found during each test.
+419.5	330.1	659.7	13.3	4. Confirm that the project tracks to closure errors
+419.5	316.3	577.1	13.3	and defects found during testing.
+168.4	301.9	374.9	13.3	The project manager shall test the software
+168.4	288.1	285.2	13.3	against its requirements.
+419.5	301.9	674.7	13.3	1. Confirm test coverage of the requirements through
+419.5	288.1	592.6	13.3	the execution of the test procedures.
+419.5	274.3	643.4	13.3	2. Perform test witnessing for safety-criticality
+419.5	260.5	463.6	13.3	software.
+419.5	246.7	639.1	13.3	3. Confirm that any newly identified software
+419.5	232.9	671.5	13.3	contributions to hazards, events, or conditions found
+419.5	219.1	669.6	13.3	during testing are in the system safety data package.
+168.4	204.8	394.8	13.3	The project manager shall place software items
+168.4	191.0	404.2	13.3	under configuration management prior to testing.
+419.5	204.8	671.9	13.3	1. Confirm that software items to be tested are under
+419.5	191.0	674.5	13.3	configuration management before the start of testing.
+419.5	177.2	666.8	13.3	2. Confirm the project maintains the software items
+419.5	163.4	636.7	13.3	under configuration management through the
+419.5	149.6	524.4	13.3	completion of testing.
+168.4	135.3	390.2	13.3	The project manager shall evaluate test results
+168.4	121.5	293.0	13.3	and record the evaluation.
+419.5	135.3	676.5	13.3	1. Confirm that test results are assessed and recorded.
+419.5	121.5	671.5	13.3	2. Confirm that the project documents software non-
+419.5	107.7	589.1	13.3	conformances in a tracking system.
+419.5	93.9	671.3	13.3	3. Confirm that test results are sufficient verification
+419.5	80.1	567.1	13.3	artifacts for the hazard reports.
+376.0	26.6	416.0	13.3	38 of 65

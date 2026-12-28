@@ -1,0 +1,50 @@
+NPR
+7150.2
+Section
+4.4.3 4.4.4 4.4.5 4.4.6 4.4.7 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+061 The project manager shall select, define, and
+adhere to software coding methods, standards,
+and criteria.
+1. Analyze that the software code conforms to all
+required software coding methods, rules, and
+principles.
+135 The project manager shall use static analysis
+tools to analyze the code during the development
+and testing phases to, at a minimum, detect
+defects, software security, code coverage, and
+software complexity.
+1. Confirm the static analysis tool(s) are used with
+checkers to identify security and coding errors and
+defects.
+2. Assess that the project addresses the results from
+the static analysis tools used by software assurance,
+software safety, engineering, or the project.
+3. Confirm that the software code has been scanned
+for security defects and confirm the result.
+4. Confirm the code coverage data, per SWE-219.
+5. Confirm the software complexity data, per SWE-
+220.
+062 The project manager shall unit test the software
+code.
+1. Confirm that the project successfully executes the
+required unit tests, particularly those testing safety-
+critical functions.
+2. Confirm that the project addresses or otherwise
+tracks to closure errors, defects, or problem reports
+found during unit tests.
+186 The project manager shall assure that the unit test
+results are repeatable.
+1. Confirm that the project maintains the procedures,
+scripts, results, and data needed to repeat the unit
+testing (e.g., as-run scripts, test procedures, results).
+063 The project manager shall provide a software
+version description for each software release.
+1. Confirm that the project creates a correct software
+version description for each software release.
+2. For each software release, confirm that the
+software has been scanned for security defects and
+coding standard compliance and confirm the results.
+36 of 65

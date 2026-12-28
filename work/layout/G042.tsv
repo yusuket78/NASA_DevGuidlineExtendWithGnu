@@ -1,0 +1,42 @@
+90.0	731.8	273.6	9.7	Chapter 5: Making The Best Use of C 
+511.1	731.8	522.0	9.7	38
+90.0	682.0	179.2	9.7	instead, write this:
+118.8	664.4	325.0	9.1	foo = (char *) malloc (sizeof *foo);
+118.8	651.3	210.4	9.1	if (foo == NULL)
+130.3	638.1	330.7	9.1	fatal ("virtual memory exhausted");
+90.0	607.2	396.1	12.7	5.4 Naming Variables, Functions, and Files
+90.0	588.7	522.0	9.7	The names of global variables and functions in a program serve as comments of a sort. So
+90.0	575.6	522.0	9.7	don’t choose terse names—instead, look for names that give useful information about the
+90.0	562.4	522.0	9.7	meaning of the variable or function. In a GNU program, names should be English, like
+90.0	549.3	169.2	9.7	other comments.
+104.9	532.0	522.0	9.7	Local variable names can be shorter, because they are used only within one context,
+90.0	518.9	344.2	9.7	where (presumably) comments explain their purpose.
+104.9	501.6	522.0	9.7	Try to limit your use of abbreviations in symbol names. It is ok to make a few abbrevia-
+90.0	488.5	522.0	9.7	tions, explain what they mean, and then use them frequently, but don’t use lots of obscure
+90.0	475.3	157.1	9.7	abbreviations.
+104.9	458.1	522.0	9.7	Please use underscores to separate words in a name, so that the Emacs word commands
+90.0	444.6	522.0	10.0	can be useful within them. Stick to lower case; reserve upper case for macros and enum
+90.0	431.7	407.2	9.7	constants, and for name-prefixes that follow a uniform convention.
+104.9	414.2	522.0	10.0	For example, you should use names like ignore_space_change_flag; don’t use names
+90.0	401.0	187.5	10.0	like iCantReadThis.
+104.9	384.1	522.0	9.7	Variables that indicate whether command-line options have been specified should be
+90.0	370.9	522.0	9.7	named after the meaning of the option, not after the option-letter. A comment should state
+90.0	357.8	403.6	9.7	both the exact meaning of the option and its letter. For example,
+118.8	340.2	416.6	9.1	/* Ignore changes in horizontal whitespace (-b). */
+118.8	327.1	284.9	9.1	int ignore_space_change_flag;
+104.9	309.8	522.0	10.0	When you want to define names with constant integer values, use enum rather than
+90.0	296.6	346.7	10.0	‘#define’. GDB knows about enumeration constants.
+104.9	279.7	522.0	9.7	You might want to make sure that none of the file names would conflict if the files were
+90.0	266.5	522.0	9.7	loaded onto an MS-DOS file system which shortens the names. You can use the program
+90.0	253.1	200.0	10.0	doschk to test for this.
+104.9	236.1	522.0	9.7	Some GNU programs were designed to limit themselves to file names of 14 characters
+90.0	223.0	522.0	9.7	or less, to avoid file name conflicts if they are read into older System V systems. Please
+90.0	209.8	522.0	9.7	preserve this feature in the existing GNU programs that have it, but there is no need to do
+90.0	196.4	499.6	10.0	this in new GNU programs. doschk also reports file names longer than 14 characters.
+90.0	165.4	361.8	12.7	5.5 Portability between System Types
+90.0	147.0	522.0	9.7	In the Unix world, “portability” refers to porting to different Unix versions. For a GNU
+90.0	133.8	403.1	9.7	program, this kind of portability is desirable, but not paramount.
+104.9	116.5	522.0	9.7	The primary purpose of GNU software is to run as part of the GNU operating system,
+90.0	103.4	522.0	9.7	compiled with GNU compilers, on various types of hardware. So the kinds of portability
+90.0	90.2	522.0	9.7	that are absolutely necessary are quite limited. It is important to support Linux-based
+90.0	77.1	429.3	9.7	GNU systems, since they are the form of GNU that people mainly use.

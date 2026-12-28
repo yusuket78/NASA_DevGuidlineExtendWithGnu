@@ -1,0 +1,47 @@
+90.0	731.8	243.0	9.7	Chapter 7: The Release Process 
+511.1	731.8	522.0	9.7	70
+90.0	542.9	119.0	10.0	‘dist’ 
+90.0	337.1	124.7	10.0	‘check’ 
+147.6	681.7	522.0	10.0	Alternatively, write only the dependencies, and allow GNU make to provide the
+147.6	668.9	196.7	9.7	command.
+147.6	652.1	478.6	9.7	Here’s another example, this one for generating HTML from Texinfo:
+176.4	638.1	242.3	7.5	html: foo.html
+176.4	617.2	364.7	7.5	foo.html: foo.texi chap1.texi chap2.texi
+214.1	606.8	360.0	7.5	$(TEXI2HTML) $(srcdir)/foo.texi
+147.6	589.6	522.0	10.0	Again, you would define the variable TEXI2HTML in the Makefile; for example,
+147.6	576.4	522.0	10.0	it might run makeinfo --no-split --html (makeinfo is part of the Texinfo
+147.6	563.6	210.7	9.7	distribution).
+147.6	542.9	522.0	10.0	Create a distribution tar file for this program. The tar file should be set up so
+147.6	530.0	522.0	9.7	that the file names in the tar file start with a subdirectory name which is the
+147.6	516.9	522.0	9.7	name of the package it is a distribution for. This name can include the version
+147.6	503.7	186.7	9.7	number.
+147.6	487.0	522.0	9.7	For example, the distribution tar file of GCC version 1.40 unpacks into a sub-
+147.6	473.5	278.0	10.0	directory named gcc-1.40.
+147.6	457.1	522.0	9.7	The easiest way to do this is to create a subdirectory appropriately named, use
+147.6	443.6	491.7	10.0	ln or cp to install the proper files in it, and then tar that subdirectory.
+147.6	426.8	522.0	10.0	Compress the tar file with gzip. For example, the actual distribution file for
+147.6	413.7	522.0	10.0	GCC version 1.40 is called gcc-1.40.tar.gz. It is ok to support other free
+147.6	400.8	283.7	9.7	compression formats as well.
+147.6	383.8	522.0	10.0	The dist target should explicitly depend on all non-source files that are in
+147.6	370.9	522.0	9.7	the distribution, to make sure they are up to date in the distribution. See
+147.6	357.8	334.5	9.7	Section 7.3 [Making Releases], page 72.
+147.6	337.1	522.0	10.0	Perform self-tests (if any). The user must build the program before running
+147.6	324.2	522.0	9.7	the tests, but need not install the program; you should write the self-tests so
+147.6	311.1	433.0	9.7	that they work when the program is built but not installed.
+104.9	290.1	522.0	9.7	The following targets are suggested as conventional names, for programs in which they
+90.0	276.9	138.9	9.7	are useful.
+90.0	255.6	158.7	9.1	installcheck
+147.6	242.8	522.0	9.7	Perform installation tests (if any). The user must build and install the program
+147.6	229.3	522.0	10.0	before running the tests. You should not assume that $(bindir) is in the
+147.6	216.5	205.6	9.7	search path.
+90.0	195.8	153.0	9.1	installdirs
+147.6	182.6	522.0	10.0	It’s useful to add a target named ‘installdirs’ to create the directories
+147.6	169.8	522.0	9.7	where files are installed, and their parent directories. There is a script called
+147.6	156.3	522.0	10.0	mkinstalldirs which is convenient for this; you can find it in the Gnulib
+147.6	143.5	325.3	9.7	package. You can use a rule like this:
+176.4	129.5	444.7	7.5	# Make sure all installation directories (e.g. $(bindir))
+176.4	119.1	388.2	7.5	# actually exist by making them if necessary.
+176.4	108.6	298.8	7.5	installdirs: mkinstalldirs
+214.1	98.1	430.6	7.5	$(srcdir)/mkinstalldirs $(bindir) $(datadir) \
+327.0	87.7	430.6	7.5	$(libdir) $(infodir) \
+327.0	77.2	369.4	7.5	$(mandir)

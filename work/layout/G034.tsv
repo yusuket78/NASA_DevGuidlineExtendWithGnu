@@ -1,0 +1,43 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	30
+90.0	681.7	196.0	10.0	‘trace’ ‘-t’ in m4.
+90.0	662.8	159.1	10.0	‘traditional’
+147.6	649.7	458.4	10.0	‘-t’ in hello; ‘-W traditional’ in gawk; ‘-G’ in ed, m4, and ptx.
+90.0	630.8	215.0	10.0	‘tty’ Used in GDB.
+90.0	612.0	141.9	10.0	‘typedefs’
+147.6	598.8	213.1	10.0	‘-t’ in ctags.
+90.0	579.9	187.7	10.0	‘typedefs-and-c++’
+147.6	566.8	213.1	10.0	‘-T’ in ctags.
+90.0	547.9	164.8	10.0	‘typeset-mode’
+147.6	534.8	201.7	10.0	‘-t’ in ptx.
+90.0	515.9	153.3	10.0	‘uncompress’
+147.6	502.7	201.7	10.0	‘-z’ in tar.
+90.0	483.9	170.5	10.0	‘unconditional’
+147.6	470.7	207.4	10.0	‘-u’ in cpio.
+90.0	451.9	141.9	10.0	‘undefine’
+147.6	438.7	196.0	10.0	‘-U’ in m4.
+90.0	419.8	176.2	10.0	‘undefined-only’
+147.6	406.7	196.0	10.0	‘-u’ in nm.
+90.0	387.8	130.4	10.0	‘update’ 
+90.0	369.0	124.7	10.0	‘usage’ 
+90.0	350.1	141.9	10.0	‘uuencode’
+147.6	387.8	273.2	10.0	‘-u’ in cp, ctags, mv, tar.
+147.6	369.0	301.1	10.0	Used in gawk; same as ‘--help’.
+147.6	336.9	207.4	10.0	‘-B’ in shar.
+90.0	318.1	193.4	10.0	‘vanilla-operation’
+147.6	304.9	207.4	10.0	‘-V’ in shar.
+90.0	286.0	136.2	10.0	‘verbose’ 
+147.6	286.0	480.1	10.0	Print more information about progress. Many programs support this.
+90.0	267.2	201.7	10.0	‘verify’ ‘-W’ in tar.
+90.0	248.3	270.9	10.0	‘version’ Print the version number.
+90.0	229.4	182.0	10.0	‘version-control’
+147.6	216.3	232.2	10.0	‘-V’ in cp, ln, mv.
+90.0	197.4	213.1	10.0	‘vgrind’ ‘-v’ in ctags.
+90.0	178.6	201.7	10.0	‘volume’ ‘-V’ in tar.
+90.0	159.7	207.4	10.0	‘what-if’ ‘-W’ in make.
+90.0	140.8	187.7	10.0	‘whole-size-limit’
+147.6	127.7	207.4	10.0	‘-l’ in shar.
+90.0	108.8	124.7	10.0	‘width’ 
+90.0	89.9	159.1	10.0	‘word-regexp’
+147.6	108.8	238.0	10.0	‘-w’ in ls and ptx.
+147.6	76.8	201.7	10.0	‘-W’ in ptx.

@@ -1,0 +1,44 @@
+Chapter 4: Program Behavior for All Programs 7
+But we do not follow either of these specifications rigidly, and there are specific points
+on which we decided not to follow them, so as to make the GNU system better for users.
+For instance, Standard C says that nearly all extensions to C are prohibited. How silly!
+GCC implements many extensions, some of which were later adopted as part of the standard.
+If you want these constructs to give an error message as “required” by the standard, you
+must specify ‘--pedantic’, which was implemented only so that we can say “GCC is a
+100% implementation of the standard”, not because there is any reason to actually use it.
+POSIX specifies that ‘df’ and ‘du’ must output sizes by default in units of 512 bytes.
+What users want is units of 1k, so that is what we do by default. If you want the ridiculous
+behavior “required” by POSIX, you must set the environment variable ‘POSIXLY_CORRECT’
+(which was originally going to be named ‘POSIX_ME_HARDER’).
+GNU utilities also depart from the letter of the POSIX specification when they support
+long-named command-line options, and intermixing of options with ordinary arguments.
+This minor incompatibility with POSIX is never a problem in practice, and it is very
+useful.
+In particular, don’t reject a new feature, or remove an old one, merely because a standard
+says it is “forbidden” or “deprecated”.
+4.2 Writing Robust Programs
+Avoid arbitrary limits on the length or number of any data structure, including file names,
+lines, files, and symbols, by allocating all data structures dynamically. In most Unix utilities,
+“long lines are silently truncated”. This is not acceptable in a GNU utility.
+Utilities reading files should not drop NUL characters, or any other nonprinting charac-
+ters. Programs should work properly with multibyte character encodings, such as UTF-8.
+You can use libiconv to deal with a range of encodings.
+Check every system call for an error return, unless you know you wish to ignore errors.
+Include the system error text (from strerror, or equivalent) in every error message resulting
+from a failing system call, as well as the name of the file if any and the name of the utility.
+Just “cannot open foo.c” or “stat failed” is not sufficient.
+Check every call to malloc or realloc to see if it returned NULL. Check realloc even
+if you are making the block smaller; in a system that rounds block sizes to a power of 2,
+realloc may get a different block if you ask for less space.
+You must expect free to alter the contents of the block that was freed. Anything you
+want to fetch from the block, you must fetch before calling free.
+If malloc fails in a noninteractive program, make that a fatal error. In an interactive
+program (one that reads commands from the user), it is better to abort the command and
+return to the command reader loop. This allows the user to kill other processes to free up
+virtual memory, and then try the command again.
+Use getopt_long to decode arguments, unless the argument syntax makes this unrea-
+sonable.
+When static storage is to be written in during program execution, use explicit C code
+to initialize it. This way, restarting the program (without reloading it), or part of it, will
+reinitialize those variables. Reserve C initialized declarations for data that will not be
+changed.

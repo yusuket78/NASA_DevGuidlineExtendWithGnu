@@ -1,0 +1,44 @@
+90.0	731.8	317.1	9.7	Chapter 4: Program Behavior for All Programs 
+511.1	731.8	522.0	9.7	15
+90.0	681.4	413.2	12.7	4.9 Standards for Dynamic Plug-in Interfaces
+90.0	662.9	522.0	9.7	Another aspect of keeping free programs free is encouraging development of free plug-ins,
+90.0	649.7	522.0	9.7	and discouraging development of proprietary plug-ins. Many GNU programs will not have
+90.0	636.6	454.6	9.7	anything like plug-ins at all, but those that do should follow these practices.
+104.9	620.3	522.0	9.7	First, the general plug-in architecture design should closely tie the plug-in to the original
+90.0	607.2	522.0	9.7	code, such that the plug-in and the base program are parts of one extended program. For
+90.0	594.0	522.0	9.7	GCC, for example, plug-ins receive and modify GCC’s internal data structures, and so
+90.0	580.9	351.2	9.7	clearly form an extended program with the base GCC.
+104.9	564.6	522.0	9.7	Second, you should require plug-in developers to affirm that their plug-ins are released
+90.0	551.5	522.0	9.7	under an appropriate license. This should be enforced with a simple programmatic check.
+90.0	538.0	522.0	10.0	For GCC, again for example, a plug-in must define the global symbol plugin_is_GPL_
+90.0	524.9	522.0	10.0	compatible, thus asserting that the plug-in is released under a GPL-compatible license
+90.0	512.0	290.3	9.7	(see Section “Plugins” in GCC Internals).
+104.9	495.8	522.0	9.7	By adding this check to your program you are not creating a new legal requirement.
+90.0	482.6	522.0	9.7	The GPL itself requires plug-ins to be free software, licensed compatibly. As long as you
+90.0	469.5	522.0	9.7	have followed the first rule above to keep plug-ins closely tied to your original program, the
+90.0	456.3	522.0	9.7	GPL and AGPL already require those plug-ins to be released under a compatible license.
+90.0	443.2	522.0	9.7	The symbol definition in the plug-in—or whatever equivalent works best in your program—
+90.0	430.0	522.0	9.7	makes it harder for anyone who might distribute proprietary plug-ins to legally defend
+90.0	416.9	522.0	9.7	themselves. If a case about this got to court, we can point to that symbol as evidence that
+90.0	403.7	431.2	9.7	the plug-in developer understood that the license had this requirement.
+90.0	374.0	284.5	12.7	4.10 Table of Long Options
+90.0	355.5	522.0	9.7	Here is a table of long options used by GNU programs. It is surely incomplete, but we aim
+90.0	342.4	522.0	9.7	to list all the options that a new program might want to be compatible with. If you use
+90.0	328.9	522.0	10.0	names not already in the table, please send bug-standards@gnu.org a list of them, with
+90.0	316.1	298.6	9.7	their meanings, so we can update the table.
+90.0	296.5	153.3	10.0	‘after-date’
+147.6	283.3	201.7	10.0	‘-N’ in tar.
+147.6	264.1	370.8	10.0	‘-a’ in du, ls, nm, stty, uname, and unexpand.
+90.0	264.1	113.2	10.0	‘all’ 
+90.0	244.8	141.9	10.0	‘all-text’
+147.6	231.7	207.4	10.0	‘-a’ in diff.
+90.0	212.4	153.3	10.0	‘almost-all’
+147.6	199.3	196.0	10.0	‘-A’ in ls.
+90.0	180.1	130.4	10.0	‘append’ 
+147.6	180.1	324.3	10.0	‘-a’ in etags, tee, time; ‘-r’ in tar.
+90.0	160.8	196.0	10.0	‘archive’ ‘-a’ in cp.
+90.0	141.6	164.8	10.0	‘archive-name’
+147.6	128.4	207.4	10.0	‘-n’ in shar.
+90.0	109.2	147.6	10.0	‘arglength’
+147.6	96.0	196.0	10.0	‘-l’ in m4.
+90.0	76.8	207.4	10.0	‘ascii’ ‘-a’ in diff.

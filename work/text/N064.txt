@@ -1,0 +1,60 @@
+NASA-STD-8739.8B
+Software Cause Areas
+Potential Software Causes
+to Consider
+42. Hardware requirements and interface errors, Incorrect description of the
+software/hardware functions and how they are to perform
+43. Missing or incorrect software requirements or specifications
+44. Missing software error handling
+45. Requirements/design errors not fully defined, detected, and corrected)
+46. Failure to identify the safety-critical software items
+47. Cyclomatic Complexity levels
+48. Failure to perform a function, performing the wrong function, performing the
+function incompletely
+49. An inadvertent/unauthorized event, an unexpected, unwanted event, an out-of-
+sequence event, the failure of a planned event to occur
+50. The magnitude or direction of an event is wrong
+51. Out-of-sequence event protection
+52. Multiple events/actions trigger simultaneously (when not expected)
+53. Error/Exception handling missing or incomplete
+54. Inadvertent or incorrect mode transition for required vehicle functional operation;
+undefined or incorrect mode transition criteria; unauthorized mode transition
+55. Failure of flight software to correctly initiate proper transition mode
+56. Software state transition error
+57. Software termination is an unknown state.
+58. Errors in the software data dictionary values (typical components of a data
+dictionary entry are: Channelization data, e.g., bus mapping, vehicle wiring
+mapping, hardware channelization, description of each I/O variable, formats, unit
+of measure, and definition, Rate group data, calibrated sensor data describes the
+format, units of measure, and definition of each sensor, Specify data reduction for
+transforming raw data into calibrated data, Sensor data qualification criteria and
+senor data disqualification criteria, Telemetry format/layout and data describe the
+telemetry mode, format, packetization, and definition, Specify what types of
+packets are allowed to be sent for each of the telemetry modes, Specify maximum
+data rate for each mode, Data recorder format/layout and data, Command
+definition, e.g., onboard, ground, test specific, describes each of the commands
+processed by the software work package. Effecter command information provides
+information about the setting of names or flags that cause command executions in
+the software work products, Operational limits, Scheduling procedures,
+Partitioning methods, means of preventing partition breaches, partitioning faults,
+and partitioning metric data.
+Human-machine
+interface errors
+1. Incorrect Data (unit conversion, incorrect variable type)
+2. Stale Data
+3. Poor design of Human Machine Interface (HMI)
+o Warnings for system failures are not evident on HMI
+o Timing issues result in warnings not being displayed soon enough to
+allow for human intervention
+o Operator data display overload
+4. Too much, too little, incorrect data displayed
+5. Ambiguous or incorrect messages
+6. User display locks up/fails
+7. Missing software error handling
+o Failure to check the validity of input/output data
+o Failure to check for constraints in algorithms/specifications and valid
+boundaries
+8. Unsolicited command (Command issued inadvertently, cybersecurity issue or
+without cause)
+9. Wrong Command or a Miscalculated Command to be Sent
+64 of 65

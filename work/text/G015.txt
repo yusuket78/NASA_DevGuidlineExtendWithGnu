@@ -1,0 +1,42 @@
+Chapter 4: Program Behavior for All Programs 11
+If this procedure finds the executable, we call the directory it was found in the invocation
+directory. The program should check for the presence in that directory of the associated
+files it needs.
+If the program’s executable is normally built in a subdirectory of the main build directory,
+and the main build directory contains associated files (perhaps including subdirectories), the
+program should look at the parent of the invocation directory, checking for the associated
+files and subdirectories the main build directory should contain.
+If the invocation directory doesn’t contain what’s needed, but the executable file name
+is a symbolic link, the program should try using the link target’s containing directory as
+the invocation directory.
+If this procedure doesn’t come up with an invocation directory that is valid—normally
+the case for an installed program that was found via PATH—the program should look for
+the associated files in the directories where the program’s makefile installs them. See Sec-
+tion 7.2.5 [Directory Variables], page 61.
+Providing valid information in argv[0] is a convention, not guaranteed. Well-behaved
+programs that launch other programs, such as shells, follow the convention; your code
+should follow it too, when launching other programs. But it is always possible to launch
+the program and give a nonsensical value in argv[0].
+Therefore, any program that needs to know the location of its executable, or that of of
+other associated files, should offer the user environment variables to specify those locations
+explicitly.
+Don’t give special privilege, such as with the setuid bit, to programs that will search
+heuristically for associated files or for their own executables when invoked that way. Limit
+that privilege to programs that find associated files in hard-coded installed locations such
+as under /usr and /etc.
+See Section “Bourne Shell Variables” in Bash Reference Manual, for more information
+about PATH.
+4.7 Standards for Graphical Interfaces
+When you write a program that provides a graphical user interface, please make it work
+with the X Window System, using the GTK+ toolkit or the GNUstep toolkit, unless the
+functionality specifically requires some alternative (for example, “displaying jpeg images
+while in console mode”).
+In addition, please provide a command-line interface to control the functionality. (In
+many cases, the graphical user interface can be a separate program which invokes the
+command-line program.) This is so that the same jobs can be done from scripts.
+Please also consider providing a D-bus interface for use from other running programs,
+such as within GNOME. (GNOME used to use CORBA for this, but that is being phased
+out.) In addition, consider providing a library interface (for use from C), and perhaps a
+keyboard-driven console interface (for use by users from console mode). Once you are doing
+the work to provide the functionality and the graphical interface, these won’t be much extra
+work.

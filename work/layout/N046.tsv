@@ -1,0 +1,64 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	442.0	101.4	13.3	5.4.5 
+77.4	344.8	101.4	13.3	5.4.6 
+77.4	275.3	92.4	13.3	5.5 
+77.4	244.8	101.4	13.3	5.5.1 
+77.4	188.1	101.4	13.3	5.5.2 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+168.4	483.9	400.4	13.3	the NASA Chief Engineer, the Center Technical
+168.4	470.1	372.4	13.3	Authorities, Headquarters SMA, and other
+168.4	456.3	306.7	13.3	organizations as appropriate.
+419.5	483.9	535.0	13.3	- NASA Chief Engineer
+419.5	470.1	565.7	13.3	- Center Technical Authorities
+419.5	456.3	519.3	13.3	- Headquarters SMA
+131.2	442.0	149.2	13.3	199 
+168.4	442.0	394.2	13.3	The project manager shall monitor measures to
+168.4	428.2	322.6	13.3	ensure the software will meet or
+168.4	414.4	349.9	13.3	exceed performance and functionality
+168.4	400.6	389.9	13.3	requirements, including satisfying constraints.
+419.5	442.0	652.8	13.3	1. Confirm that the project monitors and updates
+419.5	428.2	668.6	13.3	planned measurements to ensure the software meets
+419.5	414.4	618.6	13.3	or exceeds performance and functionality
+419.5	400.6	641.0	13.3	requirements, including satisfying constraints.
+419.5	386.8	614.9	13.3	2. Monitor and track any performance or
+419.5	373.0	667.0	13.3	functionality requirements that are not being met or
+419.5	359.2	551.7	13.3	are at risk of not being met.
+131.2	344.8	149.2	13.3	200 
+168.4	344.8	381.5	13.3	The project manager shall collect, track, and
+168.4	331.0	394.6	13.3	report software requirements volatility metrics.
+419.5	344.8	644.6	13.3	1. Confirm that the project collects, tracks, and
+419.5	331.0	617.4	13.3	reports on the software volatility metrics.
+419.5	317.2	665.2	13.3	2. Analyze software volatility measures to evaluate
+419.5	303.4	672.9	13.3	requirements stability as an early indicator of project
+419.5	289.7	467.1	13.3	problems.
+168.4	275.3	349.9	13.3	Software Non-conformance or Defect
+168.4	261.5	230.9	13.3	Management
+131.2	244.8	149.2	13.3	201 
+168.4	244.8	385.5	13.3	The project manager shall track and maintain
+168.4	231.0	400.9	13.3	software non-conformances (including tools and
+168.4	217.2	311.2	13.3	appropriate ground software).
+419.5	244.8	662.4	13.3	1. Confirm that all software non-conformances are
+419.5	231.0	586.4	13.3	recorded and tracked to resolution.
+419.5	217.2	668.8	13.3	2. Confirm that accepted non-conformances include
+419.5	203.4	604.3	13.3	the rationale for the non-conformance.
+131.2	188.1	149.2	13.3	202 
+168.4	188.1	400.9	13.3	The project manager shall define and implement
+168.4	174.3	384.2	13.3	clear software severity levels for all software
+168.4	160.5	376.0	13.3	non-conformances (including tools, COTS,
+168.4	146.7	348.6	13.3	GOTS, MOTS, OSS, reused software
+168.4	132.9	386.9	13.3	components, and applicable ground systems).
+419.5	188.1	644.6	13.3	1. Confirm that all software non-conformances
+419.5	174.3	548.1	13.3	severity levels are defined.
+419.5	160.5	673.7	13.3	2. Assess the application and accuracy of the defined
+419.5	146.7	640.4	13.3	severity levels to software non-conformances.
+419.5	132.9	669.1	13.3	3. Confirm that the project assigns severity levels to
+419.5	119.1	651.5	13.3	non-conformances associated with tools, COTS,
+419.5	105.3	663.8	13.3	GOTS, MOTS, OSS, reused software components,
+419.5	91.5	570.1	13.3	and applicable ground systems.
+376.0	26.6	416.0	13.3	46 of 65

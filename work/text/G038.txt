@@ -1,0 +1,43 @@
+Chapter 5: Making The Best Use of C 34
+else
+{
+while (z)
+{
+}
+haha += foo (z, z);
+z--;
+return ++x + bar ();
+}
+We find it easier to read a program when it has spaces before the open-parentheses and
+after the commas. Especially after the commas.
+When you split an expression into multiple lines, split it before an operator, not after
+one. Here is the right way:
+if (foo_this_is_long && bar > win (x, y, z)
+&& remaining_condition)
+Try to avoid having two operators of different precedence at the same level of indentation.
+For example, don’t write this:
+mode = (inmode[j] == VOIDmode
+|| GET_MODE_SIZE (outmode[j]) > GET_MODE_SIZE (inmode[j])
+? outmode[j] : inmode[j]);
+Instead, use extra parentheses so that the indentation shows the nesting:
+mode = ((inmode[j] == VOIDmode
+|| (GET_MODE_SIZE (outmode[j]) > GET_MODE_SIZE (inmode[j])))
+? outmode[j] : inmode[j]);
+Insert extra parentheses so that Emacs will indent the code properly. For example, the
+following indentation looks nice if you do it by hand,
+v = rup->ru_utime.tv_sec*1000 + rup->ru_utime.tv_usec/1000
++ rup->ru_stime.tv_sec*1000 + rup->ru_stime.tv_usec/1000;
+but Emacs would alter it. Adding a set of parentheses produces something that looks
+equally nice, and which Emacs will preserve:
+v = (rup->ru_utime.tv_sec*1000 + rup->ru_utime.tv_usec/1000
++ rup->ru_stime.tv_sec*1000 + rup->ru_stime.tv_usec/1000);
+Format do-while statements like this:
+do
+{
+a = foo (a);
+}
+while (a > 0);
+Please use formfeed characters (control-L) to divide the program into pages at logical
+places (but not within a function). It does not matter just how long the pages are, since
+they do not have to fit on a printed page. The formfeeds should appear alone on lines by
+themselves.

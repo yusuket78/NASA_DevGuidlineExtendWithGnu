@@ -1,0 +1,49 @@
+NASA-STD-8739.8B
+Table 1. Software Assurance and Software Safety Requirements Mapping Matrix
+NPR
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+7150.2
+#
+Section
+3 Software Management Requirements
+3.1 Software Life-Cycle Planning
+3.1.2 033 The project manager shall assess options for
+software acquisition versus development.
+1. Confirm that the options for software acquisition
+versus development have been evaluated.
+2. Confirm the flow down of applicable software
+engineering, software assurance, and software safety
+requirements on all acquisition activities. (NPR
+7150.2 and NASA-STD-8739.8).
+3. Assess any risks with acquisition versus
+development decision(s).
+3.1.3 013 The project manager shall develop, maintain, and
+execute software plans, including security plans,
+that cover the entire software life-cycle and, as a
+minimum, address the requirements of this
+directive with approved tailoring.
+1. Confirm that all plans, including security plans, are
+in place and have expected content for the life-cycle
+events, with proper tailoring for the classification of
+the software.
+2. Develop and maintain a Software Assurance Plan
+following the content defined in NASA-HDBK-2203
+for a software assurance plan, including software
+safety.
+3.1.4 024
+The project manager shall track the actual results
+and performance of software activities against the
+software plans.
+a. Corrective actions are taken, recorded, and
+managed to closure.
+b. Changes to commitments (e.g., software plans)
+that have been agreed to by the affected groups
+1. Assess plans for compliance with NPR 7150.2
+requirements, NASA-STD-8739.8, including changes
+to commitments.
+2. Confirm that closure of corrective actions
+associated with the performance of software activities
+against the software plans, including closure
+rationale.
+17 of 65

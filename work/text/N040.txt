@@ -1,0 +1,49 @@
+NPR
+7150.2
+Section
+4.5.12 4.5.13 4.5.14 4.6 4.6.2 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+3. Identify any risks and issues associated with the
+regression test set selection and execution.
+4. Confirm that the regression test procedures are
+updated to incorporate tests that validate the
+correction of critical anomalies.
+192 The project manager shall verify through test the
+software requirements that trace to a hazardous
+event, cause, or mitigation technique.
+1. Confirm that the project verifies the software
+requirements through testing, which trace to a
+hazardous event, cause, or mitigation techniques.
+193 The project manager shall develop acceptance
+tests for loaded or uplinked data, rules, and code
+that affects software and software system
+behavior.
+1. Confirm that the project develops acceptance tests
+for loaded or uplinked data, rules, and code that
+affect software and software system behavior.
+2. Confirm that the loaded or uplinked data, rules,
+scripts, or code that affects software and software
+system behavior are baselined in the software
+configuration system.
+3. Confirm that loaded or uplinked data, rules, scripts
+are verified as correct during operations, particularly
+for safety-critical operations.
+211 The project manager shall test embedded COTS,
+GOTS, MOTS, OSS, or reused software
+components to the same level required to accept a
+custom developed software component for its
+intended use.
+1. Confirm that the project is testing COTS, GOTS,
+MOTS, OSS, or reused software components to the
+same level as developed software for its intended use.
+Software Operations, Maintenance, and
+Retirement
+075 The project manager shall plan and implement
+software operations, maintenance, and retirement
+activities.
+1. Assess the maintenance, operations, and retirement
+plans for completeness of the required software
+engineering and software assurance activities.
+40 of 65

@@ -1,0 +1,41 @@
+NPR
+7150.2
+Section
+3.8.1 3.8.2 3.9 NASA-STD-8739.8B
+SWE
+NPR 7150.2 Requirement Software Assurance and Software Safety Tasks
+#
+146 The project manager shall define the approach to
+the automatic generation of the software source
+code, including:
+a. Validation and verification of auto-generation
+tools.
+b. Configuration management of the auto-
+generation tools and associated data.
+c. Description of the limits and the allowable
+scope for the use of the auto-generated software.
+d. Verification and validation of auto-generated
+source code using the same software standards
+and processes as hand-generated code.
+e. Monitoring the actual use of auto-generated
+source code compared to the planned use.
+f. Policies and procedures for making manual
+changes to auto-generated source code.
+g. Configuration management of the input to the
+auto-generation tool, the output of the auto-
+generation tool, and modifications made to the
+output of the auto-generation tools.
+1. Assess that the approach for the auto-generation
+software source code is defined, and the approach
+satisfies at least the conditions “a” through “g.”
+206 The project manager shall require the software
+developers and custom software suppliers to
+provide NASA with electronic access to the
+models, simulations, and associated data used as
+inputs for auto-generation of software.
+1. Confirm that NASA, engineering, project, software
+assurance, and IV&V have electronic access to the
+models, simulations, and associated data used as
+inputs for auto-generation of software.
+Software Development Processes and Practices
+29 of 65

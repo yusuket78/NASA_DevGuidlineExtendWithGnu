@@ -1,0 +1,46 @@
+77.4	525.7	100.7	13.3	NPR
+77.4	511.9	110.4	13.3	7150.2
+77.4	498.1	113.4	13.3	Section
+77.4	483.9	101.4	13.3	3.2.2 
+77.4	248.7	101.4	13.3	3.2.3 
+77.4	165.5	92.4	13.3	3.3 
+334.7	559.9	457.3	15.5	NASA-STD-8739.8B
+131.7	525.7	157.0	13.3	SWE
+168.4	525.7	292.7	13.3	NPR 7150.2 Requirement 
+419.5	525.7	647.0	13.3	Software Assurance and Software Safety Tasks
+141.4	511.9	147.4	13.3	#
+131.2	483.9	149.2	13.3	151 
+168.4	483.9	398.5	13.3	The project manager’s software cost estimate(s)
+168.4	470.1	349.0	13.3	shall satisfy the following conditions:
+168.4	456.3	357.3	13.3	a. Covers the entire software life-cycle.
+168.4	442.5	387.1	13.3	b. Is based on selected project attributes (e.g.,
+168.4	428.7	356.3	13.3	programmatic assumptions/constraints,
+168.4	414.8	404.4	13.3	assessment of the size, functionality, complexity,
+168.4	401.0	403.6	13.3	criticality, reuse code, modified code, and risk of
+168.4	387.2	347.9	13.3	the software processes and products).
+168.4	373.4	366.6	13.3	c. Is based on the cost implications of the
+168.4	359.6	354.1	13.3	technology to be used and the required
+168.4	345.8	313.7	13.3	maturation of that technology.
+168.4	332.0	389.9	13.3	d. Incorporates risk and uncertainty, including
+168.4	318.2	360.3	13.3	end state risk and threat assessments for
+168.4	304.4	235.9	13.3	cybersecurity.
+168.4	290.6	378.2	13.3	e. Includes the cost of the required software
+168.4	276.8	256.9	13.3	assurance support.
+168.4	263.0	307.0	13.3	f. Includes other direct costs.
+419.5	483.9	659.4	13.3	1. Assess the project's software cost estimate(s) to
+419.5	470.1	663.2	13.3	determine if the stated criteria listed in "a" through
+419.5	456.3	496.7	13.3	"f" are satisfied.
+131.2	248.7	149.2	13.3	174 
+168.4	248.7	373.4	13.3	The project manager shall submit software
+168.4	234.9	388.9	13.3	planning parameters, including size and effort
+168.4	221.1	398.2	13.3	estimates, milestones, and characteristics, to the
+168.4	207.3	403.1	13.3	Center measurement repository at the conclusion
+168.4	193.5	266.6	13.3	of major milestones.
+419.5	248.7	673.7	13.3	1. Confirm that all the software planning parameters,
+419.5	234.9	664.7	13.3	including size and effort estimates, milestones, and
+419.5	221.1	669.4	13.3	characteristics, are submitted to a Center repository.
+419.5	207.3	666.7	13.3	2. Confirm that all software assurance and software
+419.5	193.5	660.9	13.3	safety software estimates and planning parameters
+419.5	179.7	637.3	13.3	are submitted to an organizational repository.
+168.4	165.5	263.3	13.3	Software Schedules
+376.0	26.6	416.0	13.3	23 of 65
